@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="GameStatsLink" format=3 uid="uid://chsav1gl8adcw"]
+
+[ext_resource type="Script" uid="uid://cxx2sjnj01w43" path="res://resources/links/_game_stats_link.gd" id="1_xegld"]
+
+[resource]
+script = ExtResource("1_xegld")

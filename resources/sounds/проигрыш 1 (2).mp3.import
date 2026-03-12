@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ds8bhxwxpnbnk"
+path="res://.godot/imported/проигрыш 1 (2).mp3-9441a695d9c5c2229cd61ac3fc61dc22.mp3str"
+
+[deps]
+
+source_file="res://resources/sounds/проигрыш 1 (2).mp3"
+dest_files=["res://.godot/imported/проигрыш 1 (2).mp3-9441a695d9c5c2229cd61ac3fc61dc22.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

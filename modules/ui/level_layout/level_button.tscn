@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://bx5obb8eft5b5"]
+
+[ext_resource type="Texture2D" uid="uid://1t6ol2d6ybxo" path="res://resources/visual/ui/кнопка.png" id="1_3brvi"]
+[ext_resource type="Script" uid="uid://2pvr4ecy4onh" path="res://modules/ui/level_layout/level_button.gd" id="1_m5b83"]
+[ext_resource type="Texture2D" uid="uid://cm0ryd11mliwu" path="res://resources/visual/ui/звезда_мини_контур.png" id="3_ba5uu"]
+[ext_resource type="Texture2D" uid="uid://b8dc514na1gpn" path="res://resources/visual/ui/звезда_мини.png" id="3_m5b83"]
+[ext_resource type="Resource" uid="uid://oucfbyxet3mr" path="res://resources/links/sound_link.tres" id="4_gkn4w"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nelvf"]
+
+[node name="LevelButton" type="PanelContainer" unique_id=866018875 node_paths=PackedStringArray("star_1", "star_2", "star_3", "bg", "button", "inside_content_container", "label")]
+offset_right = 40.0
+offset_bottom = 40.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+theme_override_styles/panel = SubResource("StyleBoxEmpty_nelvf")
+script = ExtResource("1_m5b83")
+star_full = ExtResource("3_m5b83")
+star_empty = ExtResource("3_ba5uu")
+star_1 = NodePath("MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer/Star1")
+star_2 = NodePath("MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer/Star2")
+star_3 = NodePath("MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer/Star3")
+bg = NodePath("MarginContainer2/BG")
+button = NodePath("MarginContainer2/Button")
+inside_content_container = NodePath("MarginContainer2/MarginContainer")
+label = NodePath("MarginContainer2/MarginContainer/VBoxContainer/Label")
+sound_link = ExtResource("4_gkn4w")
+
+[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=1119499275]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="BG" type="TextureRect" parent="MarginContainer2" unique_id=145378840]
+custom_minimum_size = Vector2(250, 250)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("1_3brvi")
+expand_mode = 1
+
+[node name="Button" type="Button" parent="MarginContainer2" unique_id=2028052711]
+layout_mode = 2
+flat = true
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer2" unique_id=1914430725]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_top = 27
+theme_override_constants/margin_right = 22
+theme_override_constants/margin_bottom = 23
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer2/MarginContainer" unique_id=2072425927]
+layout_mode = 2
+size_flags_vertical = 8
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="MarginContainer2/MarginContainer/VBoxContainer" unique_id=1988137039]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0.6901961, 1)
+theme_override_constants/line_spacing = 3
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 113
+text = "999"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer2/MarginContainer/VBoxContainer" unique_id=166627671]
+layout_mode = 2
+size_flags_vertical = 8
+mouse_filter = 2
+theme_override_constants/separation = -4
+
+[node name="Star1" type="TextureRect" parent="MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=947202248]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("3_m5b83")
+expand_mode = 4
+
+[node name="Star2" type="TextureRect" parent="MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=833673983]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("3_m5b83")
+expand_mode = 4
+
+[node name="Star3" type="TextureRect" parent="MarginContainer2/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1714182088]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("3_ba5uu")
+expand_mode = 4

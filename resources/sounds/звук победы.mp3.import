@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cl1k0dkicg8qr"
+path="res://.godot/imported/звук победы.mp3-4b9ff2097ad081067b7e25e9820eff04.mp3str"
+
+[deps]
+
+source_file="res://resources/sounds/звук победы.mp3"
+dest_files=["res://.godot/imported/звук победы.mp3-4b9ff2097ad081067b7e25e9820eff04.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

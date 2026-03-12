@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://bkde5g0uqwbv8"]
+
+[ext_resource type="Script" uid="uid://dsw7m44gxp3jf" path="res://modules/game/stud/stud.gd" id="1_5vsal"]
+[ext_resource type="Texture2D" uid="uid://bds6mcl8yq8bw" path="res://resources/visual/pins/колесо.png" id="2_fncty"]
+[ext_resource type="Resource" uid="uid://bdqe2q1m4as1g" path="res://resources/links/game_settings_link.tres" id="2_xi81r"]
+[ext_resource type="Texture2D" uid="uid://im61r3g7dhwb" path="res://resources/visual/pins/покрышка.png" id="3_uuh00"]
+[ext_resource type="Texture2D" uid="uid://cb3whcmrpvpgq" path="res://resources/visual/pins/сено2.png" id="4_biga8"]
+[ext_resource type="Texture2D" uid="uid://86fkul67axeb" path="res://resources/visual/pins/сено3.png" id="5_5kxvy"]
+[ext_resource type="Texture2D" uid="uid://iy8taho6d4f5" path="res://resources/visual/pins/сено.png" id="6_2bg2e"]
+[ext_resource type="Resource" uid="uid://oucfbyxet3mr" path="res://resources/links/sound_link.tres" id="8_uuh00"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_d3m84"]
+radius = 20.0
+
+[node name="Pin" type="StaticBody2D" unique_id=895397388 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape")]
+collision_mask = 3
+script = ExtResource("1_5vsal")
+texture_list = Array[Texture2D]([ExtResource("2_fncty"), ExtResource("3_uuh00"), ExtResource("4_biga8"), ExtResource("5_5kxvy"), ExtResource("6_2bg2e")])
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+game_settings = ExtResource("2_xi81r")
+sound_link = ExtResource("8_uuh00")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1829787288]
+shape = SubResource("CircleShape2D_d3m84")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1344450003]
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("3_uuh00")
+expand_mode = 1
+
+[node name="CollideTrigger" type="Area2D" parent="." unique_id=1561058114]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollideTrigger" unique_id=1089726422]
+shape = SubResource("CircleShape2D_d3m84")

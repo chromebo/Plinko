@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="SoundLink" format=3 uid="uid://oucfbyxet3mr"]
+
+[ext_resource type="Script" uid="uid://melhn37h7y6d" path="res://resources/links/_sound_link.gd" id="1_fnqci"]
+
+[resource]
+script = ExtResource("1_fnqci")

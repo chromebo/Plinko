@@ -1,0 +1,269 @@
+[gd_scene format=3 uid="uid://c6hudjw0sqb3a"]
+
+[ext_resource type="Script" uid="uid://dyp4ewokdnx5l" path="res://modules/ui/in_game_layout/level_ended_layout/level_ended_layout.gd" id="1_sdt3o"]
+[ext_resource type="Resource" uid="uid://chsav1gl8adcw" path="res://resources/links/game_stats_link.tres" id="2_cwesx"]
+[ext_resource type="Resource" uid="uid://bdqe2q1m4as1g" path="res://resources/links/game_settings_link.tres" id="3_yyfsl"]
+[ext_resource type="Resource" uid="uid://bv8ffwqa6hua6" path="res://resources/links/ui_link.tres" id="4_s1o07"]
+[ext_resource type="Resource" uid="uid://oucfbyxet3mr" path="res://resources/links/sound_link.tres" id="5_r1h4l"]
+[ext_resource type="Theme" uid="uid://wjnpecw1njdl" path="res://resources/visual/ui_theme.tres" id="5_xxdqx"]
+[ext_resource type="Texture2D" uid="uid://bxygdh0c1o8u6" path="res://resources/visual/ui/звезда горит.png" id="5_yyfsl"]
+[ext_resource type="Texture2D" uid="uid://deq3fqw1mmmji" path="res://resources/visual/ui/звезда1.png" id="6_s1o07"]
+[ext_resource type="Texture2D" uid="uid://ddi2gf58jlecj" path="res://resources/visual/ui/кнопка домой.png" id="7_yyfsl"]
+[ext_resource type="Texture2D" uid="uid://bajr28lcsbfun" path="res://resources/visual/radial_gradient.tres" id="8_83l0u"]
+[ext_resource type="Texture2D" uid="uid://b853gp8l88u60" path="res://resources/visual/ui/кнопка перезапуска.png" id="8_s1o07"]
+[ext_resource type="Texture2D" uid="uid://k3yk1vgde8vv" path="res://resources/visual/ui/кнопка далее.png" id="9_83l0u"]
+[ext_resource type="PackedScene" uid="uid://cgwbf058ucs3p" path="res://modules/ui/custom_button/custom_button.tscn" id="9_s1o07"]
+[ext_resource type="Texture2D" uid="uid://l5obfgmex25h" path="res://resources/visual/ui/валюта.png" id="9_uxvtr"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dxshx"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_xxdqx"]
+load_path = "res://.godot/imported/звезда горит.png-9f59e26d8cea4a1c8d29c3d0d0cf971b.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_uxvtr"]
+load_path = "res://.godot/imported/звезда1.png-f34aba08c01849d77fc67fe77b911fcd.ctex"
+
+[sub_resource type="Gradient" id="Gradient_lgk6i"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 0, 0, 0.34901962)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_dxshx"]
+gradient = SubResource("Gradient_lgk6i")
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_liyiq"]
+load_path = "res://.godot/imported/плашка окончания уровня.png-2a671520aa42b367cb8a3b8d14fd0c03.ctex"
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_83l0u"]
+texture = SubResource("CompressedTexture2D_liyiq")
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_uxvtr"]
+size = Vector2(200, 700)
+
+[node name="LevelEndedLayout" type="PanelContainer" unique_id=739854037 node_paths=PackedStringArray("menu_button", "restart_button", "next_button", "star_1", "star_1_light", "star_2", "star_2_light", "star_3", "star_3_light", "points_label", "best_label", "money_gained_label", "win_setup", "lose_setup")]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_dxshx")
+script = ExtResource("1_sdt3o")
+star_full = SubResource("CompressedTexture2D_xxdqx")
+star_empty = SubResource("CompressedTexture2D_uxvtr")
+menu_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Menu")
+restart_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Restart")
+next_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Next")
+star_1 = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer/Star1")
+star_1_light = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer/Star1/PointLight2D")
+star_2 = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer/Star2")
+star_2_light = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer/Star2/PointLight2D2")
+star_3 = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer2/Star3")
+star_3_light = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer2/Star3/PointLight2D")
+points_label = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win/Points")
+best_label = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win/BestRecord")
+money_gained_label = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win/HBoxContainer2/MoneyGained")
+win_setup = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win")
+lose_setup = NodePath("PanelContainer/MarginContainer/VBoxContainer/Lose")
+game_stats = ExtResource("2_cwesx")
+game_settings = ExtResource("3_yyfsl")
+ui_link = ExtResource("4_s1o07")
+sound_link = ExtResource("5_r1h4l")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1435475899]
+layout_mode = 2
+texture = SubResource("GradientTexture2D_dxshx")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1686612677]
+self_modulate = Color(0.73300546, 0.7330054, 0.7330054, 1)
+custom_minimum_size = Vector2(1080, 1500)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxTexture_83l0u")
+
+[node name="MarginContainer2" type="MarginContainer" parent="PanelContainer" unique_id=1252960460]
+layout_mode = 2
+theme_override_constants/margin_top = 52
+
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer2" unique_id=1006602706]
+layout_mode = 2
+size_flags_vertical = 0
+theme = ExtResource("5_xxdqx")
+theme_type_variation = &"TabHeader"
+text = "FINISH"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=240679674]
+layout_mode = 2
+theme_override_constants/margin_left = 135
+theme_override_constants/margin_top = 266
+theme_override_constants/margin_right = 115
+theme_override_constants/margin_bottom = 125
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=1965003861]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Win" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1369519057]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 25
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/Win" unique_id=1940127946]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = -105
+alignment = 1
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer" unique_id=343869974]
+layout_mode = 2
+alignment = 1
+
+[node name="Star3" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer2" unique_id=2022376767]
+custom_minimum_size = Vector2(400, 400)
+layout_mode = 2
+texture = ExtResource("6_s1o07")
+expand_mode = 1
+
+[node name="PointLight2D" type="PointLight2D" parent="PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer2/Star3" unique_id=1189482631]
+position = Vector2(201, 206)
+range_layer_min = -10
+range_layer_max = 10
+texture = ExtResource("8_83l0u")
+texture_scale = 8.84
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer" unique_id=1111479330]
+layout_mode = 2
+alignment = 1
+
+[node name="Star1" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer" unique_id=1230723508]
+custom_minimum_size = Vector2(400, 400)
+layout_mode = 2
+texture = ExtResource("5_yyfsl")
+expand_mode = 1
+
+[node name="PointLight2D" type="PointLight2D" parent="PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer/Star1" unique_id=1719128280]
+position = Vector2(201, 206)
+range_layer_min = -10
+range_layer_max = 10
+texture = ExtResource("8_83l0u")
+texture_scale = 8.84
+
+[node name="Star2" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer" unique_id=1955776482]
+custom_minimum_size = Vector2(400, 400)
+layout_mode = 2
+texture = ExtResource("5_yyfsl")
+expand_mode = 1
+
+[node name="PointLight2D2" type="PointLight2D" parent="PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer/Star2" unique_id=704160293]
+position = Vector2(202, 210)
+range_layer_min = -10
+range_layer_max = 10
+texture = ExtResource("8_83l0u")
+texture_scale = 8.84
+
+[node name="Points" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Win" unique_id=1495486285]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0.627451, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 150
+text = "88888"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BestRecord" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Win" unique_id=2103100327]
+modulate = Color(0.69965345, 0.69965345, 0.69965345, 0.44705883)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 0.627451, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 100
+text = "New Record!"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/Win" unique_id=511373041]
+layout_mode = 2
+alignment = 1
+
+[node name="MoneyGained" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Win/HBoxContainer2" unique_id=1062499085]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 100
+text = "+88888"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/Win/HBoxContainer2" unique_id=259000786]
+custom_minimum_size = Vector2(125, 125)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("9_uxvtr")
+expand_mode = 1
+
+[node name="Lose" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1687553285]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Lose" unique_id=1115681869]
+layout_mode = 2
+size_flags_vertical = 0
+theme = ExtResource("5_xxdqx")
+theme_type_variation = &"TabHeader"
+text = "Failed"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/Lose" unique_id=701315776]
+layout_mode = 2
+texture = SubResource("PlaceholderTexture2D_uxvtr")
+
+[node name="Label3" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Lose" unique_id=1576586286]
+layout_mode = 2
+size_flags_vertical = 0
+theme = ExtResource("5_xxdqx")
+theme_type_variation = &"TabHeader"
+theme_override_font_sizes/font_size = 90
+text = "Keep trying!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1685757494]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+theme_override_constants/separation = -1
+alignment = 1
+
+[node name="Menu" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1092788044 instance=ExtResource("9_s1o07")]
+custom_minimum_size = Vector2(250, 200)
+layout_mode = 2
+normal_texture = ExtResource("7_yyfsl")
+pressed_texture = ExtResource("7_yyfsl")
+
+[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Menu" index="1" unique_id=305539685]
+modulate = Color(1, 1, 1, 1)
+texture = ExtResource("7_yyfsl")
+
+[node name="Restart" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=423547038 instance=ExtResource("9_s1o07")]
+custom_minimum_size = Vector2(250, 200)
+layout_mode = 2
+normal_texture = ExtResource("8_s1o07")
+pressed_texture = ExtResource("8_s1o07")
+
+[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Restart" index="1" unique_id=305539685]
+modulate = Color(1, 1, 1, 1)
+texture = ExtResource("8_s1o07")
+
+[node name="Next" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1217527706 instance=ExtResource("9_s1o07")]
+custom_minimum_size = Vector2(250, 200)
+layout_mode = 2
+normal_texture = ExtResource("9_83l0u")
+pressed_texture = ExtResource("9_83l0u")
+
+[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Next" index="1" unique_id=305539685]
+modulate = Color(1, 1, 1, 1)
+texture = ExtResource("9_83l0u")
+
+[editable path="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Menu"]
+[editable path="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Restart"]
+[editable path="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Next"]

@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://00wqokkxx4ie"]
+
+[ext_resource type="Script" uid="uid://w62fy4x4v1eb" path="res://modules/game/ball/ball.gd" id="1_rt17h"]
+[ext_resource type="Texture2D" uid="uid://bajr28lcsbfun" path="res://resources/visual/radial_gradient.tres" id="2_41u45"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cbx31"]
+custom_solver_bias = 1.0
+radius = 20.0
+
+[node name="CharacterBody2D" type="RigidBody2D" unique_id=2133942266]
+collision_layer = 2
+mass = 1000.0
+gravity_scale = 8.0
+script = ExtResource("1_rt17h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1404268914]
+shape = SubResource("CircleShape2D_cbx31")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=955037404]
+modulate = Color(1, 0.4979058, 0.58828896, 1)
+texture = ExtResource("2_41u45")

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://t8catyo21i2d"
+path="res://.godot/imported/Brush_Against.mp3-a748a2d6c8c46ecf1e971ca56e0659dc.mp3str"
+
+[deps]
+
+source_file="res://resources/sounds/звук столкновения/Brush_Against.mp3"
+dest_files=["res://.godot/imported/Brush_Against.mp3-a748a2d6c8c46ecf1e971ca56e0659dc.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

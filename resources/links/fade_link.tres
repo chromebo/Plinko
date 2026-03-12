@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="FadeLink" format=3 uid="uid://2ou7i18ugjhy"]
+
+[ext_resource type="Script" uid="uid://j5a20xuj1bj0" path="res://resources/links/_fade_link.gd" id="1_wq4v1"]
+
+[resource]
+script = ExtResource("1_wq4v1")

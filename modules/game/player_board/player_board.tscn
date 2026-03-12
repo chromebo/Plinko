@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://xo11nye5smgn"]
+
+[ext_resource type="Script" uid="uid://b8l4k2cytixyk" path="res://modules/game/player_board/player_board.gd" id="1_fghwp"]
+[ext_resource type="Resource" uid="uid://bhfbws5jilfrk" path="res://resources/links/input_link.tres" id="2_ccwc8"]
+[ext_resource type="Texture2D" uid="uid://qn2opsqotmpi" path="res://resources/visual/bins/Корзинка Норм.png" id="3_6uw73"]
+[ext_resource type="Resource" uid="uid://chsav1gl8adcw" path="res://resources/links/game_stats_link.tres" id="3_ccwc8"]
+[ext_resource type="Resource" uid="uid://bdqe2q1m4as1g" path="res://resources/links/game_settings_link.tres" id="4_52ify"]
+[ext_resource type="Texture2D" uid="uid://dxft08ihlkm7v" path="res://resources/visual/bins/корзинка Норм+.png" id="4_htcg5"]
+[ext_resource type="Texture2D" uid="uid://n2k5ybevmx3v" path="res://resources/visual/bins/Корзинка.png" id="4_ucncu"]
+[ext_resource type="Texture2D" uid="uid://cgaagbqyl25b" path="res://resources/visual/bins/Корзинка модерн.png" id="5_q8beo"]
+[ext_resource type="Resource" uid="uid://oucfbyxet3mr" path="res://resources/links/sound_link.tres" id="9_htcg5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7mycd"]
+size = Vector2(200, 100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ccwc8"]
+size = Vector2(220, 110)
+
+[node name="PlayerBoard" type="CharacterBody2D" unique_id=1965748555 node_paths=PackedStringArray("collide_area", "appearance")]
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("1_fghwp")
+hp_upgrade_stages_visual = Dictionary[int, Texture2D]({
+0: ExtResource("4_ucncu"),
+1: ExtResource("3_6uw73"),
+2: ExtResource("4_htcg5"),
+3: ExtResource("5_q8beo")
+})
+collide_area = NodePath("TriggerCollider")
+appearance = NodePath("Appearance")
+input_link = ExtResource("2_ccwc8")
+game_stats = ExtResource("3_ccwc8")
+game_settings = ExtResource("4_52ify")
+sound_link = ExtResource("9_htcg5")
+
+[node name="Appearance" type="TextureRect" parent="." unique_id=810929319]
+offset_left = -138.375
+offset_top = -53.75
+offset_right = 138.375
+offset_bottom = 53.75
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("4_ucncu")
+expand_mode = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1311843569]
+shape = SubResource("RectangleShape2D_7mycd")
+
+[node name="TriggerCollider" type="Area2D" parent="." unique_id=258146970]
+position = Vector2(0, -62)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TriggerCollider" unique_id=834198742]
+scale = Vector2(1.1, 1.1)
+shape = SubResource("RectangleShape2D_ccwc8")

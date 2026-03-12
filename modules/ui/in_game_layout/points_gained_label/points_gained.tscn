@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bt7de2r0oj557"]
+
+[ext_resource type="Script" uid="uid://c1b0yecwalgs2" path="res://modules/ui/in_game_layout/points_gained_label/points_gained.gd" id="1_ck5iv"]
+
+[node name="Label" type="Label" unique_id=1031537527]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 100
+text = "+100"
+script = ExtResource("1_ck5iv")

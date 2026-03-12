@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://6o1l0jmonxyq"
+path="res://.godot/imported/Звук когда ловишь туълое яйцо.mp3-685ef6a018647c6b1dbacde4d2cac6ed.mp3str"
+
+[deps]
+
+source_file="res://resources/sounds/Звук когда ловишь туълое яйцо.mp3"
+dest_files=["res://.godot/imported/Звук когда ловишь туълое яйцо.mp3-685ef6a018647c6b1dbacde4d2cac6ed.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

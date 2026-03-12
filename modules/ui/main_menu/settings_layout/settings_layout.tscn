@@ -1,0 +1,276 @@
+[gd_scene format=3 uid="uid://3dlux6ee8dlg"]
+
+[ext_resource type="Script" uid="uid://b0h6syrf273ul" path="res://modules/ui/main_menu/settings_layout/settings_layout.gd" id="1_0j2e6"]
+[ext_resource type="Texture2D" uid="uid://c52o7ausf4yfn" path="res://resources/visual/ui/плашка окончания уровня.png" id="2_ybfht"]
+[ext_resource type="Theme" uid="uid://wjnpecw1njdl" path="res://resources/visual/ui_theme.tres" id="3_bqtxe"]
+[ext_resource type="PackedScene" uid="uid://cgwbf058ucs3p" path="res://modules/ui/custom_button/custom_button.tscn" id="4_q5vkj"]
+[ext_resource type="Texture2D" uid="uid://h3nexmwgqnuw" path="res://resources/visual/ui/ЗвукВКЛ.png" id="5_h7svo"]
+[ext_resource type="Texture2D" uid="uid://c7m58qjh678oh" path="res://resources/visual/ui/ЗвукВЫКЛ.png" id="6_bv8d7"]
+[ext_resource type="Texture2D" uid="uid://dwixmk2wc8dqy" path="res://resources/visual/ui/слайдер.png" id="7_h7svo"]
+[ext_resource type="Texture2D" uid="uid://cetlekn0a850p" path="res://resources/visual/ui/ползунок.png" id="8_bv8d7"]
+[ext_resource type="Texture2D" uid="uid://yq0yb7usk6ua" path="res://resources/visual/ui/нотаВКЛ.png" id="9_vqfjx"]
+[ext_resource type="Texture2D" uid="uid://bkx0r5n050p44" path="res://resources/visual/ui/нотаВЫКЛ.png" id="10_vrtwl"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mwlqn"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r68mo"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_h7svo"]
+load_path = "res://.godot/imported/ползунок.png-8556a3fd44e4f4e3bd3baddc477d7b34.ctex"
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fc7h7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_lne16"]
+
+[sub_resource type="Gradient" id="Gradient_r77v1"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 0, 0, 0.6117647)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_h3wf3"]
+gradient = SubResource("Gradient_r77v1")
+
+[sub_resource type="Gradient" id="Gradient_x0y27"]
+colors = PackedColorArray(0, 0, 0, 1, 0.94956964, 0.7831633, 0.37184265, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_hpsf4"]
+gradient = SubResource("Gradient_x0y27")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_urtlg"]
+draw_center = false
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.69515437, 0.4141498, 3.85046e-07, 1)
+corner_radius_top_left = 15
+corner_radius_top_right = 15
+corner_radius_bottom_right = 15
+corner_radius_bottom_left = 15
+expand_margin_left = 5.0
+expand_margin_right = 5.0
+
+[node name="SettingsLayout" type="Control" unique_id=1436631859 node_paths=PackedStringArray("sound_button", "music_button", "close_button", "sound_slider", "music_slider")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0j2e6")
+sound_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Sound")
+music_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/Music")
+close_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/MarginContainer/Close")
+sound_slider = NodePath("PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/SoundSlider/TextureRect/MarginContainer/Sound")
+music_slider = NodePath("PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MusicSlider/TextureRect/MarginContainer/Music")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=577003031]
+custom_minimum_size = Vector2(900, 1200)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_mwlqn")
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer" unique_id=812241689]
+layout_mode = 2
+texture = ExtResource("2_ybfht")
+expand_mode = 1
+
+[node name="MarginContainer2" type="MarginContainer" parent="PanelContainer" unique_id=479936612]
+layout_mode = 2
+theme_override_constants/margin_top = 48
+
+[node name="Label" type="Label" parent="PanelContainer/MarginContainer2" unique_id=1781704249]
+layout_mode = 2
+size_flags_vertical = 0
+theme = ExtResource("3_bqtxe")
+theme_type_variation = &"TabHeader"
+theme_override_font_sizes/font_size = 100
+text = "Settings"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=548264827]
+layout_mode = 2
+theme_override_constants/margin_left = 117
+theme_override_constants/margin_top = 195
+theme_override_constants/margin_right = 112
+theme_override_constants/margin_bottom = 77
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=1176250684]
+layout_mode = 2
+theme_override_constants/separation = 55
+alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=352848461]
+layout_mode = 2
+
+[node name="Sound" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1092788044 instance=ExtResource("4_q5vkj")]
+custom_minimum_size = Vector2(175, 175)
+layout_mode = 2
+size_flags_horizontal = 4
+normal_texture = ExtResource("5_h7svo")
+pressed_texture = ExtResource("6_bv8d7")
+toggle_mode = true
+
+[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Sound" index="1" unique_id=305539685]
+modulate = Color(1, 1, 1, 1)
+texture = ExtResource("5_h7svo")
+expand_mode = 1
+
+[node name="SoundSlider" type="PanelContainer" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=176302296]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxEmpty_r68mo")
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/SoundSlider" unique_id=274935457]
+self_modulate = Color(0.8464331, 0.62307364, 0.55088824, 1)
+custom_minimum_size = Vector2(0, 125)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("7_h7svo")
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/SoundSlider/TextureRect" unique_id=825723940]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 13
+theme_override_constants/margin_right = 35
+theme_override_constants/margin_bottom = 12
+
+[node name="Sound" type="HSlider" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/SoundSlider/TextureRect/MarginContainer" unique_id=1435040372]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_icons/grabber = ExtResource("8_bv8d7")
+theme_override_icons/grabber_highlight = ExtResource("8_bv8d7")
+theme_override_icons/grabber_disabled = SubResource("CompressedTexture2D_h7svo")
+theme_override_styles/slider = SubResource("StyleBoxEmpty_fc7h7")
+theme_override_styles/grabber_area = SubResource("StyleBoxEmpty_lne16")
+max_value = 1.0
+step = 0.01
+value = 1.0
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/SoundSlider" unique_id=426091453]
+visible = false
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+size_flags_vertical = 4
+value = 85.0
+nine_patch_stretch = true
+texture_under = SubResource("GradientTexture2D_h3wf3")
+texture_progress = SubResource("GradientTexture2D_hpsf4")
+
+[node name="Panel" type="Panel" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/SoundSlider" unique_id=1686349467]
+visible = false
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_urtlg")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=250253726]
+layout_mode = 2
+
+[node name="Music" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1150107342 instance=ExtResource("4_q5vkj")]
+custom_minimum_size = Vector2(175, 175)
+layout_mode = 2
+size_flags_horizontal = 4
+normal_texture = ExtResource("9_vqfjx")
+pressed_texture = ExtResource("10_vrtwl")
+toggle_mode = true
+
+[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/Music" index="1" unique_id=305539685]
+modulate = Color(1, 1, 1, 1)
+texture = ExtResource("9_vqfjx")
+expand_mode = 1
+
+[node name="MusicSlider" type="PanelContainer" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1680368218]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxEmpty_r68mo")
+
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MusicSlider" unique_id=693704665]
+self_modulate = Color(0.8464331, 0.62307364, 0.55088824, 1)
+custom_minimum_size = Vector2(0, 125)
+layout_mode = 2
+size_flags_vertical = 4
+texture = ExtResource("7_h7svo")
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MusicSlider/TextureRect" unique_id=576631926]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 13
+theme_override_constants/margin_right = 35
+theme_override_constants/margin_bottom = 12
+
+[node name="Music" type="HSlider" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MusicSlider/TextureRect/MarginContainer" unique_id=10263467]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_icons/grabber = ExtResource("8_bv8d7")
+theme_override_icons/grabber_highlight = ExtResource("8_bv8d7")
+theme_override_icons/grabber_disabled = ExtResource("8_bv8d7")
+theme_override_styles/slider = SubResource("StyleBoxEmpty_fc7h7")
+theme_override_styles/grabber_area = SubResource("StyleBoxEmpty_lne16")
+max_value = 1.0
+step = 0.01
+value = 1.0
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MusicSlider" unique_id=1318506640]
+visible = false
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+size_flags_vertical = 4
+value = 85.0
+nine_patch_stretch = true
+texture_under = SubResource("GradientTexture2D_h3wf3")
+texture_progress = SubResource("GradientTexture2D_hpsf4")
+
+[node name="Panel" type="Panel" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MusicSlider" unique_id=1623610946]
+visible = false
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_urtlg")
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=685134985]
+layout_mode = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+
+[node name="Close" parent="PanelContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=568855023 instance=ExtResource("4_q5vkj")]
+layout_mode = 2
+
+[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/MarginContainer/Close" index="1" unique_id=305539685]
+modulate = Color(1, 1, 1, 1)
+
+[node name="Label" parent="PanelContainer/MarginContainer/VBoxContainer/MarginContainer/Close/MarginContainer" parent_id_path=PackedInt32Array(568855023, 315979647) index="0" unique_id=571982774]
+text = "Close"
+
+[editable path="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Sound"]
+[editable path="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/Music"]
+[editable path="PanelContainer/MarginContainer/VBoxContainer/MarginContainer/Close"]

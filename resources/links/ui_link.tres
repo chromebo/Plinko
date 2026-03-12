@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="UILink" format=3 uid="uid://bv8ffwqa6hua6"]
+
+[ext_resource type="Script" uid="uid://p42rqdv6qqc1" path="res://resources/links/_ui_link.gd" id="1_2rrwm"]
+
+[resource]
+script = ExtResource("1_2rrwm")

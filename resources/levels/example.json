@@ -1,0 +1,18 @@
+{
+	"EGGS": {
+		"DEFAULT": 10,
+		"OSTRICH": 10,
+		"GOLDEN": 10,
+		"ROTTEN": 10
+	},
+	"TIME": 30,
+	"PIN_ROWS": 10,
+	"Y_OFFSET": 200,
+	"PER_STUDS_RANGE": 250,
+	"PIN_RADIUS": 60,
+	"BALL_RADIUS": 50,
+	"BG": 1,
+	"IS_PIRAMIDAL_PINS": 1,
+	"IS_CENTER_SPAWN": 1,
+	"BOARD_SIZE": 1
+}

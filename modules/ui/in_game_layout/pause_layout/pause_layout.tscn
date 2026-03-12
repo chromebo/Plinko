@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://fqtxspkpnbk5"]
+
+[ext_resource type="Script" uid="uid://bcymsrtmnh07d" path="res://modules/ui/in_game_layout/pause_layout/pause_layout.gd" id="1_0fixx"]
+[ext_resource type="PackedScene" uid="uid://cgwbf058ucs3p" path="res://modules/ui/custom_button/custom_button.tscn" id="1_a0t10"]
+[ext_resource type="Texture2D" uid="uid://ddi2gf58jlecj" path="res://resources/visual/ui/кнопка домой.png" id="2_4jn44"]
+[ext_resource type="Resource" uid="uid://bdqe2q1m4as1g" path="res://resources/links/game_settings_link.tres" id="2_atm1y"]
+[ext_resource type="Texture2D" uid="uid://b853gp8l88u60" path="res://resources/visual/ui/кнопка перезапуска.png" id="3_8qs0v"]
+[ext_resource type="Resource" uid="uid://chsav1gl8adcw" path="res://resources/links/game_stats_link.tres" id="3_umlg4"]
+[ext_resource type="Resource" uid="uid://bv8ffwqa6hua6" path="res://resources/links/ui_link.tres" id="4_rksi4"]
+[ext_resource type="Texture2D" uid="uid://caeh83623wuc0" path="res://resources/visual/ui/пуск.png" id="4_uhs12"]
+
+[sub_resource type="Gradient" id="Gradient_my2pm"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0, 0, 0, 0.54901963)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_i7ifs"]
+gradient = SubResource("Gradient_my2pm")
+
+[node name="PauseLayout" type="Control" unique_id=1928728457 node_paths=PackedStringArray("main_menu_button", "restart_button", "resume_button")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0fixx")
+main_menu_button = NodePath("VBoxContainer/HBoxContainer/MainMenu")
+restart_button = NodePath("VBoxContainer/HBoxContainer/Restart")
+resume_button = NodePath("VBoxContainer/HBoxContainer/Resume")
+game_settings = ExtResource("2_atm1y")
+game_stats = ExtResource("3_umlg4")
+ui_link = ExtResource("4_rksi4")
+
+[node name="Shade" type="TextureRect" parent="." unique_id=818645123]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_i7ifs")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=790697885]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 72
+
+[node name="Label2" type="Label" parent="VBoxContainer" unique_id=400916720]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 200
+text = "PAUSE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=1772044215]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="MainMenu" parent="VBoxContainer/HBoxContainer" unique_id=1092788044 instance=ExtResource("1_a0t10")]
+custom_minimum_size = Vector2(300, 200)
+layout_mode = 2
+normal_texture = null
+pressed_texture = null
+
+[node name="BG" parent="VBoxContainer/HBoxContainer/MainMenu" index="1" unique_id=305539685]
+modulate = Color(1, 1, 1, 1)
+texture = ExtResource("2_4jn44")
+
+[node name="Restart" parent="VBoxContainer/HBoxContainer" unique_id=1438196280 instance=ExtResource("1_a0t10")]
+custom_minimum_size = Vector2(300, 200)
+layout_mode = 2
+normal_texture = null
+pressed_texture = null
+
+[node name="BG" parent="VBoxContainer/HBoxContainer/Restart" index="1" unique_id=305539685]
+modulate = Color(1, 1, 1, 1)
+texture = ExtResource("3_8qs0v")
+
+[node name="Resume" parent="VBoxContainer/HBoxContainer" unique_id=445336744 instance=ExtResource("1_a0t10")]
+custom_minimum_size = Vector2(300, 200)
+layout_mode = 2
+normal_texture = null
+pressed_texture = null
+
+[node name="BG" parent="VBoxContainer/HBoxContainer/Resume" index="1" unique_id=305539685]
+modulate = Color(1, 0.89, 0.89, 1)
+texture = ExtResource("4_uhs12")
+
+[editable path="VBoxContainer/HBoxContainer/MainMenu"]
+[editable path="VBoxContainer/HBoxContainer/Restart"]
+[editable path="VBoxContainer/HBoxContainer/Resume"]

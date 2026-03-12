@@ -1,0 +1,329 @@
+[gd_scene format=3 uid="uid://b8psp6kntd143"]
+
+[ext_resource type="Script" uid="uid://duahybato3xxy" path="res://modules/ui/in_game_layout/in_game_layout.gd" id="1_2h52j"]
+[ext_resource type="Script" uid="uid://ccqscolb0a1fm" path="res://modules/ui/in_game_layout/debug/game_settings_panel.gd" id="1_ivrip"]
+[ext_resource type="Resource" uid="uid://bdqe2q1m4as1g" path="res://resources/links/game_settings_link.tres" id="2_cidwg"]
+[ext_resource type="Texture2D" uid="uid://doeeemeixs7e6" path="res://resources/visual/ui/сердце -.png" id="3_7eh2j"]
+[ext_resource type="Script" uid="uid://cexg4xkyiu1i0" path="res://modules/ui/in_game_layout/debug/game_stats.gd" id="3_h4yd0"]
+[ext_resource type="Resource" uid="uid://chsav1gl8adcw" path="res://resources/links/game_stats_link.tres" id="4_7qa7x"]
+[ext_resource type="Texture2D" uid="uid://ckrr1lxit5lbv" path="res://resources/visual/ui/сердце.png" id="5_dxshx"]
+[ext_resource type="Script" uid="uid://ctxbn0pvvpklb" path="res://modules/ui/in_game_layout/input_panel.gd" id="5_r04ip"]
+[ext_resource type="Resource" uid="uid://oucfbyxet3mr" path="res://resources/links/sound_link.tres" id="6_pgw24"]
+[ext_resource type="Resource" uid="uid://bhfbws5jilfrk" path="res://resources/links/input_link.tres" id="6_qyd0j"]
+[ext_resource type="Script" uid="uid://cwcv76g4xeceu" path="res://modules/ui/in_game_layout/points_gained_controller/points_gained_controller.gd" id="7_fot44"]
+[ext_resource type="PackedScene" uid="uid://c6hudjw0sqb3a" path="res://modules/ui/in_game_layout/level_ended_layout/level_ended_layout.tscn" id="8_lgk6i"]
+[ext_resource type="PackedScene" uid="uid://cgwbf058ucs3p" path="res://modules/ui/custom_button/custom_button.tscn" id="10_my2pm"]
+[ext_resource type="Texture2D" uid="uid://84yhtx16gyx" path="res://resources/visual/ui/пауза.png" id="11_i7ifs"]
+[ext_resource type="PackedScene" uid="uid://fqtxspkpnbk5" path="res://modules/ui/in_game_layout/pause_layout/pause_layout.tscn" id="12_i7ifs"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dxshx"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_h2yge"]
+
+[node name="InGameLayout" type="Control" unique_id=51037934 node_paths=PackedStringArray("pause_button", "pause_layout", "hp_container", "hit_fade")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2h52j")
+hp_texture_full = ExtResource("5_dxshx")
+hp_texture_empty = ExtResource("3_7eh2j")
+pause_button = NodePath("PauseButton/Pause")
+pause_layout = NodePath("PauseLayout")
+hp_container = NodePath("Hp/PanelContainer/MarginContainer/HpTextContainer")
+hit_fade = NodePath("HitFade")
+game_stats = ExtResource("4_7qa7x")
+game_settings = ExtResource("2_cidwg")
+sound_link = ExtResource("6_pgw24")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=465885575]
+layout_mode = 0
+offset_right = 480.0
+offset_bottom = 456.0
+
+[node name="GameSettingsPanel" type="PanelContainer" parent="VBoxContainer" unique_id=522225452 node_paths=PackedStringArray("pin_rows_input", "y_offset_input", "per_studs_range_input", "pin_radius_input", "ball_radius_input", "is_piramidal_pins_input", "is_center_spawn")]
+visible = false
+layout_mode = 2
+script = ExtResource("1_ivrip")
+game_settings = ExtResource("2_cidwg")
+pin_rows_input = NodePath("MarginContainer/VBoxContainer/HBoxContainer5/PinRows")
+y_offset_input = NodePath("MarginContainer/VBoxContainer/HBoxContainer/YOffset")
+per_studs_range_input = NodePath("MarginContainer/VBoxContainer/HBoxContainer2/PerStudsRange")
+pin_radius_input = NodePath("MarginContainer/VBoxContainer/HBoxContainer3/PinSize")
+ball_radius_input = NodePath("MarginContainer/VBoxContainer/HBoxContainer4/BallSize")
+is_piramidal_pins_input = NodePath("MarginContainer/VBoxContainer/HBoxContainer6/IsPiramidal")
+is_center_spawn = NodePath("MarginContainer/VBoxContainer/HBoxContainer7/IsCenterSpawn")
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/GameSettingsPanel" unique_id=894043362]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/GameSettingsPanel/MarginContainer" unique_id=488168518]
+layout_mode = 2
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer" unique_id=339810368]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=827388550]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "pin_rows"
+
+[node name="PinRows" type="LineEdit" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer/HBoxContainer5" unique_id=1486513496]
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_font_sizes/font_size = 36
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer" unique_id=179454068]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=659244501]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "y_offset"
+
+[node name="YOffset" type="LineEdit" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=895403324]
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_font_sizes/font_size = 36
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer" unique_id=2069178777]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=430227876]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "per_studs_range"
+
+[node name="PerStudsRange" type="LineEdit" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=989258918]
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_font_sizes/font_size = 36
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer" unique_id=281974809]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=156732371]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "pin_radius"
+
+[node name="PinSize" type="LineEdit" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer/HBoxContainer3" unique_id=1244191919]
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_font_sizes/font_size = 36
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer" unique_id=1515644397]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=134188680]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "ball_radius"
+
+[node name="BallSize" type="LineEdit" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer/HBoxContainer4" unique_id=185222063]
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_font_sizes/font_size = 36
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer" unique_id=1558289289]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=73212253]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "IS_PIRAMIDAL"
+
+[node name="IsPiramidal" type="CheckBox" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer/HBoxContainer6" unique_id=1718051815]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="HBoxContainer7" type="HBoxContainer" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer" unique_id=940988522]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer/HBoxContainer7" unique_id=2052572146]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "IS_CENTER_SPAWN"
+
+[node name="IsCenterSpawn" type="CheckBox" parent="VBoxContainer/GameSettingsPanel/MarginContainer/VBoxContainer/HBoxContainer7" unique_id=1800278496]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_horizontal = 10
+
+[node name="GameStats" type="MarginContainer" parent="VBoxContainer" unique_id=542210979 node_paths=PackedStringArray("balls_counter", "points_counter")]
+layout_mode = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+script = ExtResource("3_h4yd0")
+balls_counter = NodePath("VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/BallsCounter")
+points_counter = NodePath("VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/PointsCounter")
+game_stats = ExtResource("4_7qa7x")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/GameStats" unique_id=1495317812]
+layout_mode = 2
+theme_override_constants/separation = 25
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer/GameStats/VBoxContainer" unique_id=1731398066]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_dxshx")
+
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/GameStats/VBoxContainer/PanelContainer" unique_id=985759746]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/GameStats/VBoxContainer/PanelContainer/MarginContainer" unique_id=1918541424]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/GameStats/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=470244965]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/GameStats/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=931979838]
+layout_mode = 2
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 80
+text = "Points:"
+
+[node name="PointsCounter" type="Label" parent="VBoxContainer/GameStats/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1778947506]
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 80
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/GameStats/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=2055043811]
+visible = false
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/GameStats/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1826317530]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "Balls collected:"
+
+[node name="BallsCounter" type="Label" parent="VBoxContainer/GameStats/VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=614743226]
+layout_mode = 2
+size_flags_horizontal = 10
+theme_override_font_sizes/font_size = 36
+
+[node name="InputPanel" type="PanelContainer" parent="." unique_id=1026848957]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -900.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_h2yge")
+script = ExtResource("5_r04ip")
+input_res = ExtResource("6_qyd0j")
+
+[node name="PointsGainedController" type="Control" parent="." unique_id=1344674103]
+anchors_preset = 0
+script = ExtResource("7_fot44")
+game_stats = ExtResource("4_7qa7x")
+
+[node name="PauseButton" type="MarginContainer" parent="." unique_id=945383194]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -300.0
+offset_bottom = 297.6247
+grow_horizontal = 0
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="Pause" parent="PauseButton" unique_id=1092788044 instance=ExtResource("10_my2pm")]
+custom_minimum_size = Vector2(200, 50)
+layout_mode = 2
+normal_texture = null
+pressed_texture = null
+
+[node name="BG" parent="PauseButton/Pause" index="1" unique_id=305539685]
+modulate = Color(1, 1, 1, 1)
+texture = ExtResource("11_i7ifs")
+
+[node name="LevelEndedLayout" parent="." unique_id=739854037 instance=ExtResource("8_lgk6i")]
+visible = false
+layout_mode = 1
+
+[node name="Hp" type="MarginContainer" parent="." unique_id=925185908]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 2158.0
+offset_right = 1000.0
+offset_bottom = 2408.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/margin_bottom = 50
+
+[node name="PanelContainer" type="PanelContainer" parent="Hp" unique_id=1398516742]
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="Hp/PanelContainer" unique_id=1643099491]
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="HpTextContainer" type="HBoxContainer" parent="Hp/PanelContainer/MarginContainer" unique_id=1787896264]
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+
+[node name="TextureRect" type="TextureRect" parent="Hp/PanelContainer/MarginContainer/HpTextContainer" unique_id=870751543]
+custom_minimum_size = Vector2(150, 200)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("5_dxshx")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="Hp/PanelContainer/MarginContainer/HpTextContainer" unique_id=669028436]
+custom_minimum_size = Vector2(150, 200)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("5_dxshx")
+expand_mode = 1
+
+[node name="TextureRect3" type="TextureRect" parent="Hp/PanelContainer/MarginContainer/HpTextContainer" unique_id=284445826]
+custom_minimum_size = Vector2(150, 200)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("5_dxshx")
+expand_mode = 1
+
+[node name="PauseLayout" parent="." unique_id=1928728457 instance=ExtResource("12_i7ifs")]
+visible = false
+layout_mode = 1
+
+[node name="HitFade" type="ColorRect" parent="." unique_id=786224786]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.57, 0, 0, 1)
+
+[editable path="PauseButton/Pause"]
