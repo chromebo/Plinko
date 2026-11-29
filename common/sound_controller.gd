@@ -12,6 +12,7 @@ const SOUND_PLAYER_COUNT := 5
 @export var egg_collect_player: AudioStreamPlayer
 @export var button_click_player: AudioStreamPlayer
 @export var button_focused_player: AudioStreamPlayer
+@export var cow_collide_player: AudioStreamPlayer
 
 @export var sound_link: SoundLink
 
@@ -36,6 +37,8 @@ func play_sound(sound_id: Constants.Sound):
 			button_click_player.play()
 		Constants.Sound.BUTTON_FOCUSED:
 			button_focused_player.play()
+		Constants.Sound.COW_COLLIDE:
+			cow_collide_player.play()
 		_:
 			create_oneshot_player(sound_id)
 

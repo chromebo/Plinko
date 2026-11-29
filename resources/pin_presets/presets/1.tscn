@@ -1,0 +1,206 @@
+[gd_scene format=3 uid="uid://bfafcp24aeihj"]
+
+[ext_resource type="PackedScene" uid="uid://bkde5g0uqwbv8" path="res://modules/game/pin/pin.tscn" id="1_2wgyk"]
+
+[node name="Preset" type="Node2D" unique_id=1498770135]
+
+[node name="Pin" parent="." unique_id=92761364 instance=ExtResource("1_2wgyk")]
+position = Vector2(390, 300)
+
+[node name="_RigidBody2D_890553" parent="." unique_id=654618083 instance=ExtResource("1_2wgyk")]
+position = Vector2(540, 300)
+
+[node name="_RigidBody2D_890554" parent="." unique_id=625460005 instance=ExtResource("1_2wgyk")]
+position = Vector2(690, 300)
+
+[node name="_RigidBody2D_890555" parent="." unique_id=896170047 instance=ExtResource("1_2wgyk")]
+position = Vector2(315, 450)
+
+[node name="_RigidBody2D_890556" parent="." unique_id=2023964726 instance=ExtResource("1_2wgyk")]
+position = Vector2(465, 450)
+
+[node name="_RigidBody2D_890557" parent="." unique_id=1584119659 instance=ExtResource("1_2wgyk")]
+position = Vector2(615, 450)
+
+[node name="_RigidBody2D_890558" parent="." unique_id=49732199 instance=ExtResource("1_2wgyk")]
+position = Vector2(765, 450)
+
+[node name="_RigidBody2D_890559" parent="." unique_id=1568817371 instance=ExtResource("1_2wgyk")]
+position = Vector2(240, 600)
+
+[node name="_RigidBody2D_890560" parent="." unique_id=895978497 instance=ExtResource("1_2wgyk")]
+position = Vector2(390, 600)
+
+[node name="_RigidBody2D_890561" parent="." unique_id=1413256331 instance=ExtResource("1_2wgyk")]
+position = Vector2(540, 600)
+
+[node name="_RigidBody2D_890562" parent="." unique_id=1595696352 instance=ExtResource("1_2wgyk")]
+position = Vector2(690, 600)
+
+[node name="_RigidBody2D_890563" parent="." unique_id=493765431 instance=ExtResource("1_2wgyk")]
+position = Vector2(840, 600)
+
+[node name="_RigidBody2D_890564" parent="." unique_id=1022732558 instance=ExtResource("1_2wgyk")]
+position = Vector2(165, 750)
+
+[node name="_RigidBody2D_890565" parent="." unique_id=844626632 instance=ExtResource("1_2wgyk")]
+position = Vector2(315, 750)
+
+[node name="_RigidBody2D_890566" parent="." unique_id=498145152 instance=ExtResource("1_2wgyk")]
+position = Vector2(465, 750)
+
+[node name="_RigidBody2D_890567" parent="." unique_id=1878859378 instance=ExtResource("1_2wgyk")]
+position = Vector2(615, 750)
+
+[node name="_RigidBody2D_890568" parent="." unique_id=1838208987 instance=ExtResource("1_2wgyk")]
+position = Vector2(765, 750)
+
+[node name="_RigidBody2D_890569" parent="." unique_id=1886265027 instance=ExtResource("1_2wgyk")]
+position = Vector2(915, 750)
+
+[node name="_RigidBody2D_890570" parent="." unique_id=738384436 instance=ExtResource("1_2wgyk")]
+position = Vector2(90, 900)
+
+[node name="_RigidBody2D_890571" parent="." unique_id=479136040 instance=ExtResource("1_2wgyk")]
+position = Vector2(240, 900)
+
+[node name="_RigidBody2D_890572" parent="." unique_id=1285932593 instance=ExtResource("1_2wgyk")]
+position = Vector2(390, 900)
+
+[node name="_RigidBody2D_890573" parent="." unique_id=1147401174 instance=ExtResource("1_2wgyk")]
+position = Vector2(540, 900)
+
+[node name="_RigidBody2D_890574" parent="." unique_id=2132217280 instance=ExtResource("1_2wgyk")]
+position = Vector2(690, 900)
+
+[node name="_RigidBody2D_890575" parent="." unique_id=2016986427 instance=ExtResource("1_2wgyk")]
+position = Vector2(840, 900)
+
+[node name="_RigidBody2D_890576" parent="." unique_id=965124726 instance=ExtResource("1_2wgyk")]
+position = Vector2(990, 900)
+
+[node name="_RigidBody2D_890577" parent="." unique_id=373244030 instance=ExtResource("1_2wgyk")]
+position = Vector2(15, 1050)
+
+[node name="_RigidBody2D_890578" parent="." unique_id=910452795 instance=ExtResource("1_2wgyk")]
+position = Vector2(165, 1050)
+
+[node name="_RigidBody2D_890579" parent="." unique_id=1002958936 instance=ExtResource("1_2wgyk")]
+position = Vector2(315, 1050)
+
+[node name="_RigidBody2D_890580" parent="." unique_id=58955245 instance=ExtResource("1_2wgyk")]
+position = Vector2(465, 1050)
+
+[node name="_RigidBody2D_890581" parent="." unique_id=907185417 instance=ExtResource("1_2wgyk")]
+position = Vector2(615, 1050)
+
+[node name="_RigidBody2D_890582" parent="." unique_id=299270252 instance=ExtResource("1_2wgyk")]
+position = Vector2(765, 1050)
+
+[node name="_RigidBody2D_890583" parent="." unique_id=1015588225 instance=ExtResource("1_2wgyk")]
+position = Vector2(915, 1050)
+
+[node name="_RigidBody2D_890584" parent="." unique_id=533881283 instance=ExtResource("1_2wgyk")]
+position = Vector2(1065, 1050)
+
+[node name="_RigidBody2D_890585" parent="." unique_id=1202549811 instance=ExtResource("1_2wgyk")]
+position = Vector2(15, 750)
+
+[node name="_RigidBody2D_890586" parent="." unique_id=285034042 instance=ExtResource("1_2wgyk")]
+position = Vector2(90, 1200)
+
+[node name="_RigidBody2D_890587" parent="." unique_id=2103835668 instance=ExtResource("1_2wgyk")]
+position = Vector2(240, 1200)
+
+[node name="_RigidBody2D_890588" parent="." unique_id=522425189 instance=ExtResource("1_2wgyk")]
+position = Vector2(390, 1200)
+
+[node name="_RigidBody2D_890589" parent="." unique_id=2096870720 instance=ExtResource("1_2wgyk")]
+position = Vector2(540, 1200)
+
+[node name="_RigidBody2D_890590" parent="." unique_id=203281735 instance=ExtResource("1_2wgyk")]
+position = Vector2(690, 1200)
+
+[node name="_RigidBody2D_890591" parent="." unique_id=1371491456 instance=ExtResource("1_2wgyk")]
+position = Vector2(840, 1200)
+
+[node name="_RigidBody2D_890592" parent="." unique_id=1177691559 instance=ExtResource("1_2wgyk")]
+position = Vector2(990, 1200)
+
+[node name="_RigidBody2D_890593" parent="." unique_id=1204793369 instance=ExtResource("1_2wgyk")]
+position = Vector2(915, 450)
+
+[node name="_RigidBody2D_890594" parent="." unique_id=2113056755 instance=ExtResource("1_2wgyk")]
+position = Vector2(90, 600)
+
+[node name="_RigidBody2D_890595" parent="." unique_id=1778586308 instance=ExtResource("1_2wgyk")]
+position = Vector2(15, 1350)
+
+[node name="_RigidBody2D_890596" parent="." unique_id=431858511 instance=ExtResource("1_2wgyk")]
+position = Vector2(165, 1350)
+
+[node name="_RigidBody2D_890597" parent="." unique_id=895833622 instance=ExtResource("1_2wgyk")]
+position = Vector2(315, 1350)
+
+[node name="_RigidBody2D_890598" parent="." unique_id=375030443 instance=ExtResource("1_2wgyk")]
+position = Vector2(465, 1350)
+
+[node name="_RigidBody2D_890599" parent="." unique_id=1492818986 instance=ExtResource("1_2wgyk")]
+position = Vector2(615, 1350)
+
+[node name="_RigidBody2D_890600" parent="." unique_id=1707840966 instance=ExtResource("1_2wgyk")]
+position = Vector2(765, 1350)
+
+[node name="_RigidBody2D_890601" parent="." unique_id=362810375 instance=ExtResource("1_2wgyk")]
+position = Vector2(915, 1350)
+
+[node name="_RigidBody2D_890602" parent="." unique_id=933615292 instance=ExtResource("1_2wgyk")]
+position = Vector2(1065, 1350)
+
+[node name="_RigidBody2D_890603" parent="." unique_id=1010077749 instance=ExtResource("1_2wgyk")]
+position = Vector2(990, 600)
+
+[node name="_RigidBody2D_890604" parent="." unique_id=926390798 instance=ExtResource("1_2wgyk")]
+position = Vector2(165, 450)
+
+[node name="_RigidBody2D_890605" parent="." unique_id=1518409458 instance=ExtResource("1_2wgyk")]
+position = Vector2(240, 300)
+
+[node name="_RigidBody2D_890606" parent="." unique_id=941513282 instance=ExtResource("1_2wgyk")]
+position = Vector2(90, 1500)
+
+[node name="_RigidBody2D_890607" parent="." unique_id=1560307711 instance=ExtResource("1_2wgyk")]
+position = Vector2(240, 1500)
+
+[node name="_RigidBody2D_890608" parent="." unique_id=128945625 instance=ExtResource("1_2wgyk")]
+position = Vector2(390, 1500)
+
+[node name="_RigidBody2D_890609" parent="." unique_id=696370212 instance=ExtResource("1_2wgyk")]
+position = Vector2(540, 1500)
+
+[node name="_RigidBody2D_890610" parent="." unique_id=2144631432 instance=ExtResource("1_2wgyk")]
+position = Vector2(690, 1500)
+
+[node name="_RigidBody2D_890611" parent="." unique_id=1047219453 instance=ExtResource("1_2wgyk")]
+position = Vector2(840, 1500)
+
+[node name="_RigidBody2D_890612" parent="." unique_id=718416195 instance=ExtResource("1_2wgyk")]
+position = Vector2(990, 1500)
+
+[node name="_RigidBody2D_890613" parent="." unique_id=640161521 instance=ExtResource("1_2wgyk")]
+position = Vector2(1065, 450)
+
+[node name="_RigidBody2D_890614" parent="." unique_id=1458665127 instance=ExtResource("1_2wgyk")]
+position = Vector2(1065, 750)
+
+[node name="Pin2" parent="." unique_id=1348988259 instance=ExtResource("1_2wgyk")]
+position = Vector2(15, 450)
+
+[node name="Pin3" parent="." unique_id=1802516756 instance=ExtResource("1_2wgyk")]
+position = Vector2(90, 300)
+
+[node name="Pin4" parent="." unique_id=1894988949 instance=ExtResource("1_2wgyk")]
+position = Vector2(840, 300)
+
+[node name="Pin5" parent="." unique_id=677387649 instance=ExtResource("1_2wgyk")]
+position = Vector2(990, 300)

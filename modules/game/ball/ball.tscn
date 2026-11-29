@@ -1,22 +1,12 @@
 [gd_scene format=3 uid="uid://00wqokkxx4ie"]
 
 [ext_resource type="Script" uid="uid://w62fy4x4v1eb" path="res://modules/game/ball/ball.gd" id="1_rt17h"]
+[ext_resource type="Texture2D" uid="uid://c44t5s08jiu2c" path="res://resources/visual/balls/default.png" id="2_6xgwo"]
+[ext_resource type="Resource" uid="uid://bicpg2prdn1pg" path="res://resources/collections/ball_sources.tres" id="2_ddmvw"]
 [ext_resource type="Resource" uid="uid://bdqe2q1m4as1g" path="res://resources/links/game_settings_link.tres" id="6_yb3ig"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_rt17h"]
-bounce = 0.3
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_hxn3t"]
-load_path = "res://.godot/imported/обычное.png-3b860a5d018f3aaf1380b384abde757b.ctex"
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ddmvw"]
-load_path = "res://.godot/imported/яйцостраус.png-0aa19c2acdd0bf6b8a860aeebf32bfd2.ctex"
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_0un81"]
-load_path = "res://.godot/imported/яйцо2.png-3f38ec9e95ee272173e90f503a850ca6.ctex"
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_yb3ig"]
-load_path = "res://.godot/imported/яйцоголдС0.png-62b8f602ea53a26b34f7257354293941.ctex"
+bounce = 1.0
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_cbx31"]
 custom_solver_bias = 1.0
@@ -24,15 +14,11 @@ radius = 20.0
 
 [node name="Ball" type="RigidBody2D" unique_id=2133942266 node_paths=PackedStringArray("texture", "physics_shape")]
 collision_layer = 2
+collision_mask = 9
 physics_material_override = SubResource("PhysicsMaterial_rt17h")
 gravity_scale = 0.6
 script = ExtResource("1_rt17h")
-texture_dict = Dictionary[int, Texture2D]({
-0: SubResource("CompressedTexture2D_hxn3t"),
-1: SubResource("CompressedTexture2D_ddmvw"),
-2: SubResource("CompressedTexture2D_0un81"),
-3: SubResource("CompressedTexture2D_yb3ig")
-})
+texture_collection = ExtResource("2_ddmvw")
 texture = NodePath("TextureRect")
 physics_shape = NodePath("CollisionShape2D")
 game_settings = ExtResource("6_yb3ig")
@@ -45,5 +31,5 @@ offset_left = -20.0
 offset_top = -25.0
 offset_right = 20.0
 offset_bottom = 25.0
-texture = SubResource("CompressedTexture2D_ddmvw")
+texture = ExtResource("2_6xgwo")
 expand_mode = 1

@@ -1,0 +1,234 @@
+[gd_scene format=3 uid="uid://deh50wd5cqbk5"]
+
+[ext_resource type="PackedScene" uid="uid://bt0s2bmkillp1" path="res://modules/game/rotor/rotor.tscn" id="1_fxv5g"]
+[ext_resource type="PackedScene" uid="uid://ewxi0wis03uo" path="res://modules/game/junk_spawner/junk_spawner.tscn" id="1_pbhh5"]
+[ext_resource type="PackedScene" uid="uid://b18rex0qq4seo" path="res://modules/game/pin/pendulum/pendulum.tscn" id="2_fxv5g"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_metid"]
+size = Vector2(100, 3000)
+
+[node name="Preset" type="Node2D" unique_id=1803386187]
+
+[node name="Borders" type="StaticBody2D" parent="." unique_id=725192257]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders" unique_id=1656418935]
+position = Vector2(1130, 986)
+shape = SubResource("RectangleShape2D_metid")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Borders" unique_id=1006798183]
+position = Vector2(-50, 983)
+shape = SubResource("RectangleShape2D_metid")
+
+[node name="StaticBody2D" parent="Borders" unique_id=1416787396 instance=ExtResource("1_fxv5g")]
+position = Vector2(558, 1120)
+speed = 100
+
+[node name="JunkSpawner" parent="." unique_id=1532967284 instance=ExtResource("1_pbhh5")]
+position = Vector2(-373, 2007)
+target_position = Vector2(462, -575)
+spawn_period_start = 1.0
+spawn_period_end = 2.0
+speed = 2
+
+[node name="JunkSpawner3" parent="." unique_id=2009939379 instance=ExtResource("1_pbhh5")]
+position = Vector2(1439, 2007)
+target_position = Vector2(-497, -604)
+spawn_period_start = 1.0
+spawn_period_end = 2.0
+speed = 2
+
+[node name="Pendulum" parent="." unique_id=1445267548 instance=ExtResource("2_fxv5g")]
+position = Vector2(1056, 536)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum2" parent="." unique_id=1087896786 instance=ExtResource("2_fxv5g")]
+position = Vector2(896, 536)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum4" parent="." unique_id=946482197 instance=ExtResource("2_fxv5g")]
+position = Vector2(816, 536)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum6" parent="." unique_id=1134062283 instance=ExtResource("2_fxv5g")]
+position = Vector2(976, 536)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum23" parent="." unique_id=867069152 instance=ExtResource("2_fxv5g")]
+position = Vector2(576, 536)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum26" parent="." unique_id=1127327295 instance=ExtResource("2_fxv5g")]
+position = Vector2(656, 536)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum27" parent="." unique_id=151623767 instance=ExtResource("2_fxv5g")]
+position = Vector2(736, 536)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum5" parent="." unique_id=1881412674 instance=ExtResource("2_fxv5g")]
+position = Vector2(503, 536)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum7" parent="." unique_id=539088889 instance=ExtResource("2_fxv5g")]
+position = Vector2(343, 536)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum11" parent="." unique_id=142890989 instance=ExtResource("2_fxv5g")]
+position = Vector2(263, 536)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum12" parent="." unique_id=1125833877 instance=ExtResource("2_fxv5g")]
+position = Vector2(423, 536)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum30" parent="." unique_id=391591966 instance=ExtResource("2_fxv5g")]
+position = Vector2(23, 536)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum33" parent="." unique_id=798717031 instance=ExtResource("2_fxv5g")]
+position = Vector2(103, 536)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum34" parent="." unique_id=1828095051 instance=ExtResource("2_fxv5g")]
+position = Vector2(183, 536)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum3" parent="." unique_id=1339810101 instance=ExtResource("2_fxv5g")]
+position = Vector2(1056, 322)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum8" parent="." unique_id=417566409 instance=ExtResource("2_fxv5g")]
+position = Vector2(896, 322)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum9" parent="." unique_id=657732762 instance=ExtResource("2_fxv5g")]
+position = Vector2(816, 322)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum10" parent="." unique_id=1709972472 instance=ExtResource("2_fxv5g")]
+position = Vector2(976, 322)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum24" parent="." unique_id=1063159173 instance=ExtResource("2_fxv5g")]
+position = Vector2(576, 322)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum28" parent="." unique_id=412415801 instance=ExtResource("2_fxv5g")]
+position = Vector2(656, 322)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum29" parent="." unique_id=14364277 instance=ExtResource("2_fxv5g")]
+position = Vector2(736, 322)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum13" parent="." unique_id=1949263507 instance=ExtResource("2_fxv5g")]
+position = Vector2(503, 322)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum14" parent="." unique_id=1487512659 instance=ExtResource("2_fxv5g")]
+position = Vector2(343, 322)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum15" parent="." unique_id=1443151765 instance=ExtResource("2_fxv5g")]
+position = Vector2(263, 322)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum16" parent="." unique_id=1497612649 instance=ExtResource("2_fxv5g")]
+position = Vector2(423, 322)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum31" parent="." unique_id=489569598 instance=ExtResource("2_fxv5g")]
+position = Vector2(23, 322)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum35" parent="." unique_id=607873477 instance=ExtResource("2_fxv5g")]
+position = Vector2(103, 322)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0
+
+[node name="Pendulum36" parent="." unique_id=1739592589 instance=ExtResource("2_fxv5g")]
+position = Vector2(183, 322)
+move_vector = Vector2(0, -100)
+move_period_start = 5.0
+move_period_end = 7.5
+move_length = 5.0

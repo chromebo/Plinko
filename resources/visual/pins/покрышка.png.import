@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://im61r3g7dhwb"
-path="res://.godot/imported/покрышка.png-217443575a8c81b7f0ac1cac2eb06351.ctex"
+path.s3tc="res://.godot/imported/покрышка.png-217443575a8c81b7f0ac1cac2eb06351.s3tc.ctex"
+path.etc2="res://.godot/imported/покрышка.png-217443575a8c81b7f0ac1cac2eb06351.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://resources/visual/pins/покрышка.png"
-dest_files=["res://.godot/imported/покрышка.png-217443575a8c81b7f0ac1cac2eb06351.ctex"]
+dest_files=["res://.godot/imported/покрышка.png-217443575a8c81b7f0ac1cac2eb06351.s3tc.ctex", "res://.godot/imported/покрышка.png-217443575a8c81b7f0ac1cac2eb06351.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

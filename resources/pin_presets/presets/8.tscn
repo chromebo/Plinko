@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://dt57jb7nvuuoy"]
+
+[ext_resource type="PackedScene" uid="uid://bkde5g0uqwbv8" path="res://modules/game/pin/pin.tscn" id="1_tpbdd"]
+[ext_resource type="PackedScene" uid="uid://brya16loo270s" path="res://modules/game/vent/vent.tscn" id="2_1r4h6"]
+[ext_resource type="PackedScene" uid="uid://dulpffkc6lgg1" path="res://modules/game/sticky_panel/sticky_panel.tscn" id="3_hhcuh"]
+[ext_resource type="PackedScene" uid="uid://ewxi0wis03uo" path="res://modules/game/junk_spawner/junk_spawner.tscn" id="4_ltbym"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hhcuh"]
+size = Vector2(100, 3000)
+
+[node name="Preset" type="Node2D" unique_id=1307663397]
+
+[node name="StickyPanel" parent="." unique_id=153150846 instance=ExtResource("3_hhcuh")]
+position = Vector2(312, 704)
+scale = Vector2(2, 2)
+
+[node name="Pin" parent="." unique_id=895397388 instance=ExtResource("1_tpbdd")]
+position = Vector2(520, 576)
+
+[node name="_StaticBody2D_246358" parent="." unique_id=1732834015 instance=ExtResource("1_tpbdd")]
+position = Vector2(658, 379)
+
+[node name="_StaticBody2D_246360" parent="." unique_id=1337042636 instance=ExtResource("1_tpbdd")]
+position = Vector2(382, 379)
+
+[node name="_StaticBody2D_246361" parent="." unique_id=517744693 instance=ExtResource("1_tpbdd")]
+position = Vector2(165, 296)
+
+[node name="_StaticBody2D_246365" parent="." unique_id=976750185 instance=ExtResource("1_tpbdd")]
+position = Vector2(0, 493)
+
+[node name="_StaticBody2D_246372" parent="." unique_id=281822631 instance=ExtResource("1_tpbdd")]
+position = Vector2(261, 983)
+
+[node name="Pin2" parent="." unique_id=1084783169 instance=ExtResource("1_tpbdd")]
+position = Vector2(900, 296)
+
+[node name="@StaticBody2D@296743" parent="." unique_id=705347326 instance=ExtResource("1_tpbdd")]
+position = Vector2(1073, 493)
+
+[node name="_StaticBody2D_246364" parent="." unique_id=1102080817 instance=ExtResource("1_tpbdd")]
+position = Vector2(940, 781)
+bounce_override = 20.0
+
+[node name="_StaticBody2D_246369" parent="." unique_id=1858523951 instance=ExtResource("1_tpbdd")]
+position = Vector2(811, 983)
+
+[node name="_StaticBody2D_246362" parent="." unique_id=121934759 instance=ExtResource("1_tpbdd")]
+position = Vector2(106, 781)
+bounce_override = 20.0
+
+[node name="_StaticBody2D_246371" parent="." unique_id=1642611866 instance=ExtResource("1_tpbdd")]
+position = Vector2(539, 1192)
+
+[node name="Vent" parent="." unique_id=1434482138 instance=ExtResource("2_1r4h6")]
+position = Vector2(7, 755)
+gravity = 2048.0
+
+[node name="Vent2" parent="." unique_id=740885556 instance=ExtResource("2_1r4h6")]
+position = Vector2(1061, 763)
+rotation = -3.1415927
+gravity = 2048.0
+
+[node name="Borders" type="StaticBody2D" parent="." unique_id=216032579]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders" unique_id=1945952533]
+position = Vector2(1130, 986)
+shape = SubResource("RectangleShape2D_hhcuh")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Borders" unique_id=687248196]
+position = Vector2(-50, 983)
+shape = SubResource("RectangleShape2D_hhcuh")
+
+[node name="JunkSpawner" parent="." unique_id=1532967284 instance=ExtResource("4_ltbym")]
+position = Vector2(-109, 2190)
+target_position = Vector2(293, -390)
+spawn_period_start = 0.3
+spawn_period_end = 0.5
+speed = 3
+
+[node name="JunkSpawner2" parent="." unique_id=1558368549 instance=ExtResource("4_ltbym")]
+position = Vector2(1150, 2250)
+target_position = Vector2(-253, -437)
+spawn_period_start = 0.3
+spawn_period_end = 0.5
+speed = 3

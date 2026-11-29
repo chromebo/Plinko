@@ -2,7 +2,7 @@
 
 importer="mp3"
 type="AudioStreamMP3"
-uid="uid://ooue51x4ny1x"
+uid="uid://bf0l5vrqce77h"
 path="res://.godot/imported/яйцо разббивается.mp3-e7951bb01cd120b4fdc883e1c08e5ab9.mp3str"
 
 [deps]
@@ -13,7 +13,7 @@ dest_files=["res://.godot/imported/яйцо разббивается.mp3-e7951bb
 [params]
 
 loop=false
-loop_offset=0.0
-bpm=0.0
+loop_offset=0
+bpm=0
 beat_count=0
 bar_beats=4

@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dhl7qlk3v1kyg"]
+
+[ext_resource type="Script" uid="uid://dwklasilkw5es" path="res://modules/game/movable_pin/movable_pin.gd" id="1_2xoy0"]
+[ext_resource type="PackedScene" uid="uid://bkde5g0uqwbv8" path="res://modules/game/pin/pin.tscn" id="1_vchom"]
+
+[node name="MovablePin" unique_id=92761364 instance=ExtResource("1_vchom")]
+script = ExtResource("1_2xoy0")
+normalized_direction = Vector2(0, 0)
+speed = 0

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://na40cb4dwx25"
+path="res://.godot/imported/дерево ломается.mp3-5fcb4983b5b38575d14f09badc067788.mp3str"
+
+[deps]
+
+source_file="res://resources/sounds/themed/дерево ломается.mp3"
+dest_files=["res://.godot/imported/дерево ломается.mp3-5fcb4983b5b38575d14f09badc067788.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

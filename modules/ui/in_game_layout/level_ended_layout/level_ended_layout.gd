@@ -17,6 +17,7 @@ extends PanelContainer
 @export var points_label: Label
 @export var best_label: Label
 @export var money_gained_label: Label
+@export var tab_header_label: Label
 @export var win_setup: Container
 @export var lose_setup: Container
 @export_group("Links")
@@ -37,7 +38,6 @@ func _ready() -> void:
 	game_stats.level_finished.connect(_on_level_finished)
 	menu_button.pressed.connect(_on_menu_pressed)
 	restart_button.pressed.connect(_on_restart_pressed)
-	next_button.pressed.connect(_on_next_pressed)
 
 
 func _on_level_finished():
@@ -51,11 +51,13 @@ func _on_level_finished():
 
 func _setup_layout(current_level_stars: int):
 	if current_level_stars == 0:
+		tab_header_label.text = "FAILED"
 		sound_link.play(Constants.Sound.LOSE)
 		win_setup.visible = false
 		lose_setup.visible = true
 		return
 
+	tab_header_label.text = "SUCCESS"
 	sound_link.play(Constants.Sound.WIN)
 	win_setup.visible = true
 	lose_setup.visible = false
@@ -84,6 +86,8 @@ func _setup_layout(current_level_stars: int):
 
 
 func _on_menu_pressed():
+	if next_button.pressed.is_connected(_on_next_pressed):
+		next_button.pressed.disconnect(_on_next_pressed)
 	self.visible = false
 	ui_link.go_to_main_menu()
 	game_stats.clear_data()
@@ -99,6 +103,7 @@ func _on_next_pressed(next_level_index: int):
 	next_button.pressed.disconnect(_on_next_pressed)
 	game_settings.load_level(LevelLoader.levels[next_level_index])
 	game_stats.clear_data()
+	game_stats.current_level = LevelLoader.levels[next_level_index]
 	self.visible = false
 
 

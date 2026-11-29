@@ -5,6 +5,7 @@
 [node name="Label" type="Label" unique_id=1031537527]
 offset_right = 40.0
 offset_bottom = 23.0
+theme_override_constants/outline_size = 20
 theme_override_font_sizes/font_size = 100
 text = "+100"
 script = ExtResource("1_ck5iv")

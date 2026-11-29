@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="BallSources" format=3 uid="uid://bicpg2prdn1pg"]
+
+[ext_resource type="Script" uid="uid://bric6b0an6mc3" path="res://resources/collections/_ball_sources.gd" id="1_61wgi"]
+[ext_resource type="Texture2D" uid="uid://cpy2su5aqxop4" path="res://resources/visual/balls/default/рубащка.png" id="1_167oq"]
+[ext_resource type="Texture2D" uid="uid://dlpadboc4lsit" path="res://resources/visual/balls/default/корова.png" id="2_k11xe"]
+[ext_resource type="Texture2D" uid="uid://dc5ctedp2753n" path="res://resources/visual/balls/default/урожай.png" id="3_wqd5r"]
+[ext_resource type="Texture2D" uid="uid://etuxh4f3utha" path="res://resources/visual/balls/default/цветы.png" id="4_4q7ur"]
+[ext_resource type="Texture2D" uid="uid://c44t5s08jiu2c" path="res://resources/visual/balls/default.png" id="6_rpvsf"]
+[ext_resource type="Texture2D" uid="uid://4q542ajhjpty" path="res://resources/visual/balls/ostrich.png" id="7_62x0b"]
+[ext_resource type="Texture2D" uid="uid://d0rj2fyaka0na" path="res://resources/visual/balls/rotten.png" id="8_33ln2"]
+[ext_resource type="Texture2D" uid="uid://b8v8jkcjrrrii" path="res://resources/visual/balls/golden.png" id="9_61n3t"]
+[ext_resource type="Texture2D" uid="uid://cnhw0jt6ftldn" path="res://resources/visual/balls/time.png" id="10_djwf1"]
+[ext_resource type="Texture2D" uid="uid://darsw1rumgvxq" path="res://resources/visual/balls/invulnerable.png" id="11_egiic"]
+[ext_resource type="Texture2D" uid="uid://ccx0gn7h20kw3" path="res://resources/visual/balls/investment.png" id="12_7bpsh"]
+[ext_resource type="Texture2D" uid="uid://d3b5y8ahd3twj" path="res://resources/visual/balls/speed.png" id="13_2cdwb"]
+[ext_resource type="Texture2D" uid="uid://cu78yohqmuq28" path="res://resources/visual/balls/bomb.png" id="14_5lt8j"]
+[ext_resource type="Texture2D" uid="uid://b2fjoengvxfbj" path="res://resources/visual/balls/living.png" id="15_7bwyd"]
+[ext_resource type="Texture2D" uid="uid://dpc5sm34pmt6w" path="res://resources/visual/balls/rubber.png" id="16_k11xe"]
+
+[resource]
+script = ExtResource("1_61wgi")
+standard_skins = Dictionary[int, Texture2D]({
+0: ExtResource("6_rpvsf"),
+1: ExtResource("7_62x0b"),
+2: ExtResource("8_33ln2"),
+3: ExtResource("9_61n3t"),
+4: ExtResource("10_djwf1"),
+5: ExtResource("11_egiic"),
+6: ExtResource("12_7bpsh"),
+7: ExtResource("13_2cdwb"),
+8: ExtResource("14_5lt8j"),
+9: ExtResource("16_k11xe"),
+10: ExtResource("15_7bwyd")
+})
+default_skins = Dictionary[int, Texture2D]({
+100: ExtResource("2_k11xe"),
+101: ExtResource("1_167oq"),
+102: ExtResource("3_wqd5r"),
+103: ExtResource("4_4q7ur")
+})

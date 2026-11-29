@@ -1,0 +1,20 @@
+{
+	"EGGS": {
+		"DEFAULT": 20.0,
+		"OSTRICH": 20.0
+	},
+	"TIME": 120.0,
+	"PIN_ROWS": 11.0,
+	"Y_OFFSET": 200.0,
+	"PER_STUDS_RANGE": 250.0,
+	"PIN_RADIUS": 30.0,
+	"BALL_RADIUS": 25.0,
+	"BG": 1.0,
+	"IS_PIRAMIDAL_PINS": 1.0,
+	"IS_CENTER_SPAWN": 1.0,
+	"BOARD_SIZE": 1.0,
+	"BALL_BOUNCINESS": 0.3,
+	"PIN_SIZE": 1.0,
+	"THEME": 1,
+	"PIN_PRESET": 1,
+}

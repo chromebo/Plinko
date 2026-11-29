@@ -1,40 +1,59 @@
-[gd_scene format=3 uid="uid://2g1rrd0j4bxg"]
+[gd_scene format=4 uid="uid://2g1rrd0j4bxg"]
 
 [ext_resource type="Script" uid="uid://c1uh4qylqrbrl" path="res://main.gd" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://jm6irmt6si4o" path="res://modules/game/game.gd" id="2_dg77c"]
 [ext_resource type="Resource" uid="uid://bdqe2q1m4as1g" path="res://resources/links/game_settings_link.tres" id="2_h2yge"]
 [ext_resource type="PackedScene" uid="uid://xo11nye5smgn" path="res://modules/game/player_board/player_board.tscn" id="3_5vw27"]
-[ext_resource type="Texture2D" uid="uid://b5n41fbmlias5" path="res://resources/visual/bg/1772974276442-019ccd80-00c9-7346-8461-2578c8b738a2.png" id="3_dg77c"]
 [ext_resource type="Script" uid="uid://co4yo3jr0oh25" path="res://modules/game/ball_spawner.gd" id="3_efxa6"]
+[ext_resource type="Texture2D" uid="uid://m5gofuign4vb" path="res://resources/visual/bg/themes/открытый мир.png" id="3_kq58d"]
 [ext_resource type="Script" uid="uid://c8vkhef0r8wdd" path="res://modules/game/ball_eraser.gd" id="4_kek77"]
+[ext_resource type="Texture2D" uid="uid://cfsirp17cmc55" path="res://resources/visual/bg/themes/подвал.png" id="4_seu75"]
 [ext_resource type="Resource" uid="uid://chsav1gl8adcw" path="res://resources/links/game_stats_link.tres" id="4_ycdy4"]
+[ext_resource type="Texture2D" uid="uid://dg5t0wcynfw4r" path="res://resources/visual/bg/themes/кухня.png" id="5_htxhm"]
 [ext_resource type="Resource" uid="uid://bv8ffwqa6hua6" path="res://resources/links/ui_link.tres" id="5_vivmo"]
+[ext_resource type="Texture2D" uid="uid://5ur5to4nuv0s" path="res://resources/visual/bg/themes/Амбар.png" id="6_jq2sk"]
 [ext_resource type="PackedScene" uid="uid://b8psp6kntd143" path="res://modules/ui/in_game_layout/in_game_layout.tscn" id="8_kek77"]
 [ext_resource type="Script" uid="uid://c5tfbq3gikue7" path="res://modules/ui/fade/fade.gd" id="10_efxa6"]
 [ext_resource type="Script" uid="uid://chlqqfcgqpfqa" path="res://modules/ui/ui.gd" id="10_w48qg"]
+[ext_resource type="PackedScene" uid="uid://bsqgj67ih7al4" path="res://modules/game/ball/bomb/bomb.tscn" id="11_4lmeg"]
 [ext_resource type="Resource" uid="uid://2ou7i18ugjhy" path="res://resources/links/fade_link.tres" id="11_dg77c"]
+[ext_resource type="PackedScene" uid="uid://dqpgtnqx2hyw7" path="res://modules/game/ball/bounce/bounce.tscn" id="12_0cp0l"]
+[ext_resource type="PackedScene" uid="uid://bcnfakfdbcrcd" path="res://modules/game/ball/living/living.tscn" id="13_d2t1y"]
 [ext_resource type="PackedScene" uid="uid://c3m22f0qpw5ep" path="res://modules/ui/main_menu/main_menu_layout.tscn" id="14_w48qg"]
 [ext_resource type="Script" uid="uid://djbb1cmhl6l68" path="res://common/sound_controller.gd" id="15_vivmo"]
 [ext_resource type="AudioStream" uid="uid://c47uhasaq6yfk" path="res://resources/sounds/музыка/Двор под ветерком (1).mp3" id="16_cegan"]
 [ext_resource type="Resource" uid="uid://oucfbyxet3mr" path="res://resources/links/sound_link.tres" id="16_getpj"]
 [ext_resource type="AudioStream" uid="uid://dgffcljlhqu7t" path="res://resources/sounds/звук улучшения (2).mp3" id="17_0odxb"]
-[ext_resource type="AudioStream" uid="uid://cta48rbp4lkmh" path="res://resources/sounds/кнопка2.mp3" id="17_82xsv"]
-[ext_resource type="AudioStream" uid="uid://ooue51x4ny1x" path="res://resources/sounds/яйцо разббивается.mp3" id="18_a6jrf"]
-[ext_resource type="AudioStream" uid="uid://b5mg5p5baogow" path="res://resources/sounds/кнопка.mp3" id="18_getpj"]
-[ext_resource type="AudioStream" uid="uid://t8catyo21i2d" path="res://resources/sounds/звук столкновения/Brush_Against.mp3" id="19_82xsv"]
+[ext_resource type="AudioStream" uid="uid://jgkmbwlq6jvl" path="res://resources/sounds/кнопка2.mp3" id="17_82xsv"]
+[ext_resource type="AudioStream" uid="uid://bf0l5vrqce77h" path="res://resources/sounds/яйцо разббивается.mp3" id="18_a6jrf"]
+[ext_resource type="AudioStream" uid="uid://ba8dwrklabcn4" path="res://resources/sounds/кнопка.mp3" id="18_getpj"]
+[ext_resource type="AudioStream" uid="uid://cmexwtc2s0elp" path="res://resources/sounds/звук столкновения/Brush_Against.mp3" id="19_82xsv"]
 [ext_resource type="AudioStream" uid="uid://ds8bhxwxpnbnk" path="res://resources/sounds/проигрыш 1 (2).mp3" id="19_a6jrf"]
-[ext_resource type="AudioStream" uid="uid://dyiwmrjkq342g" path="res://resources/sounds/корзина (2).mp3" id="19_ryguw"]
-[ext_resource type="AudioStream" uid="uid://csu0icks3wisy" path="res://resources/sounds/звук денежного яйца.mp3" id="19_xuqvo"]
-[ext_resource type="AudioStream" uid="uid://cl1k0dkicg8qr" path="res://resources/sounds/звук победы.mp3" id="20_xuqvo"]
+[ext_resource type="AudioStream" uid="uid://cdxb5rued53n4" path="res://resources/sounds/корзина (2).mp3" id="19_ryguw"]
+[ext_resource type="AudioStream" uid="uid://bmu752hoikd4b" path="res://resources/sounds/звук денежного яйца.mp3" id="19_xuqvo"]
+[ext_resource type="AudioStream" uid="uid://8f1nff1rd4jt" path="res://resources/sounds/звук победы.mp3" id="20_xuqvo"]
 [ext_resource type="AudioStream" uid="uid://qyv4qj4i8vhe" path="res://resources/sounds/музыка/Двор под ветерком.mp3" id="23_0odxb"]
+[ext_resource type="AudioStream" uid="uid://bqdb1l8bfih2m" path="res://resources/sounds/themed/звук удара о крышу.mp3" id="26_ok6jj"]
+[ext_resource type="AudioStream" uid="uid://drgqpokmlf3yy" path="res://resources/sounds/themed/звук удара об шину.mp3" id="27_facbu"]
+[ext_resource type="AudioStream" uid="uid://coo8dlp34fs8q" path="res://resources/sounds/themed/звук удара о сено.mp3" id="28_b1qrp"]
+[ext_resource type="AudioStream" uid="uid://cby42nxljn7ay" path="res://resources/sounds/themed/корова.mp3" id="29_come4"]
+[ext_resource type="AudioStream" uid="uid://na40cb4dwx25" path="res://resources/sounds/themed/дерево ломается.mp3" id="30_h8e4i"]
+[ext_resource type="AudioStream" uid="uid://dhcu6aml4kfhw" path="res://resources/sounds/themed/метал.mp3" id="31_4lmeg"]
+[ext_resource type="AudioStream" uid="uid://bjxemno6miprk" path="res://resources/sounds/themed/стекло.mp3" id="32_b1qrp"]
+[ext_resource type="AudioStream" uid="uid://b7j54rjlnq4de" path="res://resources/sounds/themed/стекло ломается.mp3" id="33_come4"]
+[ext_resource type="AudioStream" uid="uid://b2db2gk3ycto" path="res://resources/sounds/boom.mp3" id="36_0cp0l"]
+[ext_resource type="AudioStream" uid="uid://sujsnyov2j32" path="res://resources/sounds/buff_pickuped.mp3" id="37_d2t1y"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ok6jj"]
 
 [sub_resource type="Gradient" id="Gradient_efxa6"]
-colors = PackedColorArray(0, 0, 0, 0, 0, 0, 0, 0.61960787)
+colors = PackedColorArray(1, 1, 1, 0, 1, 1, 1, 0.28235295)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_dg77c"]
 gradient = SubResource("Gradient_efxa6")
 fill = 1
 fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4c57u"]
 size = Vector2(4000, 600)
@@ -42,11 +61,24 @@ size = Vector2(4000, 600)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_efxa6"]
 size = Vector2(100, 3000)
 
+[sub_resource type="AudioStreamMP3" id="AudioStreamMP3_facbu"]
+data = PackedByteArray("SUQzAwAAAAAAMFRZRVIAAAAFAAAAMjAyNlRFTkMAAAAXAAAATEFNRSBpbiBGTCBTdHVkaW8gMjAyNf/6sGxBWQAABKBaLM0xIAAtY1WdoZgBIRYRL7naAAF2G6R3HnAAVFFauWvA4oHMCYjtEgGgiFuxIEg8qIYNyeYsjFZPIUCgME8iAECRULgmGySJGCYbWCgIBgNyCgAAIVAOAMNklkYrJ5EAoJNpRBC5tzzznPwhDfUM85zz3PfCEP6hnvf////OHuc/CEN9Qh5z3////76hDznNBi6NukCAkJ9IBQSRIxWTsWjFZPIgFDAEBA4D49/8HHHEpHHLQAwAIIOBi4AACfETd3/972iN7RHs9NDDwcmxAIIXzCCDnkx////y8o8JhMHRcLhcJhKFgGAxRRszqSA1qUgxwYA58MqLr3M0haABiGWwXGBoAQxeGlVMixhBIFmDoGEQMwMAnAy4gLrEVPjvLgHIVAmyAzRUP0EcEUYkC+oDenwKHwMCcA2RIWkWaTo6iuaJnnAxiIAwyBpQ4GFHgRBEEIsQ0vpoKWmnDmg4qBjyoaqAUXgCBDikyKmJqzXWpAZkBQYJ7JoTUWALI1GBujmLLdNTNgKFQBjYAAIAIcAoYAwYMAACBImDbBJbIqpTn/xlhoEXLpSIgLMHJE7ikxjkVLzKkdWj//xSgoAUOLGJ3E2EILYLPKxJjKEgXDpkcSMTp5JKiitX////7pqb///9a5xgMBgQCgUCAAEIgkAADVyXhaBkj33HAlDuL6ddOlULXlogopFw1VyZgOBMNRMKjpA+DsVioSCo8RJP6K6GFJq/1V/Mmo/+2cw3OVjTDl/5Y/qor/xgnbpu/3f7krkVAABdvCgLGQIWGNAiBPFnhQ/mC6cmDIJGSZTjgMumBQYMzg0M//qybOh5EgTF2UjLH3dAAkRCONPspAAbrVMnT23pwPkJZM2GDSAGDUxfAswMBYSEILEWYaguY+WFQ5kh1KLCy+xeh9yYQj+uxPd7GnPpUYU0FQ5Bdl9erZfqMNu0RydU/7lMDv3D7cJY/GrnLFqpr/3nrObvYc+5epMM+f39VLF23n3///7q3rD/3n//zPu95/zVJYzy/Ltrl7H8cd1/v97+eW7duqfAj18/P//89f3rroULuQhuIKDfLClJgAAONVUKDtLMBQMHNQ4mxQ3ZRPIxLIeWVP5ONLecNrBQkXWYpRGjudW3Jkclg0/hAVPk/EFnt/lbZNVKXfr3/+Y1fX1gEAAFO7mAwAyFBLTBeFrMKK8kxkRXzCsIiAoApg7CkEAE4FAVADkdJejCOcmIGKrRxJyZEdHbhIqqgKvMRQYNRQS6MhF19mCCaFoOHFuCQIMDYYUI7M8MFLgg7BIw44cGw3DUCqcM/DNNKGwdWzqUDTYi8kDRkV9Zxu7ea7xgfoWnEMb/10mCDvYR5yE7mSKeNmRhYVwwTSufX0YhDLIoYstPlWq5kgJxFIBR3XznUjtInirZ3TxwiP3lKLLiu6a8si7cH+o2mZrq+2iM//LT/5Y3bdYdXUq23XNc3FwAQf/55dIJK/iOj6mRLiMCYYT3g1ePk56bp9S9/w+sLbXsFvu9TS9TPV7mq/FsV+U7n6d0r+RPaOOZ39FFSQAAXLwgBokIZMRkLk1BjgzlHENMFUdQw4AVDDdEdMGYCEZAKMBMEIyAw5jAMAjMTIFYEAAmDaGIYC4EA0VmbLWdFoYyqY8MxI0I0xj8M1jqAFNES0rB//qybK1vKw7Hi1TIm9p7wjxFqSNhgkgcmVUeb20vwNYJ5Q2EiVBQ4jFmIHpJKxl1DELkhBomARQcja2poXeMKHArGMqVOybP03BXBCR6TlACRxp0ozRXTa0H+uFtKPX6eqptZgPT7jqWO+QuE9bYT+k0SLEX7x2GVbTkmPqRwvPEVinu1q4mzCrkyoEmtulcrINMun0rjejfhliYamlqhsqmirSfX9q1YQ6FE+8vvvyuran0tW9+nOlF33vuHc3/mwAAdtrdBIS7ROFlUBlRSVqcrLCQBMQz1YVD8P6sa6bNs4jJd2qgRVLb/prpr/13/nhRlhhc5/3fZ//f/1AJ4IArMAUn8yVxWDLc/uO58RowWCzzJMBlMKYbswiwPzA/AdMDoI8xiDhTEdArMQMHwFBmmC2RWYZ4PJhWA+A1RPEgzLwE4IYEhQzIaCgGZ0SNNNQGV8ixijuAghWEOD0+QsCBhkZkBs4CwEXoXJD0DJTiT5D8usyWo30MoVAQPUVGQpebds37gakZzKJ+8/0VynIi/Lm0X0EtUOjcYJSBVaRu1hkALJOSrM02yIaaxJpBavTOeSpUzU0k1yxIYUnE87JXWLJYtqTMVsSHEBQ7l1ItX/jimVlHK573OL9198VWpcBAEF//w28SX6W5QRLd5090cn1qsNRhocEKxIQkL2B8jr1uTG/yV/0Xd/9P//9ac1/9ysz+n9AAACKoAoYLEHBmH3gOxgxzzgZW+DnGDZC5osEsGAOgm5EF1GA/gopgIoAmYGUGEGHlgOpgHwZiWzMCiAvjCawFcwIEE0P1BDG7oxUQM9RDdAww+KKCww9tZ0YW//qybNHmLY/Hu1TGE/tL9D0CGTNjJgocYVMcD/dFUQkJZE2HjRi0YQFGIzQOiAQ/qmMAETCQEwVTBRYZyZGLAxYUXEAIXDbSH0MnOy4TZZA9NMwJDMDGrJTDgou0YaQtfMAAJqbj7W9pKs1WGk1SNRmWsnvUDsSlKuHYGC4oUaFgHCQJgbNMRJ7vCAKGDEfST2IYcBTUiIoOUHkSZZEaTsqxOSNZh+DLUf5enakwxGM7ZK6/+effT+czv/VVIyqLWGFgABffOiICOScIaAZJlHRmxdVYGhYY47pwsONAA8zmqKz+MOguSQkNfuudVsZ/Z/LT9Wizf/qto729u//9AMAHjAewuswwMATMGXXvDGTwWcwMIQ3NxDDMDj/NIQyMKDTAgLGStjH3ZWmMUDmeIaGDzKHgpHlA6hj5DojAYHwQBIe0EAA8BE1UUEgC1QOuDgAfkCIeEf3WL3qWH+QGUMiZAKGSEQ15dU4HCwQPTqgC9MYRh6RYsqxdRjzo9LdJuU9I4hDMCsvirwsYnb3HUimNao5dLbWXPwfK5+ISKvOQzWmnanbNrDd+btYbrY1+VrFFSd3Xq9vSjteOUkblGNfLvK1nX/cu8///V/v87h+W/u2O/93f2f337nPvaue+9/0AEAa2wGKkHVCC6cJOA7lEjBhmCB6D8LUTU/jcA/xkGllTYS4wVjTGDGQajGCH4wga9QBVlbv8Yq7/eMv/+nZ6f/9NAACJVMAgAIzAhQd8wpMEfMGhQODKxQqswDUJVOQkyMSBBEYUCxmmpRGGRYsn8oHmIJmmlhpGPIxnVYdGBgBGFA4AwIQhO0whEdCgQ5M0//qybOhCJw7nRlTIG/3RUDzBmTNh5igeGUkaD/dnAQSN5M2EichpmBBoYYC4kQCDOsWfiop0AogQpAL1g5WFL+gBOhe7UFiShaK/dQ/S1JCpVA7CFoAQiURmwxOipaCXvo0/CH8KKrc5K61LqLuxJGQL8rxR5rsAS6QRuNYRuKRibpYftVPpdWcO8z5lctbsTcD4Y4dq15HXlFuvyl1hh397ry/6Te7n3MdRvlet8olt/nbt///733Off3s7HfR0tAAD23ukBBIBuqZXLSFCG6CJN5RZGeoVCkxE1YQQHNJgsXDILuPi67fWp7u1Sf1J//rr/l/t/0dox/+zPIMBAAYzAGRBcwq0HrMMDP9DcqRXMwIEBGMbuAZDAZABY0cFAGEcaiGOY5O2dudgYzDKctL+Y4HieHJsYajoY2LKYMjWaNCsNCmZethimaceCS+ZMyMXC5u0JGkOmxCdllyRMOWGDRh8mcgcFG0HgsOlDe9CHQCjRohQLCnxOGLTixAwsCS8UrTJDGFobKWvoJodYQtxmLnSxl8OurJHcfqG6KhvK2xJnkmlFDUkkWysxmvbuzVHlZqRazIsZTGb//M00E2ZRZzmpHNXXYiDhyCLyr6X+1amtX/3e3W+vlhY7/bMtwxvZU17lr6uv1z7Y6dJ37ZAA5DQIOQhAygC1aodZSoSA3NMSUyh/1CHeBU0ge3bpux6u6bUb/+4KzsSrlVP//9/7/8JlHy+/ou+ztZWzQoAAFOcWAtMEMaUwfwiDGvJtPlkAcxJQ/DG+EXMBMAIwGgJwgBYHETGAeBIYVg56MZh7hbGYCh4bUCsgyDEAo0Z2oGJ//qybArgIY7mXVTKG9tLcEPieTNlI2QcOVUgT20P0P2OJM2UiZAAJqkSOKIiuhUQDgAlC1XKrFCknbEiQCABOYEAI4O6BSNiyoYvD0QBIrG5vCtR3H7GQVQN04kmUyeL5fK4hQx2cJG8IqMZ/+ReSElZxl0JK50bEY0qVUa/p/8OtsonHsdOYMBsCxoyR6FzfZ5d/Sz/x8z35+dtfWcdGOQ/aymNWn1LbWK2IuILaAAAv+o0VVG7mqGLNDthbBey/XVbyBmI0MOD4mcNHQWR6kp5Avj5MqmM1ig/taaQjbFeW3f/69Cn+Y+/rxWXr6+vzv7wHMCkFgwPjszBoJOMPnhE9A2ygEg2ae4oJiBg3gUOYwggGDG6CGCoIRh7nAGCYAmYhhR5g3gCmDCNeYQQDZk98eEYGHhQOrBw4ORGwvBEoWKDw1CiAdEAMpqYiKLNCA0v4Z26BhcZagFYsYwJBCmIw5210pIgwrCEeO0M3eh4IDyoCmEgjKQMAsLL4Ltiz4XIS5zu0Mslb+vXRRSf/71d443KyxGDw9BoofQeDRM6IKuieWOuKbGyJ1RdGhw6JEwbFjea0VYS9/+vHC4hO6UIAiIOxh/8H3J+V40axY9m3Nd6phvXMMwGRm4QLBgghuy/C5SuU2WXM8a5FxEVeMBQSJJzUtBp61oIRn91/Z0HF8N1qP/WO/p////q/45utd+rVQAAgpzAUQGYwLwInMJEBjDC6CHM0wgeYMIYCazbXRjBgEzGgMx0CzZ0IzKAhTPWVxY1DGh0DQkGTF2DzGkBjAYATSgQhgMQEMgQRnigYOGjhQMIF0+H4BxCqcVFRYMQ//qybNEUL4znoFTIm/3ZUEHjiUNhhWQbzVUmb2mRQP+JJI2HmRhoSER3HTULQjTAVBo1EHccs2nul+j6FA6HJbLblIX1FgNcCiBIFM6eJIeLXJS3un5ppuR9YBH7Fu/lMZvFnE3RiuM1Tz1SU2s6aJ81XormOX/dnv3z7GXLX7s0XL0bcuYkrcakahdqf5uzjYnJXhqk//1f/ch5FJZjG+xOKzGF6eiHf+5SX6Gj3T2lZ2xBBxomTD+NlQAAv/4NMiDoIWAFgp+B+US0WGurPXvNu4vgcwfJ7Tj7ESC++5pdhhAmqtF7f+ij1euzyX/tv7fs1f6vuq18V/n0WAAElvGAWBaYNwD5lNBamQozgfZDMJj4DQGd0K+YbgMxhigSBgIZh/CQmEeA6YXQpZhugEmCGNYYDwCRghENmD+AOLAsGHUAEgwKAEABKYicChpxHSdBQeEgJKEQtQAoHjocrAGAsiIaVARaGMGLLQSOAHbMAHSBZe2a3/YEZisMlswVjRe9tk9v5bblLbV1g0Ewc4UJmJLFpXkuJ+gxevfcID/rEUeX6802HOt21vf9aOD2J4qoJgDQ9H8zPj97jDG71X3xnn5ys5fNdv164wh627NJo920lm4OVbOu+kW7OhVPRQNYZAcfrnY6EnAICKVR3o0/FWRtGMJ9HEwCU5IJwXktcEwkAzwuGuo6P+9vmP+3/Z/TVos/8qjt7/SqAEwH4DTMAuCqjFKgtkwtktuN3vMXTEFQa4x+EJTBwJkZKKyYmg8YgfgYdmQZ5Ycb8kQOsgZVBwYycKbKJMSPo1QoSQeGGiaYOChgqQmEwOZ5BZigEGCD//qybJuoK47HzlPHC/3htDuBmVNhhlAcEVMgb21xgNQF5UzMJBhLSASADGwSUPAwKTADmYYkEZGF19mFQcomYMMYOCcGl0RQQBxZQIpcQ+5cNqDsjMCAEvyDRYDgAMiQoBbGlft0pZEtanfuLL8iyl0TeaETFFnTvA76+IVE43GbUzJbM3N3qWWZYVcb8ufi1hbvVb39oKG3UlsESnkzaqvJZuxSOztirz9VpfO2eZWPrfcv/c1lfvct/Mz3d/hl+P51f+wsOO+kIAN/+4lcbDgGwR0C9IitLDEtyWLDjyYPgEFx0hiPo08FdCWpq9rX/Kf2f/7upvcva14tY5l/9i+7R8WAKoGALISwDAiDQMj958/AdWjGpHbNZZHIwogMzBmFEEAERixgiAo2EwLymDBNBKME0HIxAQYzBeDtM5wFQwUwWA4kdQowdQNF6mUZgyCGGUYVAQQehCOloHLgICwICMqMlJUJhuRioM1uUJACy8QhaRAqBFDQrhFi5uXJiM6GBZkLESI9RAUZjrOJY50uSIivJiNzsA2IagSMdoYYpM5pFhq5kTBieg2WSmnGOcYgjf+vRdNS+WGgpAfKlBFadgf/3vK6WVT1eF+Sx7moHbKi7qzY5/mHEwcmBrbXeLWldagSA5/w5HASIj4moyEiGwRC4tuGQiyLg8bYZpMWmRF7mRFNdPQ/8p/R//V0KoVr/Zu4z/jftgBMATAUzADwrIxwEEdMO0EXzpHAnAxU4E6MhjJ8TApAAIwUcG7MBbAQTACRRsKgQZgMIcYCguwEgb5hLYD8YAACiGF0Ba5h0xmwngY2G5mp8jQGNIpY1cEi//qybJ9cLI5H51TGC/x75D3BqUphiUIbcVMcD21vwQgOJE2XiVgCealBIXOIlLxwYGPhTIgULVymADAkuYvhSnQgHpMBCgJgZ/jAVCDwssxeN2AA4JxV23IC4MRYGRIDgWy0eQoXACLT/hABg999lUExOVpacbiIVbIatlChC4OlZj5UDdCs1sMsWlEMlb6q6kE853G0KeVn/Xr7b57KJiZj+US6JGS86j8KxLxdf6TrK8mzC77//F4Li8ja82fC35f/5dZj+b+j3QAAAAAZd80U3fBbRoqGiFCOao1OEjQnNcEIUhQmQRBw6qYQJPHvMHmvdSU60mN37ur/9TU/7/+3s6af2f9Bg5A1mHuK2aRYw5h5v3Hwj6OYuYkhoIPhCQjph4CymGkAeYfBQJiOg8mBGQEYtwG5gGChmIkIQYAoLhnQhoGoAhx+uDAMxauFkYLYotgjBUPeQULRgYGAQFHT3GZiEMCQ+GBABNjWAgCFqVhVCzFxxhhhAS0wwgapBACv/DsErAMFGQwaAIMMdEG8fPGGXvbhOtHd6zrToz9iMyiUwzyUKxVYdNCspNlydS5Q6MuexOLe/e97zStcdtscgvZrLDAdwZlNGas7ODOGrb4r+L3HDu/PLfxHHzezU//IAABLW9JSwO4HZjxRAgaZzslZaXjX0ZTsJutnVHOKQ9VuQ6ZZKDvBGo7wbfV1f9Q6iG639/Z/+9lf2uX3dnvb/2/1VQAFJKyoBcYGArpg0CgGEyS6busPxhAhsmSCmmYDQI5giC/GAiAiFwUzFpAkMAcPQwOgBysCgxJASwABSYmgQQBGm87IMA14VmDALQ4y//qybMPiJo7G0lLJG9pj8EJh2QNjKRgdEWkeb2mPwMcJZMzxGdCbQ9LFAI1BpHPZSYwe44yVhwLHAUpiMmUfAAnqZUODoBqE29+EqlUMu0kbAoiGz3I3GpV2+2GI26WXwtgmMflVH8RqSu3Maf2UkVceoKecPy2+XqasK708mk4Rackht9CWQPJTsRyCPQcg6Rlpk4crV53X4vTLUVnZmZgiKSVR7Wrelnnm9UdMEYhf/+RAADetfcRvNEV9g2kwWBYljoKAZ6+z/utE10gSOjpMhbIiqFXJKuDigaHHdLepHXk+u3/Of/6k0rkrdPT3bKX9jfxscrMB0DowjAhTKSATMOQO0+YHPTF4AtM+BPYwqwbjC1CMMOUCEQA9GLyCOYHIcBiGgzlvjFNAnMAMCYxHQSTTwBMedIEUHwWkGSZQHL/mHHLEDnUaU0XMCQgkGLuonGFGANftcMMigRSd9RhZC66ZuVNFLMk+XCRsYAiyRoMppIBh6MSKBKrYWpS5udiXSSW01Fm+kutDssK6caSa0R0DDuqx9N8SbZO/bOT3psdl+OzhXi05HmQcCYFh4dJitYIpieHall5DRH0+wk6YLEhUiXGVGUfWiOV0vdrUWJo5WS38zMzLD+XqDdQAc20ECdCEg0RmBrMiIB5NUByeyMavd7EOMscH2fDmBtLc/9Zk99H3///b/6dn9P/QAAclkLOmCuKEYvwvZgxlGHwWSsYxIShpuk9mNwB8ZR9pt8aGDEAfxKxg0EnbT8YhGJzxBGDxabQfYQoCw3zKwTBAMBSRCgJMQAgRAE8nUMTMbgcqHKEQ0368Qe6p2GiNOl7W//qybH1oMYyH0WJGm9zJ0DCg6Yolhgcb/Y8eb23piJsDZjSEmAwGSEzqQWIjaE6Jqz2WyUTXFeNVAID8kh8pm3MnJfxsOEsXiX5U3gSihEYlMQpYrL8InIoOgW7HtSGVxy5Ln4fLkzGb3GuzbsZzdve/3GYZf17YgsPZxpIjB6nnFfBy18SumzkGqadcZ3m5R+DoZx3Fae5vVi1R3tynKNWOTP7r///d529/0v87//rX2v/f//N7pv/tymtUgAAUok/decAODxNH5SIp4WU+BVrNAUFWuM2odt/tR+e/Ujm1/6v/uq//jLK/2tb3PAIm2vbmDQdDEdA0CozpsKDUGAIG2ZTBX5gzg4mDIIuFAKDIUs5kaBh2cATAAEIxoxwAMJeiIxECerSMBSN8ZBAeyIwMUacX2bO+CQOMDLmAxEpsAPjUSJeU8Q9gDTwi8ExOJcQ25SnyAYvRgGuwrFJ511hmQAOAr3LFoL1hiMTa8ZlOg1E9XMkV2vwGBRGXHZptaOpXHtDYn00fWoB3rC4UTTLddWcHpLl5POzsakus9vynXTYnfEz8Naz7Ro1teudS0zulvr/Pxf6/piL9b9K/G941bGcZv87tuk12GVhIAdltv22YMo3oQ+ESON1LQ0aYmbUFN8Z+6711/T+3b1/7vX/3O/0VgAAVfrcWxJQDMcQSMLjMOIVjMMB0M14GMsQaNNfFlJgIotkWAMc1VKbyaXZMKsfMULpcugJCn6QnS8QdHF228P26wuwCVhCWkNgo3SmwoGVh2w2fKJmOKQIUhQVRDqqn/La4p06ULZntLX3W/fNeoKHWw5MUZ82TR4z+aXbD//qybNNiPwAFjUHHu7p50itAqV0EwwMTxV8hrTxv6J8AJTQBDAQ1W5TPt1xXdLPXt58ZfPYDE+i1t5q1pC3sjCHSndYG0aOUG7jW/fHEu5/ZT/OfkXOfrkmYAAAAUd+ttuhNIByaOFY+gC17Hda/96bt9m93qs/49CVWfZ+n3U7vq99qlpk4kK1Ob1zZmRAnDUpvSIpaAKcRixp4JDzUEVZwURVmMWEZ0BQynMlFKAZQVr1gTocLIBqquFQuxcn0bZhJUJKKTEzBNFsJ06hPm9lrqGTmDFqIsIFHm1jF5FMeUGErp5qxa36dYXrFs5nGr1VqgK/s0nOqxlD88zPDMqqp/1PJu5pkxkBwwYp1RCAnPqbEbH0E9TZuNQ4MevQ6nfPmAADst929sty0FVDntLX2b9K9Nlcraqp7vr/u+z+j/d8/s6+6y6V/rUxBTUUzLjk5LjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVQGGq/lV2+MEDYkaa2cIgeGcFLJSJNaaSmUumF7ImrFWaXeQ9IWEZRtqp5nUOFM7pGTrI0nSMJQKMuLY7mYo71ijhUVFSUAGMc0Qg+lGZVFa1Wm4YWZhZuGYo5r2UkVWvaWblaY5iahihYGws3w1zwUq1DMLCwtV/+q//ySKizN8X/rXxrcMzSqirM2zd5NNckh6KrxZIqDUVU7+hAFNy/RttglioSep6VptluyRI/s1PslfW6V/+r9f+sFXer/+pbun4iM4E/gy7kUzJBSSMWxLcwWUvDD9ShMkRCQ0DSczYKEFNwZbU2JX//qybDQKdIH03GdAy09DyCgACG0EYQEOcEIAD3vHAAAANIAAAASgNIKGcyw4sDC6i/MdiJIzzX/TXyZEN/U5U4LT/DbsbTNKt9gyqoLTCvg4MbmBMzenkjVDY7NsZCw2mB+TV/SgM4RYcx6VyDB0XTMTJbRMQU1FMy45OS41VVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV")
+
 [node name="Main" type="Node" unique_id=42418754]
 script = ExtResource("1_ig7tw")
 
-[node name="Game" type="Node" parent="." unique_id=485094511 node_paths=PackedStringArray("pins_container", "balls_container", "ball_spawner", "ball_eraser", "player_board")]
+[node name="Game" type="Node" parent="." unique_id=485094511 node_paths=PackedStringArray("bg", "vignette", "pins_container", "balls_container", "ball_spawner", "ball_eraser", "player_board")]
 script = ExtResource("2_dg77c")
+level_theme_to_bg_texture = Dictionary[int, Texture2D]({
+0: ExtResource("3_kq58d"),
+1: ExtResource("4_seu75"),
+2: ExtResource("5_htxhm"),
+3: ExtResource("6_jq2sk")
+})
+pin_presets_folder = "res://resources/pin_presets/presets"
+pin_buff_spawn_period = 20.0
+bg = NodePath("BG")
+vignette = NodePath("Vignette")
 pins_container = NodePath("Pins")
 balls_container = NodePath("Balls")
 ball_spawner = NodePath("BallSpawner")
@@ -64,10 +96,12 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("3_dg77c")
+texture = SubResource("CompressedTexture2D_ok6jj")
 expand_mode = 1
 
 [node name="Vignette" type="TextureRect" parent="Game" unique_id=1067799276]
+visible = false
+modulate = Color(0, 0, 0, 1)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -82,12 +116,14 @@ texture = SubResource("GradientTexture2D_dg77c")
 [node name="BallSpawner" type="Marker2D" parent="Game" unique_id=650883307 node_paths=PackedStringArray("balls_container")]
 position = Vector2(590, -43)
 script = ExtResource("3_efxa6")
+bomb_scene = ExtResource("11_4lmeg")
+bounce_scene = ExtResource("12_0cp0l")
+living_scene = ExtResource("13_d2t1y")
 balls_container = NodePath("../Balls")
 game_settings = ExtResource("2_h2yge")
 
 [node name="PlayerBoard" parent="Game" unique_id=1965748555 instance=ExtResource("3_5vw27")]
 position = Vector2(520, 1953)
-collision_mask = 1
 
 [node name="BallEraser" type="Area2D" parent="Game" unique_id=1519221489]
 position = Vector2(548, 2452)
@@ -98,7 +134,22 @@ script = ExtResource("4_kek77")
 position = Vector2(16, 267)
 shape = SubResource("RectangleShape2D_4c57u")
 
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Game/BallEraser" unique_id=681416245]
+position = Vector2(23, -3124)
+shape = SubResource("RectangleShape2D_4c57u")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Game/BallEraser" unique_id=1827785010]
+position = Vector2(-1686, -1435)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_4c57u")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Game/BallEraser" unique_id=1272325980]
+position = Vector2(1725, -1428)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_4c57u")
+
 [node name="Borders" type="StaticBody2D" parent="Game" unique_id=871440484]
+visible = false
 collision_mask = 4
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Game/Borders" unique_id=1721674402]
@@ -131,7 +182,7 @@ color = Color(0, 0, 0, 1)
 script = ExtResource("10_efxa6")
 fade_link = ExtResource("11_dg77c")
 
-[node name="SoundController" type="Node" parent="." unique_id=1303472474 node_paths=PackedStringArray("music_player", "sound_container", "oneshot_container", "egg_collide_player", "egg_collect_player", "button_click_player", "button_focused_player")]
+[node name="SoundController" type="Node" parent="." unique_id=1303472474 node_paths=PackedStringArray("music_player", "sound_container", "oneshot_container", "egg_collide_player", "egg_collect_player", "button_click_player", "button_focused_player", "cow_collide_player")]
 script = ExtResource("15_vivmo")
 sound_id_to_sound_stream = Dictionary[int, AudioStream]({
 2: ExtResource("17_0odxb"),
@@ -139,7 +190,17 @@ sound_id_to_sound_stream = Dictionary[int, AudioStream]({
 4: ExtResource("19_xuqvo"),
 5: ExtResource("19_ryguw"),
 6: ExtResource("19_a6jrf"),
-7: ExtResource("20_xuqvo")
+7: ExtResource("20_xuqvo"),
+9: ExtResource("26_ok6jj"),
+10: ExtResource("27_facbu"),
+11: ExtResource("28_b1qrp"),
+12: SubResource("AudioStreamMP3_facbu"),
+13: ExtResource("30_h8e4i"),
+14: ExtResource("31_4lmeg"),
+15: ExtResource("32_b1qrp"),
+16: ExtResource("33_come4"),
+17: ExtResource("36_0cp0l"),
+18: ExtResource("37_d2t1y")
 })
 music_id_to_sound_stream = Dictionary[int, AudioStream]({
 0: ExtResource("16_cegan"),
@@ -152,6 +213,7 @@ egg_collide_player = NodePath("Sounds/BallsCollide")
 egg_collect_player = NodePath("Sounds/BallsCollected")
 button_click_player = NodePath("Sounds/ButtonClick")
 button_focused_player = NodePath("Sounds/ButtonFocused")
+cow_collide_player = NodePath("Sounds/CowCollide")
 sound_link = ExtResource("16_getpj")
 
 [node name="Music" type="Node" parent="SoundController" unique_id=1966973152]
@@ -183,5 +245,10 @@ bus = &"Sound"
 stream = ExtResource("19_ryguw")
 max_polyphony = 4
 bus = &"Sound"
+
+[node name="CowCollide" type="AudioStreamPlayer" parent="SoundController/Sounds" unique_id=698511570]
+stream = ExtResource("29_come4")
+volume_db = 11.448
+max_polyphony = 2
 
 [node name="Oneshots" type="Node" parent="SoundController" unique_id=222416495]

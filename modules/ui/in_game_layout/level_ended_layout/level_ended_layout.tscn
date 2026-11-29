@@ -7,13 +7,14 @@
 [ext_resource type="Resource" uid="uid://oucfbyxet3mr" path="res://resources/links/sound_link.tres" id="5_r1h4l"]
 [ext_resource type="Theme" uid="uid://wjnpecw1njdl" path="res://resources/visual/ui_theme.tres" id="5_xxdqx"]
 [ext_resource type="Texture2D" uid="uid://bxygdh0c1o8u6" path="res://resources/visual/ui/звезда горит.png" id="5_yyfsl"]
+[ext_resource type="Texture2D" uid="uid://cn1iqah87yadb" path="res://resources/visual/ui/output.webp" id="6_6rwc1"]
 [ext_resource type="Texture2D" uid="uid://deq3fqw1mmmji" path="res://resources/visual/ui/звезда1.png" id="6_s1o07"]
 [ext_resource type="Texture2D" uid="uid://ddi2gf58jlecj" path="res://resources/visual/ui/кнопка домой.png" id="7_yyfsl"]
-[ext_resource type="Texture2D" uid="uid://bajr28lcsbfun" path="res://resources/visual/radial_gradient.tres" id="8_83l0u"]
 [ext_resource type="Texture2D" uid="uid://b853gp8l88u60" path="res://resources/visual/ui/кнопка перезапуска.png" id="8_s1o07"]
 [ext_resource type="Texture2D" uid="uid://k3yk1vgde8vv" path="res://resources/visual/ui/кнопка далее.png" id="9_83l0u"]
 [ext_resource type="PackedScene" uid="uid://cgwbf058ucs3p" path="res://modules/ui/custom_button/custom_button.tscn" id="9_s1o07"]
-[ext_resource type="Texture2D" uid="uid://l5obfgmex25h" path="res://resources/visual/ui/валюта.png" id="9_uxvtr"]
+[ext_resource type="Texture2D" uid="uid://dnd84kx28tpgw" path="res://resources/visual/ui/валюта.png" id="9_uxvtr"]
+[ext_resource type="Texture2D" uid="uid://c844jdrmqyrs5" path="res://resources/visual/bg/грусть.png" id="11_6rwc1"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dxshx"]
 
@@ -30,16 +31,49 @@ colors = PackedColorArray(0, 0, 0, 0.34901962)
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_dxshx"]
 gradient = SubResource("Gradient_lgk6i")
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_liyiq"]
-load_path = "res://.godot/imported/плашка окончания уровня.png-2a671520aa42b367cb8a3b8d14fd0c03.ctex"
-
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_83l0u"]
-texture = SubResource("CompressedTexture2D_liyiq")
+texture = ExtResource("6_6rwc1")
 
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_uxvtr"]
-size = Vector2(200, 700)
+[sub_resource type="Gradient" id="Gradient_7ak2a"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
 
-[node name="LevelEndedLayout" type="PanelContainer" unique_id=739854037 node_paths=PackedStringArray("menu_button", "restart_button", "next_button", "star_1", "star_1_light", "star_2", "star_2_light", "star_3", "star_3_light", "points_label", "best_label", "money_gained_label", "win_setup", "lose_setup")]
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_r1h4l"]
+gradient = SubResource("Gradient_7ak2a")
+width = 40
+height = 40
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.51363635)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_6rwc1"]
+gradient = SubResource("Gradient_7ak2a")
+width = 40
+height = 40
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.51363635)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_axhkf"]
+gradient = SubResource("Gradient_7ak2a")
+width = 40
+height = 40
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.51363635)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_axhkf"]
+draw_center = false
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(0.6251452, 0.26787335, 0.004553169, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="LevelEndedLayout" type="PanelContainer" unique_id=739854037 node_paths=PackedStringArray("menu_button", "restart_button", "next_button", "star_1", "star_1_light", "star_2", "star_2_light", "star_3", "star_3_light", "points_label", "best_label", "money_gained_label", "tab_header_label", "win_setup", "lose_setup")]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -61,6 +95,7 @@ star_3_light = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win/VBoxCo
 points_label = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win/Points")
 best_label = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win/BestRecord")
 money_gained_label = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win/HBoxContainer2/MoneyGained")
+tab_header_label = NodePath("PanelContainer/MarginContainer2/Label")
 win_setup = NodePath("PanelContainer/MarginContainer/VBoxContainer/Win")
 lose_setup = NodePath("PanelContainer/MarginContainer/VBoxContainer/Lose")
 game_stats = ExtResource("2_cwesx")
@@ -74,7 +109,7 @@ texture = SubResource("GradientTexture2D_dxshx")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=1686612677]
 self_modulate = Color(0.73300546, 0.7330054, 0.7330054, 1)
-custom_minimum_size = Vector2(1080, 1500)
+custom_minimum_size = Vector2(800, 1300)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
@@ -82,22 +117,23 @@ theme_override_styles/panel = SubResource("StyleBoxTexture_83l0u")
 
 [node name="MarginContainer2" type="MarginContainer" parent="PanelContainer" unique_id=1252960460]
 layout_mode = 2
-theme_override_constants/margin_top = 52
+theme_override_constants/margin_top = 45
 
 [node name="Label" type="Label" parent="PanelContainer/MarginContainer2" unique_id=1006602706]
 layout_mode = 2
 size_flags_vertical = 0
 theme = ExtResource("5_xxdqx")
 theme_type_variation = &"TabHeader"
+theme_override_font_sizes/font_size = 130
 text = "FINISH"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=240679674]
 layout_mode = 2
-theme_override_constants/margin_left = 135
-theme_override_constants/margin_top = 266
-theme_override_constants/margin_right = 115
+theme_override_constants/margin_left = 141
+theme_override_constants/margin_top = 271
+theme_override_constants/margin_right = 127
 theme_override_constants/margin_bottom = 125
 
 [node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=1965003861]
@@ -120,7 +156,7 @@ layout_mode = 2
 alignment = 1
 
 [node name="Star3" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer2" unique_id=2022376767]
-custom_minimum_size = Vector2(400, 400)
+custom_minimum_size = Vector2(300, 300)
 layout_mode = 2
 texture = ExtResource("6_s1o07")
 expand_mode = 1
@@ -129,15 +165,15 @@ expand_mode = 1
 position = Vector2(201, 206)
 range_layer_min = -10
 range_layer_max = 10
-texture = ExtResource("8_83l0u")
-texture_scale = 8.84
+texture = SubResource("GradientTexture2D_r1h4l")
+texture_scale = 13.0
 
 [node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer" unique_id=1111479330]
 layout_mode = 2
 alignment = 1
 
 [node name="Star1" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer" unique_id=1230723508]
-custom_minimum_size = Vector2(400, 400)
+custom_minimum_size = Vector2(300, 300)
 layout_mode = 2
 texture = ExtResource("5_yyfsl")
 expand_mode = 1
@@ -146,11 +182,11 @@ expand_mode = 1
 position = Vector2(201, 206)
 range_layer_min = -10
 range_layer_max = 10
-texture = ExtResource("8_83l0u")
-texture_scale = 8.84
+texture = SubResource("GradientTexture2D_6rwc1")
+texture_scale = 13.0
 
 [node name="Star2" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/Win/VBoxContainer/HBoxContainer" unique_id=1955776482]
-custom_minimum_size = Vector2(400, 400)
+custom_minimum_size = Vector2(300, 300)
 layout_mode = 2
 texture = ExtResource("5_yyfsl")
 expand_mode = 1
@@ -159,14 +195,14 @@ expand_mode = 1
 position = Vector2(202, 210)
 range_layer_min = -10
 range_layer_max = 10
-texture = ExtResource("8_83l0u")
-texture_scale = 8.84
+texture = SubResource("GradientTexture2D_axhkf")
+texture_scale = 13.0
 
 [node name="Points" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Win" unique_id=1495486285]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 0.627451, 1)
 theme_override_constants/outline_size = 20
-theme_override_font_sizes/font_size = 150
+theme_override_font_sizes/font_size = 100
 text = "88888"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -176,7 +212,7 @@ modulate = Color(0.69965345, 0.69965345, 0.69965345, 0.44705883)
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 0.627451, 1)
 theme_override_constants/outline_size = 20
-theme_override_font_sizes/font_size = 100
+theme_override_font_sizes/font_size = 66
 text = "New Record!"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -190,13 +226,13 @@ alignment = 1
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_constants/outline_size = 20
-theme_override_font_sizes/font_size = 100
+theme_override_font_sizes/font_size = 66
 text = "+88888"
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/Win/HBoxContainer2" unique_id=259000786]
-custom_minimum_size = Vector2(125, 125)
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 size_flags_horizontal = 4
 texture = ExtResource("9_uxvtr")
@@ -204,19 +240,17 @@ expand_mode = 1
 
 [node name="Lose" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1687553285]
 layout_mode = 2
+theme_override_constants/separation = 25
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Lose" unique_id=1115681869]
+[node name="PanelContainer" type="PanelContainer" parent="PanelContainer/MarginContainer/VBoxContainer/Lose" unique_id=584103298]
 layout_mode = 2
-size_flags_vertical = 0
-theme = ExtResource("5_xxdqx")
-theme_type_variation = &"TabHeader"
-text = "Failed"
-horizontal_alignment = 1
-vertical_alignment = 1
+theme_override_styles/panel = SubResource("StyleBoxFlat_axhkf")
 
-[node name="TextureRect" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/Lose" unique_id=701315776]
+[node name="TextureRect" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/Lose/PanelContainer" unique_id=701315776]
+custom_minimum_size = Vector2(600, 600)
 layout_mode = 2
-texture = SubResource("PlaceholderTexture2D_uxvtr")
+texture = ExtResource("11_6rwc1")
+expand_mode = 1
 
 [node name="Label3" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Lose" unique_id=1576586286]
 layout_mode = 2
@@ -231,36 +265,42 @@ vertical_alignment = 1
 [node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1685757494]
 custom_minimum_size = Vector2(200, 200)
 layout_mode = 2
-theme_override_constants/separation = -1
+theme_override_constants/separation = 50
 alignment = 1
 
 [node name="Menu" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1092788044 instance=ExtResource("9_s1o07")]
-custom_minimum_size = Vector2(250, 200)
+custom_minimum_size = Vector2(150, 150)
 layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
 normal_texture = ExtResource("7_yyfsl")
 pressed_texture = ExtResource("7_yyfsl")
 
-[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Menu" index="1" unique_id=305539685]
+[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Menu/MarginContainer3" parent_id_path=PackedInt32Array(1092788044, 1777972843) index="1" unique_id=305539685]
 modulate = Color(1, 1, 1, 1)
 texture = ExtResource("7_yyfsl")
 
 [node name="Restart" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=423547038 instance=ExtResource("9_s1o07")]
-custom_minimum_size = Vector2(250, 200)
+custom_minimum_size = Vector2(150, 150)
 layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
 normal_texture = ExtResource("8_s1o07")
 pressed_texture = ExtResource("8_s1o07")
 
-[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Restart" index="1" unique_id=305539685]
+[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Restart/MarginContainer3" parent_id_path=PackedInt32Array(423547038, 1777972843) index="1" unique_id=305539685]
 modulate = Color(1, 1, 1, 1)
 texture = ExtResource("8_s1o07")
 
 [node name="Next" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1217527706 instance=ExtResource("9_s1o07")]
-custom_minimum_size = Vector2(250, 200)
+custom_minimum_size = Vector2(150, 150)
 layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
 normal_texture = ExtResource("9_83l0u")
 pressed_texture = ExtResource("9_83l0u")
 
-[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Next" index="1" unique_id=305539685]
+[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Next/MarginContainer3" parent_id_path=PackedInt32Array(1217527706, 1777972843) index="1" unique_id=305539685]
 modulate = Color(1, 1, 1, 1)
 texture = ExtResource("9_83l0u")
 

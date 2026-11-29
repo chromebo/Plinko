@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://ngfoxtubm587"]
+
+[ext_resource type="PackedScene" uid="uid://bkde5g0uqwbv8" path="res://modules/game/pin/pin.tscn" id="1_i0ivi"]
+[ext_resource type="PackedScene" uid="uid://dulpffkc6lgg1" path="res://modules/game/sticky_panel/sticky_panel.tscn" id="1_lei8r"]
+[ext_resource type="PackedScene" uid="uid://bepbyy86cq1mu" path="res://modules/game/drawbridge/drawbridge.tscn" id="3_uextk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_metid"]
+size = Vector2(100, 3000)
+
+[node name="Preset" type="Node2D" unique_id=675012403]
+
+[node name="Borders" type="StaticBody2D" parent="." unique_id=690144000]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders" unique_id=1063883528]
+position = Vector2(1130, 986)
+shape = SubResource("RectangleShape2D_metid")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Borders" unique_id=2116521729]
+position = Vector2(-50, 983)
+shape = SubResource("RectangleShape2D_metid")
+
+[node name="StickyPanel" parent="." unique_id=153150846 instance=ExtResource("1_lei8r")]
+position = Vector2(0, 1212)
+scale = Vector2(1.5, 1.5)
+
+[node name="StickyPanel4" parent="." unique_id=1549966638 instance=ExtResource("1_lei8r")]
+position = Vector2(775, 1212)
+scale = Vector2(1.5, 1.5)
+
+[node name="Pin" parent="." unique_id=92761364 instance=ExtResource("1_i0ivi")]
+position = Vector2(321, 1284)
+
+[node name="Pin2" parent="." unique_id=939181647 instance=ExtResource("1_i0ivi")]
+position = Vector2(321, 1170)
+
+[node name="Pin3" parent="." unique_id=186646450 instance=ExtResource("1_i0ivi")]
+position = Vector2(321, 1025)
+
+[node name="Pin4" parent="." unique_id=581143841 instance=ExtResource("1_i0ivi")]
+position = Vector2(220, 924)
+
+[node name="Pin5" parent="." unique_id=90344324 instance=ExtResource("1_i0ivi")]
+position = Vector2(119, 828)
+
+[node name="Pin6" parent="." unique_id=1467811136 instance=ExtResource("1_i0ivi")]
+position = Vector2(0, 737)
+
+[node name="Pin7" parent="." unique_id=1843288825 instance=ExtResource("1_i0ivi")]
+position = Vector2(321, 1415)
+
+[node name="Pin8" parent="." unique_id=157503526 instance=ExtResource("1_i0ivi")]
+position = Vector2(321, 1545)
+
+[node name="Pin9" parent="." unique_id=1074897952 instance=ExtResource("1_i0ivi")]
+position = Vector2(751, 1025)
+
+[node name="Pin13" parent="." unique_id=290897609 instance=ExtResource("1_i0ivi")]
+position = Vector2(751, 1170)
+
+[node name="Pin14" parent="." unique_id=972018319 instance=ExtResource("1_i0ivi")]
+position = Vector2(751, 1284)
+
+[node name="Pin15" parent="." unique_id=524566007 instance=ExtResource("1_i0ivi")]
+position = Vector2(751, 1415)
+
+[node name="Pin16" parent="." unique_id=1423703055 instance=ExtResource("1_i0ivi")]
+position = Vector2(751, 1545)
+
+[node name="Pin10" parent="." unique_id=765872773 instance=ExtResource("1_i0ivi")]
+position = Vector2(852, 924)
+
+[node name="Pin11" parent="." unique_id=1065330311 instance=ExtResource("1_i0ivi")]
+position = Vector2(966, 828)
+
+[node name="Pin12" parent="." unique_id=751727725 instance=ExtResource("1_i0ivi")]
+position = Vector2(1075, 737)
+
+[node name="Drawbridge" parent="." unique_id=2049270111 instance=ExtResource("3_uextk")]
+position = Vector2(540, 1027)
+
+[node name="Pin17" parent="." unique_id=1747990539 instance=ExtResource("1_i0ivi")]
+position = Vector2(124, 418)
+fade_period = 2.0
+
+[node name="Pin18" parent="." unique_id=1762214172 instance=ExtResource("1_i0ivi")]
+position = Vector2(260, 418)
+fade_period = 2.0
+
+[node name="Pin19" parent="." unique_id=1610839068 instance=ExtResource("1_i0ivi")]
+position = Vector2(399, 418)
+fade_period = 2.0
+
+[node name="Pin20" parent="." unique_id=2130206538 instance=ExtResource("1_i0ivi")]
+position = Vector2(658, 196)
+fade_period = 4.0
+
+[node name="Pin21" parent="." unique_id=2044115656 instance=ExtResource("1_i0ivi")]
+position = Vector2(794, 196)
+fade_period = 4.0
+
+[node name="Pin22" parent="." unique_id=1883084099 instance=ExtResource("1_i0ivi")]
+position = Vector2(933, 196)
+fade_period = 4.0
+
+[node name="Pin23" parent="." unique_id=1139405254 instance=ExtResource("1_i0ivi")]
+position = Vector2(548, 609)
+fade_period = 3.0
+
+[node name="Pin24" parent="." unique_id=1280379778 instance=ExtResource("1_i0ivi")]
+position = Vector2(684, 609)
+fade_period = 3.0
+
+[node name="Pin25" parent="." unique_id=1957192559 instance=ExtResource("1_i0ivi")]
+position = Vector2(823, 609)
+fade_period = 3.0

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bt0s2bmkillp1"]
+
+[ext_resource type="Script" uid="uid://bfdk50opushh4" path="res://modules/game/rotor/rotor.gd" id="1_v1wsi"]
+[ext_resource type="Texture2D" uid="uid://f7hh8gltngvn" path="res://resources/visual/others/мельница.png" id="2_8s2pe"]
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1416787396]
+script = ExtResource("1_v1wsi")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1963495849]
+texture = ExtResource("2_8s2pe")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1791734178]
+polygon = PackedVector2Array(162, -337, 138.9, -319.5, 20.799988, -96.8, 20, -96, -44, -87.7, -213.5, -283.7, -246.8, -284.5, -287.8, -247.5, -310.7, -216.5, -324.6, -194.5, -329.6, -181.5, -332, -161, -321.5, -142.1, -95.2, -5.299988, -90.7, 45.799988, -279, 209, -283, 226, -279.5, 244.79999, -229.5, 300.8, -199.5, 324.2, -157.2, 333.5, -145, 326, -13.200012, 106.29999, 37.200012, 93.899994, 221.90002, 296.5, 241.70001, 296.5, 295.8, 250.5, 327.8, 201.5, 332.5, 175.6, 332.5, 168.29999, 102.600006, 17.299988, 93.5, -28.700012, 92, -35, 245.79999, -173.5, 283.3, -215.5, 282.5, -244.4, 249.5, -287.7, 210.5, -317.7)

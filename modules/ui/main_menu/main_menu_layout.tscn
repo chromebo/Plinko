@@ -4,9 +4,12 @@
 [ext_resource type="Script" uid="uid://bioqcbfs2mxij" path="res://modules/ui/main_menu/main_menu.gd" id="1_tob8s"]
 [ext_resource type="PackedScene" uid="uid://cgwbf058ucs3p" path="res://modules/ui/custom_button/custom_button.tscn" id="2_tob8s"]
 [ext_resource type="Resource" uid="uid://2ou7i18ugjhy" path="res://resources/links/fade_link.tres" id="2_wo4ki"]
+[ext_resource type="Texture2D" uid="uid://dvyw6f1udbqm5" path="res://resources/visual/ui/название игры.png" id="4_hpuh2"]
 [ext_resource type="PackedScene" uid="uid://bw2b640iwmab7" path="res://modules/ui/level_layout/level_layout.tscn" id="5_wo4ki"]
 [ext_resource type="PackedScene" uid="uid://3dlux6ee8dlg" path="res://modules/ui/main_menu/settings_layout/settings_layout.tscn" id="6_itt7n"]
 [ext_resource type="PackedScene" uid="uid://btky5srj2fihv" path="res://modules/ui/shop_layout/shop_layout.tscn" id="7_e61ca"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mwlqn"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_efxa6"]
 
@@ -26,17 +29,6 @@ settings = NodePath("SettingsLayout")
 shop_layout = NodePath("ShopLayout")
 fade_link = ExtResource("2_wo4ki")
 
-[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=2107294354]
-visible = false
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-expand = true
-loop = true
-
 [node name="BG" type="TextureRect" parent="." unique_id=125643201]
 layout_mode = 1
 anchors_preset = 15
@@ -51,7 +43,7 @@ layout_mode = 0
 offset_right = 1080.0
 offset_bottom = 2408.0
 theme_override_constants/margin_left = 50
-theme_override_constants/margin_top = 150
+theme_override_constants/margin_top = 250
 theme_override_constants/margin_right = 50
 theme_override_constants/margin_bottom = 150
 
@@ -60,47 +52,46 @@ layout_mode = 2
 
 [node name="GameNameContainer" type="PanelContainer" parent="MarginContainer/VBoxContainer" unique_id=459521937]
 layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_mwlqn")
 
-[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/GameNameContainer" unique_id=1638120095]
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/GameNameContainer" unique_id=1679024019]
 layout_mode = 2
-theme_override_font_sizes/font_size = 200
-text = "Plinko Farming"
-horizontal_alignment = 1
-vertical_alignment = 1
-autowrap_mode = 3
+texture = ExtResource("4_hpuh2")
+expand_mode = 5
 
 [node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=1465086890]
 layout_mode = 2
-theme_override_constants/separation = 600
+theme_override_constants/separation = 300
 theme_override_styles/separator = SubResource("StyleBoxEmpty_efxa6")
 
 [node name="Buttons" type="MarginContainer" parent="MarginContainer/VBoxContainer" unique_id=133522971]
 layout_mode = 2
-theme_override_constants/margin_left = 125
-theme_override_constants/margin_right = 125
+theme_override_constants/margin_left = 150
+theme_override_constants/margin_right = 150
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/Buttons" unique_id=566778132]
 layout_mode = 2
+theme_override_constants/separation = 50
 
 [node name="Play" parent="MarginContainer/VBoxContainer/Buttons/VBoxContainer" unique_id=1092788044 instance=ExtResource("2_tob8s")]
 layout_mode = 2
 size_flags_vertical = 4
 
-[node name="Label" parent="MarginContainer/VBoxContainer/Buttons/VBoxContainer/Play/MarginContainer" parent_id_path=PackedInt32Array(1092788044, 315979647) index="0" unique_id=571982774]
+[node name="Label" parent="MarginContainer/VBoxContainer/Buttons/VBoxContainer/Play/MarginContainer3/MarginContainer" parent_id_path=PackedInt32Array(1092788044, 315979647) index="0" unique_id=571982774]
 text = "PLAY"
 
 [node name="Settings" parent="MarginContainer/VBoxContainer/Buttons/VBoxContainer" unique_id=1844156892 instance=ExtResource("2_tob8s")]
 layout_mode = 2
 size_flags_vertical = 4
 
-[node name="Label" parent="MarginContainer/VBoxContainer/Buttons/VBoxContainer/Settings/MarginContainer" parent_id_path=PackedInt32Array(1844156892, 315979647) index="0" unique_id=571982774]
+[node name="Label" parent="MarginContainer/VBoxContainer/Buttons/VBoxContainer/Settings/MarginContainer3/MarginContainer" parent_id_path=PackedInt32Array(1844156892, 315979647) index="0" unique_id=571982774]
 text = "Settings"
 
 [node name="Shop" parent="MarginContainer/VBoxContainer/Buttons/VBoxContainer" unique_id=258425900 instance=ExtResource("2_tob8s")]
 layout_mode = 2
 size_flags_vertical = 4
 
-[node name="Label" parent="MarginContainer/VBoxContainer/Buttons/VBoxContainer/Shop/MarginContainer" parent_id_path=PackedInt32Array(258425900, 315979647) index="0" unique_id=571982774]
+[node name="Label" parent="MarginContainer/VBoxContainer/Buttons/VBoxContainer/Shop/MarginContainer3/MarginContainer" parent_id_path=PackedInt32Array(258425900, 315979647) index="0" unique_id=571982774]
 text = "Shop"
 
 [node name="LevelLayout" parent="." unique_id=1193797062 node_paths=PackedStringArray("main_menu") instance=ExtResource("5_wo4ki")]

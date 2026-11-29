@@ -12,3 +12,6 @@ func _on_body_entered(body: Node2D):
 	if body is Ball:
 		body.queue_free()
 		ball_erased.emit()
+
+	if body is Junk:
+		body.queue_free()

@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://e0ttq35kxfq6"]
+
+[ext_resource type="PackedScene" uid="uid://btlevk61uvtti" path="res://modules/game/portal/portal.tscn" id="1_her7g"]
+[ext_resource type="PackedScene" uid="uid://bkde5g0uqwbv8" path="res://modules/game/pin/pin.tscn" id="1_nyddx"]
+[ext_resource type="PackedScene" uid="uid://bt0s2bmkillp1" path="res://modules/game/rotor/rotor.tscn" id="3_xvrix"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_metid"]
+size = Vector2(100, 3000)
+
+[node name="Preset" type="Node2D" unique_id=1124149607]
+
+[node name="Portal" parent="." unique_id=1841629818 node_paths=PackedStringArray("linked_portal") instance=ExtResource("1_her7g")]
+position = Vector2(-38, 983)
+is_work_with_balls = true
+linked_portal = NodePath("../Portal2")
+
+[node name="CollisionShape2D" parent="Portal" index="0" unique_id=702788158]
+shape = SubResource("RectangleShape2D_metid")
+
+[node name="Portal2" parent="." unique_id=828900637 node_paths=PackedStringArray("linked_portal") instance=ExtResource("1_her7g")]
+position = Vector2(1114, 986)
+is_work_with_balls = true
+linked_portal = NodePath("../Portal")
+
+[node name="CollisionShape2D" parent="Portal2" index="0" unique_id=702788158]
+shape = SubResource("RectangleShape2D_metid")
+
+[node name="Pin" parent="." unique_id=92761364 instance=ExtResource("1_nyddx")]
+position = Vector2(532, 477)
+
+[node name="Pin2" parent="." unique_id=731307655 instance=ExtResource("1_nyddx")]
+position = Vector2(242, 343)
+
+[node name="Pin3" parent="." unique_id=1357584807 instance=ExtResource("1_nyddx")]
+position = Vector2(808, 343)
+
+[node name="Pin4" parent="." unique_id=754342353 instance=ExtResource("1_nyddx")]
+position = Vector2(532, 926)
+
+[node name="StaticBody2D" parent="." unique_id=1416787396 instance=ExtResource("3_xvrix")]
+position = Vector2(266, 659)
+scale = Vector2(0.5, 0.5)
+speed = 100
+
+[node name="StaticBody2D2" parent="." unique_id=1316598604 instance=ExtResource("3_xvrix")]
+position = Vector2(808, 659)
+scale = Vector2(0.5, 0.5)
+speed = -100
+
+[node name="StaticBody2D3" parent="." unique_id=583851132 instance=ExtResource("3_xvrix")]
+position = Vector2(768, 1267)
+scale = Vector2(0.5, 0.5)
+speed = 100
+
+[node name="StaticBody2D4" parent="." unique_id=485867932 instance=ExtResource("3_xvrix")]
+position = Vector2(319, 1267)
+scale = Vector2(0.5, 0.5)
+speed = -100
+
+[node name="Pin5" parent="." unique_id=883933374 instance=ExtResource("1_nyddx")]
+position = Vector2(124, 1554)
+
+[node name="Pin6" parent="." unique_id=246629461 instance=ExtResource("1_nyddx")]
+position = Vector2(262, 1554)
+
+[node name="Pin7" parent="." unique_id=688331441 instance=ExtResource("1_nyddx")]
+position = Vector2(393, 1554)
+
+[node name="Pin8" parent="." unique_id=2031798073 instance=ExtResource("1_nyddx")]
+position = Vector2(539, 1554)
+
+[node name="Pin9" parent="." unique_id=541717899 instance=ExtResource("1_nyddx")]
+position = Vector2(676, 1554)
+
+[node name="Pin10" parent="." unique_id=151904317 instance=ExtResource("1_nyddx")]
+position = Vector2(814, 1554)
+
+[node name="Pin11" parent="." unique_id=1864310865 instance=ExtResource("1_nyddx")]
+position = Vector2(945, 1554)
+
+[editable path="Portal"]
+[editable path="Portal2"]

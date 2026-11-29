@@ -14,30 +14,33 @@ theme_override_styles/panel = SubResource("StyleBoxEmpty_2cqfq")
 script = ExtResource("1_nd6q1")
 normal_texture = ExtResource("2_3wclq")
 pressed_texture = ExtResource("3_85hii")
-bg = NodePath("BG")
-button = NodePath("Button")
-inside_content_container = NodePath("MarginContainer")
-label = NodePath("MarginContainer/Label")
-icon = NodePath("MarginContainer2/Icon")
+bg = NodePath("MarginContainer3/BG")
+button = NodePath("MarginContainer3/Button")
+inside_content_container = NodePath("MarginContainer3/MarginContainer")
+label = NodePath("MarginContainer3/MarginContainer/Label")
+icon = NodePath("MarginContainer3/MarginContainer2/Icon")
 sound_link = ExtResource("4_yvvch")
 
-[node name="Button" type="Button" parent="." unique_id=1266426028]
+[node name="MarginContainer3" type="MarginContainer" parent="." unique_id=1777972843]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="MarginContainer3" unique_id=1266426028]
 layout_mode = 2
 theme_override_font_sizes/font_size = 100
 flat = true
 
-[node name="BG" type="TextureRect" parent="." unique_id=305539685]
+[node name="BG" type="TextureRect" parent="MarginContainer3" unique_id=305539685]
 modulate = Color(0.68307734, 0.6830774, 0.68307734, 1)
 layout_mode = 2
 mouse_filter = 2
 texture = ExtResource("2_3wclq")
 expand_mode = 5
 
-[node name="MarginContainer" type="MarginContainer" parent="." unique_id=315979647]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer3" unique_id=315979647]
 layout_mode = 2
 mouse_filter = 2
 
-[node name="Label" type="Label" parent="MarginContainer" unique_id=571982774]
+[node name="Label" type="Label" parent="MarginContainer3/MarginContainer" unique_id=571982774]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.9770774, 0.92795753, 0.66968584, 1)
 theme_override_constants/outline_size = 20
@@ -45,11 +48,11 @@ theme_override_font_sizes/font_size = 150
 horizontal_alignment = 1
 vertical_alignment = 2
 
-[node name="MarginContainer2" type="MarginContainer" parent="." unique_id=1237973802]
+[node name="MarginContainer2" type="MarginContainer" parent="MarginContainer3" unique_id=1237973802]
 layout_mode = 2
 mouse_filter = 2
 
-[node name="Icon" type="TextureRect" parent="MarginContainer2" unique_id=433053524]
+[node name="Icon" type="TextureRect" parent="MarginContainer3/MarginContainer2" unique_id=433053524]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4

@@ -1,0 +1,1135 @@
+[gd_scene format=3 uid="uid://oan84i08mplp"]
+
+[ext_resource type="Script" uid="uid://cb68yjg5nqg04" path="res://resources/pin_presets/editor_pin_spawn.gd" id="1_t1rnu"]
+[ext_resource type="Script" uid="uid://edyv5kww7ijv" path="res://resources/pin_presets/editor_spawn_balls.gd" id="2_metid"]
+[ext_resource type="PackedScene" uid="uid://00wqokkxx4ie" path="res://modules/game/ball/ball.tscn" id="3_02eu6"]
+[ext_resource type="PackedScene" uid="uid://xo11nye5smgn" path="res://modules/game/player_board/player_board.tscn" id="4_tys62"]
+[ext_resource type="Script" uid="uid://c8vkhef0r8wdd" path="res://modules/game/ball_eraser.gd" id="5_4b7sh"]
+[ext_resource type="Script" uid="uid://dsw7m44gxp3jf" path="res://modules/game/pin/pin.gd" id="7_aq8ix"]
+[ext_resource type="PackedScene" uid="uid://bkde5g0uqwbv8" path="res://modules/game/pin/pin.tscn" id="7_tys62"]
+[ext_resource type="Resource" uid="uid://bdqe2q1m4as1g" path="res://resources/links/game_settings_link.tres" id="8_ahesm"]
+[ext_resource type="Resource" uid="uid://oucfbyxet3mr" path="res://resources/links/sound_link.tres" id="9_rttg5"]
+[ext_resource type="Resource" uid="uid://debup62g4fhhh" path="res://resources/collections/pin_sources.tres" id="10_rciqd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mrqdn"]
+size = Vector2(4000, 600)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_metid"]
+size = Vector2(100, 3000)
+
+[node name="Node2D" type="Node2D" unique_id=548359029]
+script = ExtResource("1_t1rnu")
+pin_rows = 10
+per_pins_range = 150
+y_offset = 150
+
+[node name="Node2D" type="Node2D" parent="." unique_id=216674425]
+script = ExtResource("2_metid")
+ball_scene = ExtResource("3_02eu6")
+
+[node name="Preset" type="Node2D" parent="." unique_id=1528740186]
+
+[node name="Pin" type="RigidBody2D" parent="Preset" unique_id=92761364 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(390, 300)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890553" type="RigidBody2D" parent="Preset" unique_id=1155024852 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(540, 300)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890554" type="RigidBody2D" parent="Preset" unique_id=404373881 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(690, 300)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890555" type="RigidBody2D" parent="Preset" unique_id=1493635598 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(315, 450)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890556" type="RigidBody2D" parent="Preset" unique_id=1635402069 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(465, 450)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890557" type="RigidBody2D" parent="Preset" unique_id=581781691 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(615, 450)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890558" type="RigidBody2D" parent="Preset" unique_id=969130167 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(765, 450)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890559" type="RigidBody2D" parent="Preset" unique_id=1877932447 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(240, 600)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890560" type="RigidBody2D" parent="Preset" unique_id=854403095 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(390, 600)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890561" type="RigidBody2D" parent="Preset" unique_id=510750176 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(540, 600)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890562" type="RigidBody2D" parent="Preset" unique_id=1620447804 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(690, 600)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890563" type="RigidBody2D" parent="Preset" unique_id=1079450403 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(840, 600)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890564" type="RigidBody2D" parent="Preset" unique_id=2090764457 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(165, 750)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890565" type="RigidBody2D" parent="Preset" unique_id=2106008496 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(315, 750)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890566" type="RigidBody2D" parent="Preset" unique_id=693472245 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(465, 750)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890567" type="RigidBody2D" parent="Preset" unique_id=602493120 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(615, 750)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890568" type="RigidBody2D" parent="Preset" unique_id=1084658205 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(765, 750)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890569" type="RigidBody2D" parent="Preset" unique_id=1447864004 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(915, 750)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890570" type="RigidBody2D" parent="Preset" unique_id=792480881 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(90, 900)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890571" type="RigidBody2D" parent="Preset" unique_id=1863496168 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(240, 900)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890572" type="RigidBody2D" parent="Preset" unique_id=1039821266 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(390, 900)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890573" type="RigidBody2D" parent="Preset" unique_id=1814498043 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(540, 900)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890574" type="RigidBody2D" parent="Preset" unique_id=910030487 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(690, 900)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890575" type="RigidBody2D" parent="Preset" unique_id=543318617 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(840, 900)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890576" type="RigidBody2D" parent="Preset" unique_id=1849620730 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(990, 900)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890577" type="RigidBody2D" parent="Preset" unique_id=1099858553 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(15, 1050)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890578" type="RigidBody2D" parent="Preset" unique_id=1552488615 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(165, 1050)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890579" type="RigidBody2D" parent="Preset" unique_id=414276627 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(315, 1050)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890580" type="RigidBody2D" parent="Preset" unique_id=2008548237 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(465, 1050)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890581" type="RigidBody2D" parent="Preset" unique_id=373926511 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(615, 1050)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890582" type="RigidBody2D" parent="Preset" unique_id=523764912 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(765, 1050)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890583" type="RigidBody2D" parent="Preset" unique_id=1186055323 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(915, 1050)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890584" type="RigidBody2D" parent="Preset" unique_id=1524579310 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(1065, 1050)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890585" type="RigidBody2D" parent="Preset" unique_id=1226674777 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(15, 750)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890586" type="RigidBody2D" parent="Preset" unique_id=1550004570 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(90, 1200)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890587" type="RigidBody2D" parent="Preset" unique_id=1799032101 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(240, 1200)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890588" type="RigidBody2D" parent="Preset" unique_id=1549490724 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(390, 1200)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890589" type="RigidBody2D" parent="Preset" unique_id=443856307 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(540, 1200)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890590" type="RigidBody2D" parent="Preset" unique_id=1821994153 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(690, 1200)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890591" type="RigidBody2D" parent="Preset" unique_id=1101412754 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(840, 1200)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890592" type="RigidBody2D" parent="Preset" unique_id=36759575 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(990, 1200)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890593" type="RigidBody2D" parent="Preset" unique_id=1354893790 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(915, 450)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890594" type="RigidBody2D" parent="Preset" unique_id=638458255 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(90, 600)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890595" type="RigidBody2D" parent="Preset" unique_id=1611188350 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(15, 1350)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890596" type="RigidBody2D" parent="Preset" unique_id=1631355720 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(165, 1350)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890597" type="RigidBody2D" parent="Preset" unique_id=1081409696 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(315, 1350)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890598" type="RigidBody2D" parent="Preset" unique_id=932881839 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(465, 1350)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890599" type="RigidBody2D" parent="Preset" unique_id=1284543849 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(615, 1350)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890600" type="RigidBody2D" parent="Preset" unique_id=598155728 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(765, 1350)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890601" type="RigidBody2D" parent="Preset" unique_id=532723084 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(915, 1350)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890602" type="RigidBody2D" parent="Preset" unique_id=661550027 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(1065, 1350)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890603" type="RigidBody2D" parent="Preset" unique_id=1475296299 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(990, 600)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890604" type="RigidBody2D" parent="Preset" unique_id=1735477529 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(165, 450)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890605" type="RigidBody2D" parent="Preset" unique_id=1667744676 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(240, 300)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890606" type="RigidBody2D" parent="Preset" unique_id=41738799 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(90, 1500)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890607" type="RigidBody2D" parent="Preset" unique_id=956395793 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(240, 1500)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890608" type="RigidBody2D" parent="Preset" unique_id=412307318 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(390, 1500)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890609" type="RigidBody2D" parent="Preset" unique_id=778620763 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(540, 1500)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890610" type="RigidBody2D" parent="Preset" unique_id=468764826 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(690, 1500)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890611" type="RigidBody2D" parent="Preset" unique_id=962746583 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(840, 1500)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890612" type="RigidBody2D" parent="Preset" unique_id=1733858896 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(990, 1500)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890613" type="RigidBody2D" parent="Preset" unique_id=2078420676 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(1065, 450)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="@RigidBody2D@890614" type="RigidBody2D" parent="Preset" unique_id=1167364508 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays") instance=ExtResource("7_tys62")]
+position = Vector2(1065, 750)
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("7_aq8ix")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("8_ahesm")
+sound_link = ExtResource("9_rttg5")
+sources = ExtResource("10_rciqd")
+
+[node name="Pin2" parent="Preset" unique_id=457635206 instance=ExtResource("7_tys62")]
+position = Vector2(15, 450)
+
+[node name="Pin3" parent="Preset" unique_id=424148219 instance=ExtResource("7_tys62")]
+position = Vector2(90, 300)
+
+[node name="Pin4" parent="Preset" unique_id=542077382 instance=ExtResource("7_tys62")]
+position = Vector2(840, 300)
+
+[node name="Pin5" parent="Preset" unique_id=889189233 instance=ExtResource("7_tys62")]
+position = Vector2(990, 300)
+
+[node name="PlayerBoard" parent="." unique_id=1965748555 instance=ExtResource("4_tys62")]
+position = Vector2(520, 1953)
+
+[node name="BallEraser" type="Area2D" parent="." unique_id=255218914]
+position = Vector2(548, 2452)
+collision_mask = 2
+script = ExtResource("5_4b7sh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BallEraser" unique_id=1477133261]
+position = Vector2(16, 267)
+shape = SubResource("RectangleShape2D_mrqdn")
+
+[node name="Borders" type="StaticBody2D" parent="." unique_id=159085617]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders" unique_id=1297765845]
+position = Vector2(1130, 986)
+shape = SubResource("RectangleShape2D_metid")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Borders" unique_id=234142716]
+position = Vector2(-50, 983)
+shape = SubResource("RectangleShape2D_metid")

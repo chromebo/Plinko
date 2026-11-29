@@ -1,0 +1,69 @@
+[gd_resource type="Resource" script_class="PinSources" format=3 uid="uid://debup62g4fhhh"]
+
+[ext_resource type="Texture2D" uid="uid://d1a1qewflwd6n" path="res://resources/visual/pins/pillow-no-bg-preview (carve.photos)(1).png" id="1_8rqr6"]
+[ext_resource type="Texture2D" uid="uid://b5qfophsy6x8f" path="res://resources/visual/pins/сковородка.png" id="2_wvjxg"]
+[ext_resource type="Texture2D" uid="uid://bl1h3ap6kdtx0" path="res://resources/visual/pins/clock-no-bg-preview (carve.photos)(1).png" id="3_wvjxg"]
+[ext_resource type="Texture2D" uid="uid://kxoldw780qn0" path="res://resources/visual/pins/тарелка.png" id="4_jrkgi"]
+[ext_resource type="Texture2D" uid="uid://cog57efl64gsc" path="res://resources/visual/pins/barrel-no-bg-preview (carve.photos)(1).png" id="5_5y2sw"]
+[ext_resource type="Texture2D" uid="uid://im61r3g7dhwb" path="res://resources/visual/pins/покрышка.png" id="6_xed5s"]
+[ext_resource type="Texture2D" uid="uid://yp37akmyw22c" path="res://resources/visual/pins/пила.png" id="7_o2pdh"]
+[ext_resource type="Texture2D" uid="uid://jxu376qgubdp" path="res://resources/visual/pins/лампочка.png" id="8_o278n"]
+[ext_resource type="Texture2D" uid="uid://bxl0pn1wmkxkk" path="res://resources/visual/pins/сено3.png" id="9_ovp4a"]
+[ext_resource type="Texture2D" uid="uid://b661w3j3faloj" path="res://resources/visual/pins/удобрения.png" id="10_rckkr"]
+[ext_resource type="Texture2D" uid="uid://dmo87cqn8g14q" path="res://resources/visual/pins/Слой 0.png" id="11_8yjf5"]
+[ext_resource type="Texture2D" uid="uid://rbwixxgfmk4j" path="res://resources/visual/pins/ящик.png" id="12_66qlx"]
+[ext_resource type="Texture2D" uid="uid://ck0o0g6023woy" path="res://resources/visual/pins/Новый проект(1)(1).png" id="13_jrkgi"]
+[ext_resource type="Texture2D" uid="uid://7guqdkfh01h4" path="res://resources/visual/pins/r3-no-bg-preview (carve.photos)(1)(1).png" id="14_8rqr6"]
+[ext_resource type="Texture2D" uid="uid://why6xlygn7ag" path="res://resources/visual/pins/кустик.png" id="15_5c56w"]
+[ext_resource type="Script" uid="uid://csg5ndwas03ko" path="res://resources/collections/_pin_sources.gd" id="16_orq8v"]
+
+[resource]
+script = ExtResource("16_orq8v")
+barn_textures = Dictionary[int, Texture2D]({
+0: ExtResource("5_5y2sw"),
+1: ExtResource("6_xed5s"),
+2: ExtResource("7_o2pdh"),
+3: ExtResource("8_o278n")
+})
+field_textures = Dictionary[int, Texture2D]({
+0: ExtResource("10_rckkr"),
+1: ExtResource("13_jrkgi"),
+2: ExtResource("14_8rqr6"),
+3: ExtResource("15_5c56w")
+})
+appartaments_textures = Dictionary[int, Texture2D]({
+0: ExtResource("1_8rqr6"),
+1: ExtResource("2_wvjxg"),
+2: ExtResource("3_wvjxg"),
+3: ExtResource("4_jrkgi")
+})
+basement_textures = Dictionary[int, Texture2D]({
+0: ExtResource("9_ovp4a"),
+1: ExtResource("10_rckkr"),
+2: ExtResource("11_8yjf5"),
+3: ExtResource("12_66qlx")
+})
+barn_sounds = Dictionary[int, int]({
+0: 8,
+1: 10,
+2: 14,
+3: 13
+})
+field_sounds = Dictionary[int, int]({
+0: 8,
+1: 11,
+2: 12,
+3: 13
+})
+appartaments_sounds = Dictionary[int, int]({
+0: 8,
+1: 14,
+2: 9,
+3: 16
+})
+basement_sounds = Dictionary[int, int]({
+0: 8,
+1: 11,
+2: 15,
+3: 13
+})

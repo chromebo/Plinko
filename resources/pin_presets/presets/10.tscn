@@ -1,0 +1,128 @@
+[gd_scene format=3 uid="uid://cwxgv2dreeue2"]
+
+[ext_resource type="PackedScene" uid="uid://bt0s2bmkillp1" path="res://modules/game/rotor/rotor.tscn" id="1_5okum"]
+[ext_resource type="PackedScene" uid="uid://bkde5g0uqwbv8" path="res://modules/game/pin/pin.tscn" id="2_ys6dd"]
+[ext_resource type="Texture2D" uid="uid://bnk24ktx7t2eg" path="res://resources/visual/pins/домик.png" id="3_ixden"]
+[ext_resource type="Texture2D" uid="uid://b0vgerul38aht" path="res://resources/visual/pins/корова.png" id="4_ojn0y"]
+[ext_resource type="Texture2D" uid="uid://bqskyn51qrbyc" path="res://resources/visual/pins/тележка.png" id="5_lpnxl"]
+[ext_resource type="Texture2D" uid="uid://b661w3j3faloj" path="res://resources/visual/pins/удобрения.png" id="6_o6085"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_fncty"]
+bounce = 0.1
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_lu3oq"]
+load_path = "res://.godot/imported/колесо.png-b8ff08f4eee4e148fefdfd8d970314c3.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_n0jxr"]
+load_path = "res://.godot/imported/покрышка.png-217443575a8c81b7f0ac1cac2eb06351.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_tceeu"]
+load_path = "res://.godot/imported/сено2.png-612b7287241afe5e2deb9d29885644e2.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_lnfev"]
+load_path = "res://.godot/imported/сено3.png-a289abd6a097c4efde79d7c4eaeec4f0.ctex"
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_fncty"]
+load_path = "res://.godot/imported/сено.png-ee11846da4aab7aadc106de94ce3eb5d.ctex"
+
+[node name="Preset" type="Node2D" unique_id=1909758035]
+
+[node name="Rotor" parent="." unique_id=1416787396 instance=ExtResource("1_5okum")]
+position = Vector2(900, 772)
+scale = Vector2(0.5, 0.5)
+speed = -100
+
+[node name="Rotor2" parent="." unique_id=1056470941 instance=ExtResource("1_5okum")]
+position = Vector2(200, 772)
+scale = Vector2(0.5, 0.5)
+speed = 100
+
+[node name="Pin" parent="." unique_id=895397388 instance=ExtResource("2_ys6dd")]
+position = Vector2(300, 480)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406486" parent="." unique_id=1210697185 instance=ExtResource("2_ys6dd")]
+position = Vector2(540, 480)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406487" parent="." unique_id=915109752 instance=ExtResource("2_ys6dd")]
+position = Vector2(780, 480)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406489" parent="." unique_id=949516945 instance=ExtResource("2_ys6dd")]
+position = Vector2(60, 480)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406490" parent="." unique_id=2036854141 instance=ExtResource("2_ys6dd")]
+position = Vector2(1020, 480)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406493" parent="." unique_id=251735430 instance=ExtResource("2_ys6dd")]
+position = Vector2(420, 231)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406494" parent="." unique_id=1139106223 instance=ExtResource("2_ys6dd")]
+position = Vector2(660, 231)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406495" parent="." unique_id=832357768 instance=ExtResource("2_ys6dd")]
+position = Vector2(900, 231)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406497" parent="." unique_id=446988516 instance=ExtResource("2_ys6dd")]
+position = Vector2(180, 231)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406498" parent="." unique_id=795914770 instance=ExtResource("2_ys6dd")]
+position = Vector2(200, 1088)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406499" parent="." unique_id=1578602036 instance=ExtResource("2_ys6dd")]
+position = Vector2(440, 1088)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406500" parent="." unique_id=1744240780 instance=ExtResource("2_ys6dd")]
+position = Vector2(680, 1088)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406501" parent="." unique_id=94389237 instance=ExtResource("2_ys6dd")]
+position = Vector2(920, 1088)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406504" parent="." unique_id=645002756 instance=ExtResource("2_ys6dd")]
+position = Vector2(80, 1328)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406505" parent="." unique_id=2083966913 instance=ExtResource("2_ys6dd")]
+position = Vector2(320, 1328)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406506" parent="." unique_id=813152801 instance=ExtResource("2_ys6dd")]
+position = Vector2(560, 1328)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406507" parent="." unique_id=692811678 instance=ExtResource("2_ys6dd")]
+position = Vector2(800, 1328)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])
+
+[node name="_StaticBody2D_406508" parent="." unique_id=618324351 instance=ExtResource("2_ys6dd")]
+position = Vector2(1040, 1328)
+physics_material_override = SubResource("PhysicsMaterial_fncty")
+texture_list = Array[Texture2D]([SubResource("CompressedTexture2D_lu3oq"), SubResource("CompressedTexture2D_n0jxr"), SubResource("CompressedTexture2D_tceeu"), SubResource("CompressedTexture2D_lnfev"), SubResource("CompressedTexture2D_fncty"), ExtResource("3_ixden"), ExtResource("4_ojn0y"), ExtResource("5_lpnxl"), ExtResource("6_o6085")])

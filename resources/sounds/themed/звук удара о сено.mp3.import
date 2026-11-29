@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://coo8dlp34fs8q"
+path="res://.godot/imported/звук удара о сено.mp3-6a1634c682405481cdd3eb09f91f07dc.mp3str"
+
+[deps]
+
+source_file="res://resources/sounds/themed/звук удара о сено.mp3"
+dest_files=["res://.godot/imported/звук удара о сено.mp3-6a1634c682405481cdd3eb09f91f07dc.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
