@@ -49,4 +49,8 @@ func _on_close_pressed():
 func _on_save_loaded():
 	for i in LevelLoader.levels.size():
 		var button: LevelButton = button_container.get_child(i)
+		if SaveLoader.current_save.level_stars.size() != LevelLoader.levels.size():
+			SaveLoader.current_save.level_stars.resize(LevelLoader.levels.size())
+			SaveLoader.current_save.level_records.resize(LevelLoader.levels.size())
+			SaveLoader.write_save()
 		button.set_stars(SaveLoader.current_save.level_stars[i])

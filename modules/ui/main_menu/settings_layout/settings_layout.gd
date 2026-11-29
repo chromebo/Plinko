@@ -33,11 +33,13 @@ func _physics_process(_delta: float) -> void:
 
 func _on_sound_toggled(toggled_on: bool):
 	AudioServer.set_bus_mute(sound_bus_idx, toggled_on)
+	SaveLoader.current_save.is_sound_muted = toggled_on
 	sound_slider.editable = !toggled_on
 
 
 func _on_music_toggled(toggled_on: bool):
 	AudioServer.set_bus_mute(music_bus_idx, toggled_on)
+	SaveLoader.current_save.is_music_muted = toggled_on
 	music_slider.editable = !toggled_on
 
 
@@ -51,5 +53,11 @@ func _on_close_pressed():
 func _on_save_loaded():
 	sound_slider.value = SaveLoader.current_save.sound_volume
 	music_slider.value = SaveLoader.current_save.music_volume
+	AudioServer.set_bus_volume_linear(sound_bus_idx, sound_slider.value)
+	AudioServer.set_bus_volume_linear(music_bus_idx, music_slider.value)
 	AudioServer.set_bus_mute(sound_bus_idx, SaveLoader.current_save.is_sound_muted)
 	AudioServer.set_bus_mute(music_bus_idx, SaveLoader.current_save.is_music_muted)
+	if SaveLoader.current_save.is_music_muted:
+		music_button._on_button_toggled(true)
+	if SaveLoader.current_save.is_sound_muted:
+		sound_button._on_button_toggled(true)

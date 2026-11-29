@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bepbyy86cq1mu"]
+
+[ext_resource type="Script" uid="uid://0auloy2uaqwe" path="res://modules/game/drawbridge/drawbridge.gd" id="1_e500e"]
+[ext_resource type="Texture2D" uid="uid://n0v7yqa5t1yy" path="res://resources/visual/others/Без имени3-Picsart-BackgroundRemover(1).png" id="2_xmkqc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hwu0a"]
+size = Vector2(159, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e500e"]
+size = Vector2(159, 40)
+
+[node name="Drawbridge" type="Node2D" unique_id=2049270111 node_paths=PackedStringArray("first_half", "second_half")]
+script = ExtResource("1_e500e")
+first_half = NodePath("StaticBody2D")
+second_half = NodePath("StaticBody2D2")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=291355734]
+position = Vector2(-141, 2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2059500201]
+position = Vector2(61.5, 1)
+shape = SubResource("RectangleShape2D_hwu0a")
+
+[node name="TextureRect" type="TextureRect" parent="StaticBody2D" unique_id=1138209935]
+offset_left = -18.0
+offset_top = -19.0
+offset_right = 142.0
+offset_bottom = 21.0
+pivot_offset_ratio = Vector2(1, 0)
+texture = ExtResource("2_xmkqc")
+expand_mode = 1
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1513340716]
+position = Vector2(144, 2)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1869539217]
+position = Vector2(-64.5, 1)
+shape = SubResource("RectangleShape2D_e500e")
+
+[node name="TextureRect" type="TextureRect" parent="StaticBody2D2" unique_id=1441860143]
+offset_left = -145.0
+offset_top = -19.0
+offset_right = 15.0
+offset_bottom = 21.0
+texture = ExtResource("2_xmkqc")
+expand_mode = 1

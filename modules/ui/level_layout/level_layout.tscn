@@ -7,9 +7,9 @@
 [ext_resource type="PackedScene" uid="uid://bx5obb8eft5b5" path="res://modules/ui/level_layout/level_button.tscn" id="4_0tsjj"]
 [ext_resource type="Resource" uid="uid://chsav1gl8adcw" path="res://resources/links/game_stats_link.tres" id="4_yhhwi"]
 [ext_resource type="Resource" uid="uid://2ou7i18ugjhy" path="res://resources/links/fade_link.tres" id="5_yhhwi"]
-[ext_resource type="Resource" uid="uid://oucfbyxet3mr" path="res://resources/links/sound_link.tres" id="6_liyiq"]
 [ext_resource type="Theme" uid="uid://wjnpecw1njdl" path="res://resources/visual/ui_theme.tres" id="8_ski88"]
 [ext_resource type="PackedScene" uid="uid://cgwbf058ucs3p" path="res://modules/ui/custom_button/custom_button.tscn" id="8_wsf4i"]
+[ext_resource type="Texture2D" uid="uid://wc5w587b7etc" path="res://resources/visual/ui/Coming soon.png" id="9_liyiq"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ycdy4"]
 shader = ExtResource("2_0tsjj")
@@ -29,12 +29,11 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_kb6jl")
 level_button = ExtResource("4_0tsjj")
-button_container = NodePath("MarginContainer/VBoxContainer/PanelContainer/MarginContainer/ScrollContainer/LevelButtons")
+button_container = NodePath("MarginContainer/VBoxContainer/PanelContainer/MarginContainer/ScrollContainer/VBoxContainer/LevelButtons")
 close_button = NodePath("MarginContainer/VBoxContainer/MarginContainer/Close")
 game_settings = ExtResource("3_4sp4n")
 game_stats = ExtResource("4_yhhwi")
 fade_link = ExtResource("5_yhhwi")
-sound_link = ExtResource("6_liyiq")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=590871665]
 modulate = Color(0.6378432, 0.6378432, 0.63784313, 1)
@@ -54,9 +53,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_left = 25
 theme_override_constants/margin_top = 300
-theme_override_constants/margin_right = 25
 theme_override_constants/margin_bottom = 150
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1128134078]
@@ -86,33 +83,49 @@ vertical_alignment = 1
 
 [node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/PanelContainer" unique_id=1174686970]
 layout_mode = 2
-theme_override_constants/margin_left = 119
+theme_override_constants/margin_left = 125
 theme_override_constants/margin_top = 246
-theme_override_constants/margin_right = 95
+theme_override_constants/margin_right = 113
 theme_override_constants/margin_bottom = 103
 
 [node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer" unique_id=387284412]
 layout_mode = 2
 size_flags_vertical = 3
+horizontal_scroll_mode = 0
 scroll_hint_mode = 1
 
-[node name="LevelButtons" type="GridContainer" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/ScrollContainer" unique_id=484086527]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/ScrollContainer" unique_id=538076810]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-theme_override_constants/h_separation = -45
-theme_override_constants/v_separation = 0
+
+[node name="LevelButtons" type="GridContainer" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/ScrollContainer/VBoxContainer" unique_id=484086527]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/h_separation = -26
+theme_override_constants/v_separation = -22
 columns = 3
+
+[node name="ComingSoon" type="TextureRect" parent="MarginContainer/VBoxContainer/PanelContainer/MarginContainer/ScrollContainer/VBoxContainer" unique_id=1855941785]
+visible = false
+custom_minimum_size = Vector2(775, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_liyiq")
+expand_mode = 5
+stretch_mode = 5
 
 [node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer" unique_id=1018164151]
 layout_mode = 2
-theme_override_constants/margin_left = 150
-theme_override_constants/margin_right = 150
+theme_override_constants/margin_left = 200
+theme_override_constants/margin_right = 200
 
 [node name="Close" parent="MarginContainer/VBoxContainer/MarginContainer" unique_id=1595365813 instance=ExtResource("8_wsf4i")]
 layout_mode = 2
 
-[node name="Label" parent="MarginContainer/VBoxContainer/MarginContainer/Close/MarginContainer" parent_id_path=PackedInt32Array(1595365813, 315979647) index="0" unique_id=571982774]
+[node name="Label" parent="MarginContainer/VBoxContainer/MarginContainer/Close/MarginContainer3/MarginContainer" parent_id_path=PackedInt32Array(1595365813, 315979647) index="0" unique_id=571982774]
 text = "Close"
 
 [editable path="MarginContainer/VBoxContainer/MarginContainer/Close"]

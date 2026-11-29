@@ -4,12 +4,23 @@
 [ext_resource type="Texture2D" uid="uid://c52o7ausf4yfn" path="res://resources/visual/ui/плашка окончания уровня.png" id="2_ybfht"]
 [ext_resource type="Theme" uid="uid://wjnpecw1njdl" path="res://resources/visual/ui_theme.tres" id="3_bqtxe"]
 [ext_resource type="PackedScene" uid="uid://cgwbf058ucs3p" path="res://modules/ui/custom_button/custom_button.tscn" id="4_q5vkj"]
+[ext_resource type="Texture2D" uid="uid://dk0whoati5rnt" path="res://resources/visual/ui/крест.png" id="5_bv8d7"]
 [ext_resource type="Texture2D" uid="uid://h3nexmwgqnuw" path="res://resources/visual/ui/ЗвукВКЛ.png" id="5_h7svo"]
 [ext_resource type="Texture2D" uid="uid://c7m58qjh678oh" path="res://resources/visual/ui/ЗвукВЫКЛ.png" id="6_bv8d7"]
 [ext_resource type="Texture2D" uid="uid://dwixmk2wc8dqy" path="res://resources/visual/ui/слайдер.png" id="7_h7svo"]
 [ext_resource type="Texture2D" uid="uid://cetlekn0a850p" path="res://resources/visual/ui/ползунок.png" id="8_bv8d7"]
 [ext_resource type="Texture2D" uid="uid://yq0yb7usk6ua" path="res://resources/visual/ui/нотаВКЛ.png" id="9_vqfjx"]
 [ext_resource type="Texture2D" uid="uid://bkx0r5n050p44" path="res://resources/visual/ui/нотаВЫКЛ.png" id="10_vrtwl"]
+
+[sub_resource type="Gradient" id="Gradient_hjl07"]
+offsets = PackedFloat32Array(0, 0.3525641, 1)
+colors = PackedColorArray(1, 1, 1, 0, 0, 0, 0, 0.627451, 0, 0, 0, 0.28235295)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_h7svo"]
+gradient = SubResource("Gradient_hjl07")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.50454545)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_mwlqn"]
 
@@ -59,12 +70,21 @@ grow_vertical = 2
 script = ExtResource("1_0j2e6")
 sound_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Sound")
 music_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/Music")
-close_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/MarginContainer/Close")
+close_button = NodePath("PanelContainer/MarginContainer4/Close")
 sound_slider = NodePath("PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/SoundSlider/TextureRect/MarginContainer/Sound")
 music_slider = NodePath("PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MusicSlider/TextureRect/MarginContainer/Music")
 
+[node name="TextureRect" type="TextureRect" parent="." unique_id=5321516]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_h7svo")
+
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=577003031]
-custom_minimum_size = Vector2(900, 1200)
+custom_minimum_size = Vector2(800, 900)
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -86,7 +106,8 @@ expand_mode = 1
 
 [node name="MarginContainer2" type="MarginContainer" parent="PanelContainer" unique_id=479936612]
 layout_mode = 2
-theme_override_constants/margin_top = 48
+mouse_filter = 2
+theme_override_constants/margin_top = 22
 
 [node name="Label" type="Label" parent="PanelContainer/MarginContainer2" unique_id=1781704249]
 layout_mode = 2
@@ -100,28 +121,28 @@ vertical_alignment = 1
 
 [node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=548264827]
 layout_mode = 2
-theme_override_constants/margin_left = 117
-theme_override_constants/margin_top = 195
-theme_override_constants/margin_right = 112
-theme_override_constants/margin_bottom = 77
+theme_override_constants/margin_left = 125
+theme_override_constants/margin_top = 176
+theme_override_constants/margin_right = 110
+theme_override_constants/margin_bottom = 115
 
 [node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=1176250684]
 layout_mode = 2
-theme_override_constants/separation = 55
+theme_override_constants/separation = 100
 alignment = 1
 
 [node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=352848461]
 layout_mode = 2
 
-[node name="Sound" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1092788044 instance=ExtResource("4_q5vkj")]
-custom_minimum_size = Vector2(175, 175)
+[node name="Sound" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=171999574 instance=ExtResource("4_q5vkj")]
+custom_minimum_size = Vector2(200, 200)
 layout_mode = 2
 size_flags_horizontal = 4
 normal_texture = ExtResource("5_h7svo")
 pressed_texture = ExtResource("6_bv8d7")
 toggle_mode = true
 
-[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Sound" index="1" unique_id=305539685]
+[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Sound/MarginContainer3" parent_id_path=PackedInt32Array(171999574, 1777972843) index="1" unique_id=305539685]
 modulate = Color(1, 1, 1, 1)
 texture = ExtResource("5_h7svo")
 expand_mode = 1
@@ -133,7 +154,7 @@ theme_override_styles/panel = SubResource("StyleBoxEmpty_r68mo")
 
 [node name="TextureRect" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/SoundSlider" unique_id=274935457]
 self_modulate = Color(0.8464331, 0.62307364, 0.55088824, 1)
-custom_minimum_size = Vector2(0, 125)
+custom_minimum_size = Vector2(0, 70)
 layout_mode = 2
 size_flags_vertical = 4
 texture = ExtResource("7_h7svo")
@@ -187,14 +208,14 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_urtlg")
 layout_mode = 2
 
 [node name="Music" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2" unique_id=1150107342 instance=ExtResource("4_q5vkj")]
-custom_minimum_size = Vector2(175, 175)
+custom_minimum_size = Vector2(200, 200)
 layout_mode = 2
 size_flags_horizontal = 4
 normal_texture = ExtResource("9_vqfjx")
 pressed_texture = ExtResource("10_vrtwl")
 toggle_mode = true
 
-[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/Music" index="1" unique_id=305539685]
+[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/Music/MarginContainer3" parent_id_path=PackedInt32Array(1150107342, 1777972843) index="1" unique_id=305539685]
 modulate = Color(1, 1, 1, 1)
 texture = ExtResource("9_vqfjx")
 expand_mode = 1
@@ -206,7 +227,7 @@ theme_override_styles/panel = SubResource("StyleBoxEmpty_r68mo")
 
 [node name="TextureRect" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/MusicSlider" unique_id=693704665]
 self_modulate = Color(0.8464331, 0.62307364, 0.55088824, 1)
-custom_minimum_size = Vector2(0, 125)
+custom_minimum_size = Vector2(0, 70)
 layout_mode = 2
 size_flags_vertical = 4
 texture = ExtResource("7_h7svo")
@@ -257,20 +278,41 @@ mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_urtlg")
 
 [node name="MarginContainer" type="MarginContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=685134985]
+visible = false
 layout_mode = 2
-theme_override_constants/margin_left = 40
-theme_override_constants/margin_top = 40
-theme_override_constants/margin_right = 40
+theme_override_constants/margin_left = 130
+theme_override_constants/margin_right = 130
 
 [node name="Close" parent="PanelContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=568855023 instance=ExtResource("4_q5vkj")]
+visible = false
 layout_mode = 2
 
-[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/MarginContainer/Close" index="1" unique_id=305539685]
+[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/MarginContainer/Close/MarginContainer3" parent_id_path=PackedInt32Array(568855023, 1777972843) index="1" unique_id=305539685]
 modulate = Color(1, 1, 1, 1)
 
-[node name="Label" parent="PanelContainer/MarginContainer/VBoxContainer/MarginContainer/Close/MarginContainer" parent_id_path=PackedInt32Array(568855023, 315979647) index="0" unique_id=571982774]
+[node name="Label" parent="PanelContainer/MarginContainer/VBoxContainer/MarginContainer/Close/MarginContainer3/MarginContainer" parent_id_path=PackedInt32Array(568855023, 315979647) index="0" unique_id=571982774]
+theme_override_font_sizes/font_size = 70
 text = "Close"
+
+[node name="MarginContainer4" type="MarginContainer" parent="PanelContainer" unique_id=1465609883]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 25
+
+[node name="Close" parent="PanelContainer/MarginContainer4" unique_id=1092788044 instance=ExtResource("4_q5vkj")]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+mouse_filter = 1
+normal_texture = ExtResource("5_bv8d7")
+pressed_texture = ExtResource("5_bv8d7")
+
+[node name="BG" parent="PanelContainer/MarginContainer4/Close/MarginContainer3" parent_id_path=PackedInt32Array(1092788044, 1777972843) index="1" unique_id=305539685]
+modulate = Color(1, 1, 1, 1)
+texture = ExtResource("5_bv8d7")
 
 [editable path="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/Sound"]
 [editable path="PanelContainer/MarginContainer/VBoxContainer/HBoxContainer2/Music"]
 [editable path="PanelContainer/MarginContainer/VBoxContainer/MarginContainer/Close"]
+[editable path="PanelContainer/MarginContainer4/Close"]

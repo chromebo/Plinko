@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://kmklocnhth8w"]
+
+[ext_resource type="PackedScene" uid="uid://btlevk61uvtti" path="res://modules/game/portal/portal.tscn" id="1_vbbrr"]
+[ext_resource type="PackedScene" uid="uid://bpn5k64pd07uh" path="res://modules/game/movable_pin/pin_spawner.tscn" id="2_8wv26"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_metid"]
+size = Vector2(100, 3000)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vbbrr"]
+size = Vector2(100, 3000)
+
+[node name="Preset" type="Node2D" unique_id=1978956894]
+
+[node name="Portal" parent="." unique_id=1841629818 node_paths=PackedStringArray("linked_portal") instance=ExtResource("1_vbbrr")]
+position = Vector2(-50, 983)
+is_work_with_pins = true
+linked_portal = NodePath(".")
+
+[node name="CollisionShape2D" parent="Portal" index="0" unique_id=702788158]
+position = Vector2(-100, 0)
+shape = SubResource("RectangleShape2D_metid")
+
+[node name="Portal2" parent="." unique_id=917938771 node_paths=PackedStringArray("linked_portal") instance=ExtResource("1_vbbrr")]
+position = Vector2(1331, 983)
+is_work_with_pins = true
+linked_portal = NodePath(".")
+
+[node name="CollisionShape2D" parent="Portal2" index="0" unique_id=702788158]
+position = Vector2(-100, 0)
+shape = SubResource("RectangleShape2D_metid")
+
+[node name="PinSpawner" parent="." unique_id=140344242 instance=ExtResource("2_8wv26")]
+position = Vector2(26, 1379)
+target_position = Vector2(1363, 0)
+spawn_times = 10
+pin_speed = 3
+
+[node name="PinSpawner4" parent="." unique_id=382271812 instance=ExtResource("2_8wv26")]
+position = Vector2(26, 983)
+target_position = Vector2(1363, 0)
+spawn_times = 10
+pin_speed = 3
+
+[node name="PinSpawner6" parent="." unique_id=1596235173 instance=ExtResource("2_8wv26")]
+position = Vector2(26, 578)
+target_position = Vector2(1363, 0)
+spawn_times = 10
+pin_speed = 3
+
+[node name="PinSpawner2" parent="." unique_id=1184120483 instance=ExtResource("2_8wv26")]
+position = Vector2(1061, 1180)
+target_position = Vector2(-1182, 0)
+spawn_times = 10
+pin_speed = 3
+
+[node name="PinSpawner3" parent="." unique_id=401756034 instance=ExtResource("2_8wv26")]
+position = Vector2(1061, 783)
+target_position = Vector2(-1182, 0)
+spawn_times = 10
+pin_speed = 3
+
+[node name="PinSpawner5" parent="." unique_id=1646094707 instance=ExtResource("2_8wv26")]
+position = Vector2(1061, 378)
+target_position = Vector2(-1182, 0)
+spawn_times = 10
+pin_speed = 3
+
+[node name="Borders" type="StaticBody2D" parent="." unique_id=2053308975]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Borders" unique_id=967181216]
+position = Vector2(1130, 986)
+shape = SubResource("RectangleShape2D_vbbrr")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Borders" unique_id=910385498]
+position = Vector2(-50, 983)
+shape = SubResource("RectangleShape2D_vbbrr")
+
+[editable path="Portal"]
+[editable path="Portal2"]

@@ -29,7 +29,7 @@ func _on_hp_changed():
 		var text_rect = hp_container.get_children()[clampi(
 			game_stats.hp,
 			0,
-			SaveLoader.current_save.upgrades[Constants.BoardUpgrades.HP] + Constants.BASE_HP
+			SaveLoader.current_save.shop_items[Constants.ShopItems.HP] + Constants.BASE_HP
 		)]
 		text_rect.texture = hp_texture_empty
 
@@ -48,18 +48,17 @@ func start_hit_effect():
 func _on_level_loaded():
 	sound_link.play_music(Constants.Music.INGAME)
 	hit_fade.modulate.a = 0
-	clear_all_children()
 
-	_cached_hp = SaveLoader.current_save.upgrades[Constants.BoardUpgrades.HP] + Constants.BASE_HP
+	_cached_hp = SaveLoader.current_save.shop_items[Constants.ShopItems.HP] + Constants.BASE_HP
 
-	for i in _cached_hp:
-		var text_rect := TextureRect.new()
-		text_rect.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-		text_rect.texture = hp_texture_full
-		text_rect.custom_minimum_size = Vector2(150, 200)
-		hp_container.add_child(text_rect)
+	var hp_counters := hp_container.get_children()
 
+	for i in hp_counters:
+		i.visible = false
+		i.texture = hp_texture_full
+	
+	for i in range(0, _cached_hp):
+		if i >= hp_counters.size():
+			break
 
-func clear_all_children():
-	for i in hp_container.get_children():
-		i.queue_free()
+		hp_counters[i].visible = true

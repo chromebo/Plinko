@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://ri40n6upik1u"]
+
+[ext_resource type="Script" uid="uid://b7lym257w3s3o" path="res://modules/game/junk_spawner/junk.gd" id="1_jngk2"]
+[ext_resource type="Texture2D" uid="uid://dctbjic01mjc5" path="res://resources/visual/others/junk.png" id="2_scrji"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_jngk2"]
+rough = true
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4kg8n"]
+radius = 30.0
+
+[node name="Junk" type="RigidBody2D" unique_id=735774512]
+collision_layer = 8
+collision_mask = 2
+mass = 1.5
+physics_material_override = SubResource("PhysicsMaterial_jngk2")
+script = ExtResource("1_jngk2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=70697864]
+shape = SubResource("CircleShape2D_4kg8n")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=37395580]
+modulate = Color(0.43903947, 0.71509784, 0.7157299, 1)
+custom_minimum_size = Vector2(60, 60)
+offset_left = -30.0
+offset_top = -30.0
+offset_right = 10.0
+offset_bottom = 10.0
+texture = ExtResource("2_scrji")
+expand_mode = 1

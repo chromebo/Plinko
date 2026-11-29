@@ -12,6 +12,7 @@
 offset_right = 40.0
 offset_bottom = 40.0
 pivot_offset_ratio = Vector2(0.5, 0.5)
+mouse_filter = 1
 theme_override_styles/panel = SubResource("StyleBoxEmpty_nelvf")
 script = ExtResource("1_m5b83")
 star_full = ExtResource("3_m5b83")
@@ -41,6 +42,7 @@ expand_mode = 1
 
 [node name="Button" type="Button" parent="MarginContainer2" unique_id=2028052711]
 layout_mode = 2
+mouse_filter = 1
 flat = true
 
 [node name="MarginContainer" type="MarginContainer" parent="MarginContainer2" unique_id=1914430725]

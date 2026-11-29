@@ -1,0 +1,130 @@
+[gd_scene format=3 uid="uid://bsqgj67ih7al4"]
+
+[ext_resource type="Script" uid="uid://bl1u6qni12tcf" path="res://modules/game/ball/bomb/bomb.gd" id="1_cy8eq"]
+[ext_resource type="Resource" uid="uid://bicpg2prdn1pg" path="res://resources/collections/ball_sources.tres" id="2_5fbhf"]
+[ext_resource type="Resource" uid="uid://bdqe2q1m4as1g" path="res://resources/links/game_settings_link.tres" id="2_7g0yb"]
+[ext_resource type="Resource" uid="uid://oucfbyxet3mr" path="res://resources/links/sound_link.tres" id="2_n44gl"]
+[ext_resource type="Texture2D" uid="uid://cu78yohqmuq28" path="res://resources/visual/balls/bomb.png" id="3_ysihc"]
+[ext_resource type="Texture2D" uid="uid://b0lek0uwb5wwn" path="res://resources/visual/others/Effect.png" id="4_7g0yb"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_rt17h"]
+rough = true
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cbx31"]
+custom_solver_bias = 1.0
+radius = 20.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ysihc"]
+radius = 198.09088
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5fbhf"]
+atlas = ExtResource("4_7g0yb")
+region = Rect2(0, 0, 341, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n44gl"]
+atlas = ExtResource("4_7g0yb")
+region = Rect2(341, 0, 341, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a2vwr"]
+atlas = ExtResource("4_7g0yb")
+region = Rect2(682, 0, 341, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o6wc5"]
+atlas = ExtResource("4_7g0yb")
+region = Rect2(0, 341, 341, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_to4a1"]
+atlas = ExtResource("4_7g0yb")
+region = Rect2(341, 341, 341, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_82dlq"]
+atlas = ExtResource("4_7g0yb")
+region = Rect2(682, 341, 341, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gotou"]
+atlas = ExtResource("4_7g0yb")
+region = Rect2(0, 682, 341, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_shn2g"]
+atlas = ExtResource("4_7g0yb")
+region = Rect2(341, 682, 341, 341)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8jbwt"]
+atlas = ExtResource("4_7g0yb")
+region = Rect2(682, 682, 341, 341)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_c58iq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5fbhf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n44gl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a2vwr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o6wc5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_to4a1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_82dlq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gotou")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_shn2g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8jbwt")
+}],
+"loop": false,
+"name": &"default",
+"speed": 30.0
+}]
+
+[node name="Bomb" type="RigidBody2D" unique_id=2133942266 node_paths=PackedStringArray("explode_area", "anim_player", "text_rect", "texture", "physics_shape")]
+collision_layer = 2
+collision_mask = 9
+physics_material_override = SubResource("PhysicsMaterial_rt17h")
+gravity_scale = 0.6
+script = ExtResource("1_cy8eq")
+explode_period_start = 3.0
+explode_area = NodePath("Area2D")
+anim_player = NodePath("AnimatedSprite2D")
+text_rect = NodePath("TextureRect")
+sound_link = ExtResource("2_n44gl")
+texture_collection = ExtResource("2_5fbhf")
+texture = NodePath("TextureRect")
+physics_shape = NodePath("CollisionShape2D")
+game_settings = ExtResource("2_7g0yb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1404268914]
+shape = SubResource("CircleShape2D_cbx31")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=789366239]
+offset_left = -18.0
+offset_top = -31.0
+offset_right = 22.0
+offset_bottom = 19.0
+texture = ExtResource("3_ysihc")
+expand_mode = 1
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1569764440]
+collision_layer = 3
+collision_mask = 10
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=601799477]
+shape = SubResource("CircleShape2D_ysihc")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2140111177]
+scale = Vector2(1.7, 1.7)
+sprite_frames = SubResource("SpriteFrames_c58iq")

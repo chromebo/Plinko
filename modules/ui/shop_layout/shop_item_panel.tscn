@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://bdrv8nlqllee5" path="res://resources/visual/ui/корзинка ХП.png" id="2_csvuk"]
 [ext_resource type="Texture2D" uid="uid://dlr4w7fhjn2yu" path="res://resources/visual/ui/галочка.png" id="2_huudm"]
 [ext_resource type="Texture2D" uid="uid://1t6ol2d6ybxo" path="res://resources/visual/ui/кнопка.png" id="3_gt31l"]
-[ext_resource type="Texture2D" uid="uid://l5obfgmex25h" path="res://resources/visual/ui/валюта.png" id="4_huudm"]
+[ext_resource type="Texture2D" uid="uid://dnd84kx28tpgw" path="res://resources/visual/ui/валюта.png" id="4_huudm"]
 [ext_resource type="PackedScene" uid="uid://cgwbf058ucs3p" path="res://modules/ui/custom_button/custom_button.tscn" id="4_pljik"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1c367"]
@@ -13,32 +13,36 @@
 [node name="ShopItem" type="PanelContainer" unique_id=558829707 node_paths=PackedStringArray("price_label", "button")]
 modulate = Color(1.1638972, 1.1638972, 1.1638972, 1)
 custom_minimum_size = Vector2(600, 250)
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxEmpty_1c367")
 script = ExtResource("1_ppynp")
 bought_icon = ExtResource("2_huudm")
-price_label = NodePath("MarginContainer/HBoxContainer/CustomButton/MarginContainer/HBoxContainer2/Price")
+price_label = NodePath("MarginContainer/HBoxContainer/CustomButton/MarginContainer3/MarginContainer/HBoxContainer2/Price")
 button = NodePath("MarginContainer/HBoxContainer/CustomButton")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=459155211]
 layout_mode = 2
+mouse_filter = 2
 texture = ExtResource("1_ixuiw")
 expand_mode = 1
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1245017957]
 layout_mode = 2
 mouse_filter = 2
-theme_override_constants/margin_left = 24
-theme_override_constants/margin_top = 19
-theme_override_constants/margin_right = 18
-theme_override_constants/margin_bottom = 19
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
 
 [node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=256879881]
 layout_mode = 2
-theme_override_constants/separation = 50
+mouse_filter = 2
 alignment = 1
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HBoxContainer" unique_id=842514356]
 layout_mode = 2
+size_flags_horizontal = 6
+mouse_filter = 2
 alignment = 1
 
 [node name="Label" type="Label" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=1594023369]
@@ -51,36 +55,47 @@ vertical_alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer/VBoxContainer" unique_id=1488799927]
 self_modulate = Color(0.80854005, 0.84001493, 0.94836205, 1)
-custom_minimum_size = Vector2(300, 150)
+custom_minimum_size = Vector2(200, 200)
 layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
 texture = ExtResource("2_csvuk")
-expand_mode = 5
+expand_mode = 4
+stretch_mode = 5
 
 [node name="CustomButton" parent="MarginContainer/HBoxContainer" unique_id=1092788044 instance=ExtResource("4_pljik")]
-custom_minimum_size = Vector2(250, 250)
+custom_minimum_size = Vector2(150, 150)
 layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
 normal_texture = ExtResource("3_gt31l")
 pressed_texture = ExtResource("3_gt31l")
 
-[node name="BG" parent="MarginContainer/HBoxContainer/CustomButton" index="1" unique_id=305539685]
+[node name="BG" parent="MarginContainer/HBoxContainer/CustomButton/MarginContainer3" parent_id_path=PackedInt32Array(1092788044, 1777972843) index="1" unique_id=305539685]
 modulate = Color(1, 1, 1, 1)
 texture = ExtResource("3_gt31l")
 
-[node name="MarginContainer" parent="MarginContainer/HBoxContainer/CustomButton" index="2" unique_id=315979647]
+[node name="MarginContainer" parent="MarginContainer/HBoxContainer/CustomButton/MarginContainer3" parent_id_path=PackedInt32Array(1092788044, 1777972843) index="2" unique_id=315979647]
 theme_override_constants/margin_left = 18
 theme_override_constants/margin_top = 16
 theme_override_constants/margin_right = 17
 theme_override_constants/margin_bottom = 22
 
-[node name="Label" parent="MarginContainer/HBoxContainer/CustomButton/MarginContainer" index="0" unique_id=571982774]
-text = ""
-
-[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/HBoxContainer/CustomButton/MarginContainer" index="1" unique_id=164180766]
+[node name="HBoxContainer2" type="VBoxContainer" parent="MarginContainer/HBoxContainer/CustomButton/MarginContainer3/MarginContainer" index="1" unique_id=1746560748]
 layout_mode = 2
 mouse_filter = 2
 alignment = 1
 
-[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer/CustomButton/MarginContainer/HBoxContainer2" unique_id=359771686]
+[node name="Price" type="Label" parent="MarginContainer/HBoxContainer/CustomButton/MarginContainer3/MarginContainer/HBoxContainer2" unique_id=1106550250]
+layout_mode = 2
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 58
+text = "99999"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer/CustomButton/MarginContainer3/MarginContainer/HBoxContainer2" unique_id=359771686]
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -89,21 +104,13 @@ mouse_filter = 2
 texture = ExtResource("4_huudm")
 expand_mode = 1
 
-[node name="Price" type="Label" parent="MarginContainer/HBoxContainer/CustomButton/MarginContainer/HBoxContainer2" unique_id=1106550250]
-layout_mode = 2
-theme_override_constants/outline_size = 10
-theme_override_font_sizes/font_size = 58
-text = "99999"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="MarginContainer2" parent="MarginContainer/HBoxContainer/CustomButton" index="3" unique_id=1237973802]
+[node name="MarginContainer2" parent="MarginContainer/HBoxContainer/CustomButton/MarginContainer3" parent_id_path=PackedInt32Array(1092788044, 1777972843) index="3" unique_id=1237973802]
 theme_override_constants/margin_left = 40
 theme_override_constants/margin_top = 40
 theme_override_constants/margin_right = 40
 theme_override_constants/margin_bottom = 40
 
-[node name="Icon" parent="MarginContainer/HBoxContainer/CustomButton/MarginContainer2" index="0" unique_id=433053524]
+[node name="Icon" parent="MarginContainer/HBoxContainer/CustomButton/MarginContainer3/MarginContainer2" index="0" unique_id=433053524]
 size_flags_horizontal = 1
 size_flags_vertical = 1
 

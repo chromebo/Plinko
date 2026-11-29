@@ -69,6 +69,8 @@ func _on_button_up():
 
 
 func _on_mouse_entered():
+	if button.disabled:
+		return
 	sound_link.play(Constants.Sound.BUTTON_FOCUSED)
 	_tween = Utils.reset_tween(self, _tween)
 	_tween.tween_property(self, "scale", Vector2(1.1, 1.1), 0.1)
@@ -76,6 +78,8 @@ func _on_mouse_entered():
 
 
 func _on_mouse_exited():
+	if button.disabled:
+		return
 	_tween = Utils.reset_tween(self, _tween)
 	_tween.tween_property(self, "scale", Vector2(1, 1), 0.1)
 	_tween.tween_property(self, "modulate", Color(1, 1, 1, 1), 0.1)

@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dulpffkc6lgg1"]
+
+[ext_resource type="Texture2D" uid="uid://d0asmnubq7s7n" path="res://resources/visual/others/доска мед.png" id="1_j0w7r"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xf4r7"]
+size = Vector2(201, 96)
+
+[node name="StickyPanel" type="Area2D" unique_id=153150846]
+z_index = -1
+collision_mask = 2
+linear_damp_space_override = 1
+linear_damp = 50.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1033114849]
+position = Vector2(100.5, 48)
+shape = SubResource("RectangleShape2D_xf4r7")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=429936148]
+custom_minimum_size = Vector2(200, 100)
+offset_right = 200.0
+offset_bottom = 100.0
+texture = ExtResource("1_j0w7r")
+expand_mode = 1

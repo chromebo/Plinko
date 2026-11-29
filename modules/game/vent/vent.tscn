@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://brya16loo270s"]
+
+[ext_resource type="Script" uid="uid://bdo7ifrunp0kg" path="res://modules/game/vent/vent.gd" id="1_nsqsj"]
+[ext_resource type="Texture2D" uid="uid://bqjrfv34l1j6a" path="res://resources/visual/others/Новый проект (2).png" id="2_laibx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_igghy"]
+size = Vector2(522, 198)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5i1wq"]
+load_path = "res://.godot/imported/вентилятор.png-ea308b58103054a876f44feef88e6e13.ctex"
+
+[node name="Vent" type="Area2D" unique_id=1434482138 node_paths=PackedStringArray("wind_trail")]
+collision_mask = 2
+gravity_space_override = 1
+gravity_point_center = Vector2(1, 0)
+gravity_direction = Vector2(1, 0)
+gravity = 4096.0
+script = ExtResource("1_nsqsj")
+wind_trail = NodePath("WindTrail")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1323957547]
+position = Vector2(263, 4.9999886)
+shape = SubResource("RectangleShape2D_igghy")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=407609430]
+offset_left = -100.0
+offset_top = -47.0
+offset_right = -20.0
+offset_bottom = 81.93204
+texture = SubResource("CompressedTexture2D_5i1wq")
+expand_mode = 5
+
+[node name="WindTrail" type="TextureRect" parent="." unique_id=110764456]
+self_modulate = Color(1, 1, 1, 0.2509804)
+custom_minimum_size = Vector2(120, 120)
+offset_top = -54.0
+offset_right = 120.00001
+offset_bottom = 66.0
+texture = ExtResource("2_laibx")
+expand_mode = 1

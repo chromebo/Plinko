@@ -3,19 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dunbdtu1krkys"
-path="res://.godot/imported/однаплашкаМагазин-Photoroom.png-e01da886f6d43775075243eac6630614.ctex"
+path.s3tc="res://.godot/imported/однаплашкаМагазин-Photoroom.png-e01da886f6d43775075243eac6630614.s3tc.ctex"
+path.etc2="res://.godot/imported/однаплашкаМагазин-Photoroom.png-e01da886f6d43775075243eac6630614.etc2.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://resources/visual/ui/однаплашкаМагазин-Photoroom.png"
-dest_files=["res://.godot/imported/однаплашкаМагазин-Photoroom.png-e01da886f6d43775075243eac6630614.ctex"]
+dest_files=["res://.godot/imported/однаплашкаМагазин-Photoroom.png-e01da886f6d43775075243eac6630614.s3tc.ctex", "res://.godot/imported/однаплашкаМагазин-Photoroom.png-e01da886f6d43775075243eac6630614.etc2.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -59,7 +59,7 @@ theme_override_constants/separation = 72
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_constants/outline_size = 20
-theme_override_font_sizes/font_size = 200
+theme_override_font_sizes/font_size = 133
 text = "PAUSE"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -67,34 +67,35 @@ vertical_alignment = 1
 [node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=1772044215]
 layout_mode = 2
 size_flags_horizontal = 4
+theme_override_constants/separation = 75
 
 [node name="MainMenu" parent="VBoxContainer/HBoxContainer" unique_id=1092788044 instance=ExtResource("1_a0t10")]
-custom_minimum_size = Vector2(300, 200)
+custom_minimum_size = Vector2(200, 133.333)
 layout_mode = 2
 normal_texture = null
 pressed_texture = null
 
-[node name="BG" parent="VBoxContainer/HBoxContainer/MainMenu" index="1" unique_id=305539685]
+[node name="BG" parent="VBoxContainer/HBoxContainer/MainMenu/MarginContainer3" parent_id_path=PackedInt32Array(1092788044, 1777972843) index="1" unique_id=305539685]
 modulate = Color(1, 1, 1, 1)
 texture = ExtResource("2_4jn44")
 
 [node name="Restart" parent="VBoxContainer/HBoxContainer" unique_id=1438196280 instance=ExtResource("1_a0t10")]
-custom_minimum_size = Vector2(300, 200)
+custom_minimum_size = Vector2(200, 133.333)
 layout_mode = 2
 normal_texture = null
 pressed_texture = null
 
-[node name="BG" parent="VBoxContainer/HBoxContainer/Restart" index="1" unique_id=305539685]
+[node name="BG" parent="VBoxContainer/HBoxContainer/Restart/MarginContainer3" parent_id_path=PackedInt32Array(1438196280, 1777972843) index="1" unique_id=305539685]
 modulate = Color(1, 1, 1, 1)
 texture = ExtResource("3_8qs0v")
 
 [node name="Resume" parent="VBoxContainer/HBoxContainer" unique_id=445336744 instance=ExtResource("1_a0t10")]
-custom_minimum_size = Vector2(300, 200)
+custom_minimum_size = Vector2(200, 133.333)
 layout_mode = 2
 normal_texture = null
 pressed_texture = null
 
-[node name="BG" parent="VBoxContainer/HBoxContainer/Resume" index="1" unique_id=305539685]
+[node name="BG" parent="VBoxContainer/HBoxContainer/Resume/MarginContainer3" parent_id_path=PackedInt32Array(445336744, 1777972843) index="1" unique_id=305539685]
 modulate = Color(1, 0.89, 0.89, 1)
 texture = ExtResource("4_uhs12")
 

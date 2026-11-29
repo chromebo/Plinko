@@ -2,7 +2,9 @@ class_name ShopItemPanel
 extends PanelContainer
 
 @export var price: int
-@export var upgrade_type: Constants.BoardUpgrades
+@export var upgrade_type: Constants.ShopItems
+@export var egg_type: Constants.EggTypes
+@export var shop_ip: Constants.ShopItems
 @export var bought_icon: Texture2D
 
 @export_group("Nodes")
@@ -21,8 +23,8 @@ func _ready() -> void:
 func _on_buy_pressed():
 	if (
 		(
-			SaveLoader.current_save.upgrades[upgrade_type] + 1
-			> Constants.UPGRADE_TO_MAX_LEVEL[upgrade_type]
+			SaveLoader.current_save.shop_items[upgrade_type] + 1
+			> Constants.SHOP_ITEM_TO_MAX_COUNT[upgrade_type]
 		)
 		or SaveLoader.current_save.money < price
 	):
@@ -41,16 +43,19 @@ func _on_buy_pressed():
 	SaveLoader.current_save.buy_upgrade(upgrade_type, price)
 
 	if (
-		SaveLoader.current_save.upgrades[upgrade_type]
-		>= Constants.UPGRADE_TO_MAX_LEVEL[upgrade_type]
+		(
+			SaveLoader.current_save.shop_items[upgrade_type] + 1
+			> Constants.SHOP_ITEM_TO_MAX_COUNT[upgrade_type]
+		)
+		or SaveLoader.current_save.money < price
 	):
 		set_disabled()
 
 
 func _on_save_loaded():
 	if (
-		SaveLoader.current_save.upgrades[upgrade_type]
-		< Constants.UPGRADE_TO_MAX_LEVEL[upgrade_type]
+		SaveLoader.current_save.shop_items[upgrade_type]
+		< Constants.SHOP_ITEM_TO_MAX_COUNT[upgrade_type]
 	):
 		return
 

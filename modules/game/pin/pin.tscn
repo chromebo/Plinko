@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://bkde5g0uqwbv8"]
+
+[ext_resource type="Script" uid="uid://dsw7m44gxp3jf" path="res://modules/game/pin/pin.gd" id="1_1qbjt"]
+[ext_resource type="Resource" uid="uid://bdqe2q1m4as1g" path="res://resources/links/game_settings_link.tres" id="2_sr30n"]
+[ext_resource type="Resource" uid="uid://oucfbyxet3mr" path="res://resources/links/sound_link.tres" id="3_wf0gw"]
+[ext_resource type="Resource" uid="uid://debup62g4fhhh" path="res://resources/collections/pin_sources.tres" id="4_ke87r"]
+[ext_resource type="Texture2D" uid="uid://c2o1a812xxxcl" path="res://resources/visual/pins/бонус.png" id="5_q74ji"]
+[ext_resource type="Texture2D" uid="uid://bajr28lcsbfun" path="res://resources/visual/radial_gradient.tres" id="6_adprc"]
+[ext_resource type="Script" uid="uid://bwv60xt3s72gg" path="res://modules/game/pin/fade_controller.gd" id="7_l1h1s"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_d3m84"]
+radius = 30.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_n0jxr"]
+load_path = "res://.godot/imported/покрышка.png-217443575a8c81b7f0ac1cac2eb06351.ctex"
+
+[node name="Pin" type="RigidBody2D" unique_id=92761364 node_paths=PackedStringArray("physics_collider_shape", "texture", "collide_trigger", "trigger_shape", "light", "light_rays")]
+collision_layer = 8
+collision_mask = 3
+freeze = true
+freeze_mode = 1
+script = ExtResource("1_1qbjt")
+physics_collider_shape = NodePath("CollisionShape2D")
+texture = NodePath("TextureRect")
+collide_trigger = NodePath("CollideTrigger")
+trigger_shape = NodePath("CollideTrigger/CollisionShape2D")
+light = NodePath("PointLight2D")
+light_rays = NodePath("LightRays")
+game_settings = ExtResource("2_sr30n")
+sound_link = ExtResource("3_wf0gw")
+sources = ExtResource("4_ke87r")
+
+[node name="LightRays" type="TextureRect" parent="." unique_id=15294529]
+modulate = Color(1, 1, 1, 0.62352943)
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("5_q74ji")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1829787288]
+shape = SubResource("CircleShape2D_d3m84")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1344450003]
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = SubResource("CompressedTexture2D_n0jxr")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="CollideTrigger" type="Area2D" parent="." unique_id=1561058114]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollideTrigger" unique_id=1089726422]
+shape = SubResource("CircleShape2D_d3m84")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=2028277272]
+texture = ExtResource("6_adprc")
+texture_scale = 2.0
+
+[node name="FadeController" type="Node" parent="." unique_id=516805358 node_paths=PackedStringArray("pin")]
+script = ExtResource("7_l1h1s")
+pin = NodePath("..")

@@ -1,17 +1,47 @@
 [gd_scene format=3 uid="uid://btky5srj2fihv"]
 
 [ext_resource type="Script" uid="uid://dtx1jfvau6pt2" path="res://modules/ui/shop_layout/shop_layout.gd" id="1_3w7f1"]
-[ext_resource type="Texture2D" uid="uid://c52o7ausf4yfn" path="res://resources/visual/ui/плашка окончания уровня.png" id="1_dp0ft"]
 [ext_resource type="Theme" uid="uid://wjnpecw1njdl" path="res://resources/visual/ui_theme.tres" id="2_3w7f1"]
+[ext_resource type="Resource" uid="uid://oucfbyxet3mr" path="res://resources/links/sound_link.tres" id="2_5byty"]
+[ext_resource type="Texture2D" uid="uid://cn1iqah87yadb" path="res://resources/visual/ui/output.webp" id="3_q02ub"]
 [ext_resource type="PackedScene" uid="uid://cxvm3py1qa7ha" path="res://modules/ui/shop_layout/shop_item_panel.tscn" id="3_vefme"]
-[ext_resource type="Texture2D" uid="uid://l5obfgmex25h" path="res://resources/visual/ui/валюта.png" id="4_75rsj"]
+[ext_resource type="Texture2D" uid="uid://dnd84kx28tpgw" path="res://resources/visual/ui/валюта.png" id="4_75rsj"]
+[ext_resource type="Texture2D" uid="uid://dk0whoati5rnt" path="res://resources/visual/ui/крест.png" id="4_rpgf5"]
 [ext_resource type="Texture2D" uid="uid://bmrvhrh44wcwn" path="res://resources/visual/ui/корзинка скорость.png" id="5_vefme"]
 [ext_resource type="PackedScene" uid="uid://cgwbf058ucs3p" path="res://modules/ui/custom_button/custom_button.tscn" id="6_3w7f1"]
 [ext_resource type="Texture2D" uid="uid://cixr2olden0vd" path="res://resources/visual/ui/корзинка + сайз.png" id="6_75rsj"]
+[ext_resource type="Texture2D" uid="uid://cnhw0jt6ftldn" path="res://resources/visual/balls/time.png" id="8_etw7t"]
+[ext_resource type="Texture2D" uid="uid://ccx0gn7h20kw3" path="res://resources/visual/balls/investment.png" id="9_84ewk"]
+[ext_resource type="Texture2D" uid="uid://d3b5y8ahd3twj" path="res://resources/visual/balls/speed.png" id="10_krgeb"]
+[ext_resource type="Texture2D" uid="uid://darsw1rumgvxq" path="res://resources/visual/balls/invulnerable.png" id="11_0cp1c"]
+[ext_resource type="Texture2D" uid="uid://wc5w587b7etc" path="res://resources/visual/ui/Coming soon.png" id="13_08j2a"]
+[ext_resource type="Texture2D" uid="uid://dlpadboc4lsit" path="res://resources/visual/balls/default/корова.png" id="13_aevdd"]
+[ext_resource type="Texture2D" uid="uid://cpy2su5aqxop4" path="res://resources/visual/balls/default/рубащка.png" id="14_1m5gq"]
+[ext_resource type="PackedScene" uid="uid://dile1gbsd0s1x" path="res://modules/ui/shop_layout/egg_skin_item_panel.tscn" id="15_1menw"]
+[ext_resource type="Texture2D" uid="uid://dc5ctedp2753n" path="res://resources/visual/balls/default/урожай.png" id="15_l1swu"]
+[ext_resource type="Texture2D" uid="uid://etuxh4f3utha" path="res://resources/visual/balls/default/цветы.png" id="16_1menw"]
+[ext_resource type="Texture2D" uid="uid://qn2opsqotmpi" path="res://resources/visual/bins/Корзинка Норм.png" id="17_1m5gq"]
+[ext_resource type="Texture2D" uid="uid://dxft08ihlkm7v" path="res://resources/visual/bins/корзинка Норм+.png" id="18_hjl07"]
+[ext_resource type="Texture2D" uid="uid://cgaagbqyl25b" path="res://resources/visual/bins/Корзинка модерн.png" id="19_rpgf5"]
+[ext_resource type="Texture2D" uid="uid://dl8fcuqhurvcj" path="res://resources/visual/bins/из веревки.png" id="20_at7bm"]
+[ext_resource type="Texture2D" uid="uid://n2k5ybevmx3v" path="res://resources/visual/bins/Корзинка.png" id="20_bak68"]
+[ext_resource type="PackedScene" uid="uid://2wg1fukefhi7" path="res://modules/ui/shop_layout/bin_skin_item_panel.tscn" id="20_q02ub"]
+[ext_resource type="Texture2D" uid="uid://ea5yii2nxv32" path="res://resources/visual/bins/железная.png" id="21_bak68"]
+[ext_resource type="Texture2D" uid="uid://cafm4lltqg6vg" path="res://resources/visual/bins/бирюзовая.png" id="22_q02ub"]
+
+[sub_resource type="Gradient" id="Gradient_at7bm"]
+offsets = PackedFloat32Array(0, 0.3525641, 1)
+colors = PackedColorArray(1, 1, 1, 0, 0, 0, 0, 0.627451, 0, 0, 0, 0.28235295)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_rpgf5"]
+gradient = SubResource("Gradient_at7bm")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.50454545)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r68mo"]
 
-[node name="ShopLayout" type="Control" unique_id=2070597533 node_paths=PackedStringArray("current_money_label", "upgrades_container", "close_button")]
+[node name="ShopLayout" type="Control" unique_id=2070597533 node_paths=PackedStringArray("current_money_container", "current_money_label", "tabs_container", "upgrades_container", "skins_container", "close_button", "upgrades_button", "skins_button", "coming_soon")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -19,35 +49,71 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_3w7f1")
-current_money_label = NodePath("PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer/HBoxContainer/CurrentMoney")
-upgrades_container = NodePath("PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer")
-close_button = NodePath("PanelContainer/MarginContainer/VBoxContainer/Close")
+current_money_container = NodePath("VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/Money")
+current_money_label = NodePath("VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/Money/CurrentMoney")
+tabs_container = NodePath("VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer")
+upgrades_container = NodePath("VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer")
+skins_container = NodePath("VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer")
+close_button = NodePath("VBoxContainer/PanelContainer/MarginContainer3/Close")
+upgrades_button = NodePath("VBoxContainer/PanelContainer/TabButtons/HBoxContainer/CustomButton")
+skins_button = NodePath("VBoxContainer/PanelContainer/TabButtons/HBoxContainer/CustomButton2")
+coming_soon = NodePath("VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/ComingSoon")
+sound_link = ExtResource("2_5byty")
 
-[node name="PanelContainer" type="PanelContainer" parent="." unique_id=653141707]
-custom_minimum_size = Vector2(1000, 1600)
+[node name="TextureRect" type="TextureRect" parent="." unique_id=73180380]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+texture = SubResource("GradientTexture2D_rpgf5")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1789458443]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 105
+alignment = 1
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer" unique_id=653141707]
+custom_minimum_size = Vector2(900, 1300)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
 theme_override_styles/panel = SubResource("StyleBoxEmpty_r68mo")
 
-[node name="TextureRect" type="TextureRect" parent="PanelContainer" unique_id=211240459]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/PanelContainer" unique_id=211240459]
 layout_mode = 2
-texture = ExtResource("1_dp0ft")
+texture = ExtResource("3_q02ub")
 
-[node name="MarginContainer2" type="MarginContainer" parent="PanelContainer" unique_id=1678309104]
+[node name="MarginContainer3" type="MarginContainer" parent="VBoxContainer/PanelContainer" unique_id=623999222]
 layout_mode = 2
-theme_override_constants/margin_top = 53
+size_flags_horizontal = 8
+size_flags_vertical = 0
+mouse_filter = 2
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 25
 
-[node name="Label" type="Label" parent="PanelContainer/MarginContainer2" unique_id=833428373]
+[node name="Close" parent="VBoxContainer/PanelContainer/MarginContainer3" unique_id=1092788044 instance=ExtResource("6_3w7f1")]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+normal_texture = ExtResource("4_rpgf5")
+pressed_texture = ExtResource("4_rpgf5")
+
+[node name="BG" parent="VBoxContainer/PanelContainer/MarginContainer3/Close/MarginContainer3" parent_id_path=PackedInt32Array(1092788044, 1777972843) index="1" unique_id=305539685]
+modulate = Color(1, 1, 1, 1)
+texture = ExtResource("4_rpgf5")
+
+[node name="MarginContainer2" type="MarginContainer" parent="VBoxContainer/PanelContainer" unique_id=1678309104]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_top = 35
+
+[node name="Label" type="Label" parent="VBoxContainer/PanelContainer/MarginContainer2" unique_id=833428373]
 layout_mode = 2
 size_flags_vertical = 0
 theme = ExtResource("2_3w7f1")
@@ -56,38 +122,39 @@ text = "Shop"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=2036860526]
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer/PanelContainer" unique_id=2036860526]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/margin_left = 122
-theme_override_constants/margin_top = 256
+theme_override_constants/margin_top = 215
 theme_override_constants/margin_right = 118
-theme_override_constants/margin_bottom = 118
+theme_override_constants/margin_bottom = 95
 
-[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=778055978]
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/PanelContainer/MarginContainer" unique_id=778055978]
 layout_mode = 2
 theme_override_constants/separation = -36
 
-[node name="ScrollContainer" type="ScrollContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=640692885]
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=640692885]
 layout_mode = 2
 size_flags_vertical = 3
-scroll_hint_mode = 1
+scroll_vertical = 100
+horizontal_scroll_mode = 0
 
-[node name="UpgradesContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer" unique_id=1418505579]
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer" unique_id=530181306]
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_vertical = 3
 
-[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer" unique_id=1830733805]
+[node name="Money" type="HBoxContainer" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1830733805]
 layout_mode = 2
 alignment = 1
 
-[node name="TextureRect" type="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer/HBoxContainer" unique_id=436907552]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/Money" unique_id=436907552]
 custom_minimum_size = Vector2(125, 125)
 layout_mode = 2
 texture = ExtResource("4_75rsj")
 expand_mode = 1
 
-[node name="CurrentMoney" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer/HBoxContainer" unique_id=1115451342]
+[node name="CurrentMoney" type="Label" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/Money" unique_id=1115451342]
 layout_mode = 2
 theme_override_constants/outline_size = 10
 theme_override_font_sizes/font_size = 100
@@ -95,47 +162,267 @@ text = "99999"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ShopItem" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer" unique_id=558829707 instance=ExtResource("3_vefme")]
+[node name="UpgradesContainer" type="VBoxContainer" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1418505579]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ShopItem" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer" unique_id=558829707 instance=ExtResource("3_vefme")]
 layout_mode = 2
 price = 1000
 
-[node name="ShopItem2" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer" unique_id=558863311 instance=ExtResource("3_vefme")]
+[node name="ShopItem2" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer" unique_id=558863311 instance=ExtResource("3_vefme")]
 layout_mode = 2
 price = 1000
 upgrade_type = 2
 
-[node name="Label" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer/ShopItem2/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(558863311, 842514356) index="0" unique_id=1594023369]
+[node name="Label" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem2/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(558863311, 842514356) index="0" unique_id=1594023369]
 text = "SPEED UP"
 
-[node name="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer/ShopItem2/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(558863311, 842514356) index="1" unique_id=1488799927]
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem2/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(558863311, 842514356) index="1" unique_id=1488799927]
 texture = ExtResource("5_vefme")
 
-[node name="ShopItem3" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer" unique_id=290322995 instance=ExtResource("3_vefme")]
+[node name="ShopItem3" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer" unique_id=290322995 instance=ExtResource("3_vefme")]
 layout_mode = 2
 price = 1000
 upgrade_type = 1
 
-[node name="Label" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer/ShopItem3/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(290322995, 842514356) index="0" unique_id=1594023369]
+[node name="Label" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem3/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(290322995, 842514356) index="0" unique_id=1594023369]
 text = "SIZE UP"
 
-[node name="TextureRect" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer/ShopItem3/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(290322995, 842514356) index="1" unique_id=1488799927]
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem3/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(290322995, 842514356) index="1" unique_id=1488799927]
 texture = ExtResource("6_75rsj")
+expand_mode = 1
 
-[node name="ShopItem4" parent="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer" unique_id=280397979 instance=ExtResource("3_vefme")]
+[node name="ShopItem4" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer" unique_id=280397979 instance=ExtResource("3_vefme")]
+layout_mode = 2
+price = 1000
+upgrade_type = 3
+
+[node name="Label" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem4/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(280397979, 842514356) index="0" unique_id=1594023369]
+text = "TIME EGG"
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem4/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(280397979, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("8_etw7t")
+
+[node name="ShopItem5" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer" unique_id=1149427905 instance=ExtResource("3_vefme")]
+layout_mode = 2
+price = 1000
+upgrade_type = 5
+
+[node name="Label" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem5/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(1149427905, 842514356) index="0" unique_id=1594023369]
+text = "INVEST-
+MENT"
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem5/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(1149427905, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("9_84ewk")
+
+[node name="ShopItem6" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer" unique_id=394625478 instance=ExtResource("3_vefme")]
+layout_mode = 2
+price = 1000
+upgrade_type = 6
+
+[node name="Label" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem6/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(394625478, 842514356) index="0" unique_id=1594023369]
+text = "SPEED EGG"
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem6/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(394625478, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("10_krgeb")
+
+[node name="ShopItem7" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer" unique_id=856474681 instance=ExtResource("3_vefme")]
+layout_mode = 2
+price = 1000
+upgrade_type = 4
+
+[node name="Label" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem7/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(856474681, 842514356) index="0" unique_id=1594023369]
+text = "INVUL-
+NERABLE"
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem7/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(856474681, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("11_0cp1c")
+
+[node name="SkinsContainer" type="VBoxContainer" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=1314960269]
+custom_minimum_size = Vector2(300, 0)
 layout_mode = 2
 
-[node name="Close" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=1092788044 instance=ExtResource("6_3w7f1")]
+[node name="ShopItem" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer" unique_id=1599564726 instance=ExtResource("15_1menw")]
+layout_mode = 2
+price = 250
+shop_ip = 100
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(1599564726, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("13_aevdd")
+
+[node name="ShopItem2" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer" unique_id=1566967025 instance=ExtResource("15_1menw")]
+layout_mode = 2
+price = 250
+shop_ip = 101
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem2/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(1566967025, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("14_1m5gq")
+
+[node name="ShopItem3" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer" unique_id=154435146 instance=ExtResource("15_1menw")]
+layout_mode = 2
+price = 250
+shop_ip = 102
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem3/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(154435146, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("15_l1swu")
+
+[node name="ShopItem4" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer" unique_id=957349155 instance=ExtResource("15_1menw")]
+layout_mode = 2
+price = 250
+shop_ip = 103
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem4/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(957349155, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("16_1menw")
+
+[node name="ShopItem5" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer" unique_id=24092374 instance=ExtResource("20_q02ub")]
+layout_mode = 2
+price = 250
+shop_ip = 206
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem5/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(24092374, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("20_bak68")
+
+[node name="ShopItem6" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer" unique_id=787091219 instance=ExtResource("20_q02ub")]
+layout_mode = 2
+price = 250
+shop_ip = 200
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem6/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(787091219, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("17_1m5gq")
+
+[node name="ShopItem7" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer" unique_id=610468597 instance=ExtResource("20_q02ub")]
+layout_mode = 2
+price = 250
+shop_ip = 201
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem7/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(610468597, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("18_hjl07")
+
+[node name="ShopItem8" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer" unique_id=1919681185 instance=ExtResource("20_q02ub")]
+layout_mode = 2
+price = 250
+shop_ip = 202
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem8/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(1919681185, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("19_rpgf5")
+
+[node name="ShopItem9" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer" unique_id=489897631 instance=ExtResource("20_q02ub")]
+layout_mode = 2
+price = 250
+shop_ip = 203
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem9/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(489897631, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("20_at7bm")
+
+[node name="ShopItem10" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer" unique_id=1866629312 instance=ExtResource("20_q02ub")]
+layout_mode = 2
+price = 250
+shop_ip = 204
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem10/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(1866629312, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("21_bak68")
+
+[node name="ShopItem11" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer" unique_id=1316876524 instance=ExtResource("20_q02ub")]
+layout_mode = 2
+price = 250
+shop_ip = 205
+
+[node name="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem11/MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(1316876524, 842514356) index="1" unique_id=1488799927]
+texture = ExtResource("22_q02ub")
+
+[node name="ComingSoon" type="TextureRect" parent="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer" unique_id=69139695]
+visible = false
+layout_mode = 2
+texture = ExtResource("13_08j2a")
+expand_mode = 5
+
+[node name="TabButtons" type="MarginContainer" parent="VBoxContainer/PanelContainer" unique_id=1995570661]
 layout_mode = 2
 size_flags_vertical = 8
+theme_override_constants/margin_bottom = -75
 
-[node name="BG" parent="PanelContainer/MarginContainer/VBoxContainer/Close" index="1" unique_id=305539685]
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/PanelContainer/TabButtons" unique_id=1527531637]
+layout_mode = 2
+theme_override_constants/separation = 121
+alignment = 1
+
+[node name="CustomButton" parent="VBoxContainer/PanelContainer/TabButtons/HBoxContainer" unique_id=1760804077 instance=ExtResource("6_3w7f1")]
+custom_minimum_size = Vector2(300, 50)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+
+[node name="BG" parent="VBoxContainer/PanelContainer/TabButtons/HBoxContainer/CustomButton/MarginContainer3" parent_id_path=PackedInt32Array(1760804077, 1777972843) index="1" unique_id=305539685]
 modulate = Color(1, 1, 1, 1)
 
-[node name="Label" parent="PanelContainer/MarginContainer/VBoxContainer/Close/MarginContainer" parent_id_path=PackedInt32Array(1092788044, 315979647) index="0" unique_id=571982774]
+[node name="Label" parent="VBoxContainer/PanelContainer/TabButtons/HBoxContainer/CustomButton/MarginContainer3/MarginContainer" parent_id_path=PackedInt32Array(1760804077, 315979647) index="0" unique_id=571982774]
+theme_override_font_sizes/font_size = 50
+text = "Upgrades"
+
+[node name="CustomButton2" parent="VBoxContainer/PanelContainer/TabButtons/HBoxContainer" unique_id=837825560 instance=ExtResource("6_3w7f1")]
+custom_minimum_size = Vector2(300, 50)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+
+[node name="BG" parent="VBoxContainer/PanelContainer/TabButtons/HBoxContainer/CustomButton2/MarginContainer3" parent_id_path=PackedInt32Array(837825560, 1777972843) index="1" unique_id=305539685]
+modulate = Color(1, 1, 1, 1)
+
+[node name="Label" parent="VBoxContainer/PanelContainer/TabButtons/HBoxContainer/CustomButton2/MarginContainer3/MarginContainer" parent_id_path=PackedInt32Array(837825560, 315979647) index="0" unique_id=571982774]
+theme_override_font_sizes/font_size = 50
+text = "Skins"
+
+[node name="Close" parent="VBoxContainer" unique_id=1905503888 instance=ExtResource("6_3w7f1")]
+visible = false
+custom_minimum_size = Vector2(700, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="BG" parent="VBoxContainer/Close/MarginContainer3" parent_id_path=PackedInt32Array(1905503888, 1777972843) index="1" unique_id=305539685]
+modulate = Color(1, 1, 1, 1)
+
+[node name="Label" parent="VBoxContainer/Close/MarginContainer3/MarginContainer" parent_id_path=PackedInt32Array(1905503888, 315979647) index="0" unique_id=571982774]
 text = "Close"
 
-[editable path="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer/ShopItem2"]
-[editable path="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer/ShopItem2/MarginContainer/HBoxContainer/CustomButton"]
-[editable path="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer/ShopItem3"]
-[editable path="PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/UpgradesContainer/ShopItem3/MarginContainer/HBoxContainer/CustomButton"]
-[editable path="PanelContainer/MarginContainer/VBoxContainer/Close"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer3/Close"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem2"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem2/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem3"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem3/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem4"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem4/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem5"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem5/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem6"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem6/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem7"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/UpgradesContainer/ShopItem7/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem2"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem2/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem3"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem3/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem4"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem4/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem5"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem5/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem6"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem6/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem7"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem7/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem8"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem8/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem9"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem9/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem10"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem10/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem11"]
+[editable path="VBoxContainer/PanelContainer/MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/SkinsContainer/ShopItem11/MarginContainer/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/TabButtons/HBoxContainer/CustomButton"]
+[editable path="VBoxContainer/PanelContainer/TabButtons/HBoxContainer/CustomButton2"]
+[editable path="VBoxContainer/Close"]

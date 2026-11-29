@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dile1gbsd0s1x"]
+
+[ext_resource type="PackedScene" uid="uid://cxvm3py1qa7ha" path="res://modules/ui/shop_layout/shop_item_panel.tscn" id="1_k4s7o"]
+[ext_resource type="Script" uid="uid://bjmb5e5uneqyc" path="res://modules/ui/shop_layout/egg_skin_item_panel.gd" id="2_km5jj"]
+[ext_resource type="Texture2D" uid="uid://dg0ti8ykmj5fw" path="res://resources/visual/ui/minus-no-bg-preview (carve.photos)(1).png" id="3_aawhm"]
+[ext_resource type="Texture2D" uid="uid://duov81fhl6dr3" path="res://resources/visual/ui/plus-no-bg-preview (carve.photos)(1).png" id="4_mnon5"]
+
+[node name="ShopItem" unique_id=558829707 instance=ExtResource("1_k4s7o")]
+script = ExtResource("2_km5jj")
+equipped_icon = ExtResource("3_aawhm")
+unequipped_icon = ExtResource("4_mnon5")
+
+[node name="Label" parent="MarginContainer/HBoxContainer/VBoxContainer" parent_id_path=PackedInt32Array(842514356) index="0" unique_id=1594023369]
+visible = false
+text = ""
+
+[editable path="MarginContainer/HBoxContainer/CustomButton"]

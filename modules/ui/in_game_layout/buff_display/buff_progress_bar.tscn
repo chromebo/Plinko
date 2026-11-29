@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://hgggfdwqlw8d"]
+
+[ext_resource type="Texture2D" uid="uid://dnd84kx28tpgw" path="res://resources/visual/ui/валюта.png" id="1_3thfe"]
+[ext_resource type="Script" uid="uid://bw5p1ir580o3r" path="res://modules/ui/in_game_layout/buff_display/buff_progress_bar.gd" id="1_iaccv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7eh2j"]
+
+[sub_resource type="Gradient" id="Gradient_i7ifs"]
+offsets = PackedFloat32Array(0, 0.7916667, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_2h52j"]
+gradient = SubResource("Gradient_i7ifs")
+fill = 1
+fill_from = Vector2(0.5192308, 0.50961536)
+fill_to = Vector2(1, 0.5192308)
+
+[node name="BuffProgressBar" type="PanelContainer" unique_id=818344904 node_paths=PackedStringArray("progressbar")]
+custom_minimum_size = Vector2(50, 50)
+theme_override_styles/panel = SubResource("StyleBoxEmpty_7eh2j")
+script = ExtResource("1_iaccv")
+progressbar = NodePath("TextureProgressBar")
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=1370279396]
+modulate = Color(0.8980392, 0.8980392, 0.8980392, 0.67058825)
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+value = 0.79
+fill_mode = 4
+nine_patch_stretch = true
+texture_progress = SubResource("GradientTexture2D_2h52j")
+
+[node name="MarginContainer3" type="MarginContainer" parent="." unique_id=242868164]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer3" unique_id=980071796]
+layout_mode = 2
+texture = ExtResource("1_3thfe")
+expand_mode = 1
+stretch_mode = 5

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://ewxi0wis03uo"]
+
+[ext_resource type="Script" uid="uid://bxusnot3utm56" path="res://modules/game/junk_spawner/junk_spawner.gd" id="1_k8f8i"]
+[ext_resource type="PackedScene" uid="uid://ri40n6upik1u" path="res://modules/game/junk_spawner/junk.tscn" id="2_lri60"]
+
+[node name="JunkSpawner" type="RayCast2D" unique_id=1532967284]
+target_position = Vector2(134, -99)
+collision_mask = 2
+collide_with_bodies = false
+script = ExtResource("1_k8f8i")
+junk_scene = ExtResource("2_lri60")
+spawn_period_start = 0.1
+spawn_period_end = 0.2

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bpn5k64pd07uh"]
+
+[ext_resource type="Script" uid="uid://calgfqurt60mk" path="res://modules/game/movable_pin/pin_spawner.gd" id="1_fs0dc"]
+[ext_resource type="PackedScene" uid="uid://dhl7qlk3v1kyg" path="res://modules/game/movable_pin/movable_pin.tscn" id="2_v28ee"]
+
+[node name="PinSpawner" type="RayCast2D" unique_id=140344242]
+script = ExtResource("1_fs0dc")
+movable_pin_scene = ExtResource("2_v28ee")
+spawn_times = 5
+spawn_period = 1.5

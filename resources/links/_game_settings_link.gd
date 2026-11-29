@@ -9,8 +9,8 @@ signal field_cleared
 
 var y_offset: int = 200
 var per_studs_range: int = 250
-var pin_radius: int = 60
-var ball_radius: int = 50
+var pin_radius: int = 30
+var ball_radius: int = 25
 var pin_rows: int = 12
 var is_piramidal_pins: bool
 var is_center_spawn: bool

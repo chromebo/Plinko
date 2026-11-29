@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="BinSources" format=3 uid="uid://cdpfnew77613f"]
+
+[ext_resource type="Script" uid="uid://dk3h8ghbfykac" path="res://resources/collections/_bin_sources.gd" id="1_763s7"]
+[ext_resource type="Texture2D" uid="uid://qn2opsqotmpi" path="res://resources/visual/bins/Корзинка Норм.png" id="2_i5vjb"]
+[ext_resource type="Texture2D" uid="uid://dxft08ihlkm7v" path="res://resources/visual/bins/корзинка Норм+.png" id="3_t2w6o"]
+[ext_resource type="Texture2D" uid="uid://cgaagbqyl25b" path="res://resources/visual/bins/Корзинка модерн.png" id="4_12isb"]
+[ext_resource type="Texture2D" uid="uid://dl8fcuqhurvcj" path="res://resources/visual/bins/из веревки.png" id="5_6iegs"]
+[ext_resource type="Texture2D" uid="uid://ea5yii2nxv32" path="res://resources/visual/bins/железная.png" id="6_ku7sa"]
+[ext_resource type="Texture2D" uid="uid://cafm4lltqg6vg" path="res://resources/visual/bins/бирюзовая.png" id="7_l56i7"]
+[ext_resource type="Texture2D" uid="uid://n2k5ybevmx3v" path="res://resources/visual/bins/Корзинка.png" id="8_i5vjb"]
+
+[resource]
+script = ExtResource("1_763s7")
+shop_id_to_texture = Dictionary[int, Texture2D]({
+200: ExtResource("2_i5vjb"),
+201: ExtResource("3_t2w6o"),
+202: ExtResource("4_12isb"),
+203: ExtResource("5_6iegs"),
+204: ExtResource("6_ku7sa"),
+205: ExtResource("7_l56i7"),
+206: ExtResource("8_i5vjb")
+})
